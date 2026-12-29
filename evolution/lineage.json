@@ -5,7 +5,24 @@
     "populationSize": 18,
     "totalGenerations": 9,
     "minFps": 45,
-    "masterSeed": 20261229
+    "masterSeed": 20261229,
+    "completedAt": "2026-12-29T06:20:42.729Z",
+    "championCount": 14,
+    "championBiomes": [
+      "Kaleidoscopic Reef",
+      "Kaleidoscopic Citadel",
+      "Brutalist Megastructure",
+      "Organic Hyper-Cavern",
+      "Apollonian Coral",
+      "Gyroid Bio-Lattice",
+      "Menger Monolith",
+      "Tessellated Expanse",
+      "Symmetry Cathedral",
+      "Ribbed Orbital Reliquary",
+      "Warped Alien Terrain",
+      "Sculpted Monolith",
+      "Icosahedral Sanctuary"
+    ]
   },
   "generations": [
     {
