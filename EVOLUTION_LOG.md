@@ -15,6 +15,7 @@
 |---:|---:|---:|---:|---:|---:|---:|---:|---|
 | Gen 00 | 14/18 | **0.8065** | 0.6624 | 0.6614 | 0.681 | 92.0 | 8 | `g00-16` Xeno Conduit VIII (Kaleidoscopic Citadel) |
 | Gen 01 | 17/18 | **0.8222** | 0.7402 | 0.7758 | 0.352 | 83.1 | 6 | `g01-14` Gilded Atoll IV (Kaleidoscopic Citadel) |
+| Gen 02 | 17/18 | **0.8222** | 0.6876 | 0.7189 | 0.474 | 93.0 | 6 | `g02-00` Gilded Atoll IV (Kaleidoscopic Citadel) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -23,6 +24,7 @@
 | Gen 01 | `g01-11` Cryo Conduit X | Apollonian Coral | `palette_mutate` | `g00-03` | **+0.0418** (0.742 → 0.784) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 01 | `g01-12` Vesper Crucible I | Apollonian Coral | `point_mutate` | `g00-11` | **+0.0247** (0.780 → 0.805) | tune apollonian, shift lighting |
 | Gen 01 | `g01-09` Cinder Terrace IV | Organic Hyper-Cavern | `palette_mutate` | `g00-09` | **+0.0199** (0.756 → 0.776) | re-harmonize cosine palette, re-tint volumetric sky |
+| Gen 02 | `g02-14` Aether Cairn V | Organic Hyper-Cavern | `fold_inject` | `g01-09` | **+0.0159** (0.776 → 0.792) | inject chamferUnion(+torus) |
 | Gen 01 | `g01-14` Gilded Atoll IV | Kaleidoscopic Citadel | `subtree_crossover` | `g00-16` × `g00-01` | **+0.0157** (0.806 → 0.822) | graft torus from g00-01 into coneRing |
 
 ## Per-Generation Lab Notes
@@ -40,3 +42,10 @@
   - `g01-11` (Apollonian Coral) via `palette_mutate`: **+0.0418** (0.742 → 0.784) — _phase-shift IQ palette, re-tint volumetric sky_
   - `g01-12` (Apollonian Coral) via `point_mutate`: **+0.0247** (0.780 → 0.805) — _tune apollonian, shift lighting_
   - `g01-09` (Organic Hyper-Cavern) via `palette_mutate`: **+0.0199** (0.756 → 0.776) — _re-harmonize cosine palette, re-tint volumetric sky_
+
+### Generation 02
+- **Top Specimen:** `g02-00` **Gilded Atoll IV** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8222**, Novelty **0.328**, **78.8 FPS** (`elite_carry`: Elite survivor from g01-14 (Kaleidoscopic Citadel, fit=0.822))
+- **Active Speciated Biomes (6):** Organic Hyper-Cavern (5), Apollonian Coral (4), Kaleidoscopic Citadel (3), Gyroid Bio-Lattice (3), Symmetry Cathedral (1), Tessellated Expanse (1)
+- **Degenerates Pruned (1):** `g02-16`: chaotic_flicker (delta=0.1896, flip=0.2309)
+- **Notable Mutations:**
+  - `g02-14` (Organic Hyper-Cavern) via `fold_inject`: **+0.0159** (0.776 → 0.792) — _inject chamferUnion(+torus)_

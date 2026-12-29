@@ -163,6 +163,63 @@
           "delta": 0.0157
         }
       ]
+    },
+    {
+      "generation": 2,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 19.6,
+      "stats": {
+        "bestVisualFitness": 0.8222,
+        "meanVisualFitness": 0.6876,
+        "medianVisualFitness": 0.7189,
+        "bestSelectionScore": 0.7083,
+        "meanNovelty": 0.4736,
+        "meanFps": 93,
+        "distinctBiomes": 6,
+        "biomeDistribution": {
+          "Kaleidoscopic Citadel": 3,
+          "Apollonian Coral": 4,
+          "Gyroid Bio-Lattice": 3,
+          "Organic Hyper-Cavern": 5,
+          "Symmetry Cathedral": 1,
+          "Tessellated Expanse": 1
+        }
+      },
+      "champion": {
+        "id": "g02-00",
+        "name": "Gilded Atoll IV",
+        "biome": "Kaleidoscopic Citadel",
+        "visualFitness": 0.8222,
+        "noveltyScore": 0.328,
+        "selectionScore": 0.6531,
+        "fps": 78.8,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g01-14 (Kaleidoscopic Citadel, fit=0.822)"
+      },
+      "disqualified": [
+        {
+          "id": "g02-16",
+          "reason": "chaotic_flicker (delta=0.1896, flip=0.2309)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 2,
+          "childId": "g02-14",
+          "childName": "Aether Cairn V",
+          "biome": "Organic Hyper-Cavern",
+          "parents": [
+            "g01-09"
+          ],
+          "mutationOp": "fold_inject",
+          "mutationSummary": "inject chamferUnion(+torus)",
+          "parentFitness": 0.7758,
+          "childFitness": 0.7917,
+          "delta": 0.0159
+        }
+      ]
     }
   ],
   "nodes": [
@@ -778,6 +835,333 @@
       "selectionScore": 0,
       "fps": 44,
       "thumbPath": null
+    },
+    {
+      "id": "g02-07",
+      "generation": 2,
+      "name": "Xeno Nautilus V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g01-14"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7468,
+      "noveltyScore": 0.5718,
+      "selectionScore": 0.7083,
+      "fps": 80.7,
+      "thumbPath": "evolution/gen-02/thumbs/g02-07.png"
+    },
+    {
+      "id": "g02-17",
+      "generation": 2,
+      "name": "Thalass Canyon IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7786,
+      "noveltyScore": 0.5458,
+      "selectionScore": 0.6954,
+      "fps": 50.5,
+      "thumbPath": "evolution/gen-02/thumbs/g02-17.png"
+    },
+    {
+      "id": "g02-03",
+      "generation": 2,
+      "name": "Aether Labyrinth IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g01-15"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-15 (Apollonian Coral, fit=0.760)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7597,
+      "noveltyScore": 0.5191,
+      "selectionScore": 0.6748,
+      "fps": 66.4,
+      "thumbPath": "evolution/gen-02/thumbs/g02-03.png"
+    },
+    {
+      "id": "g02-00",
+      "generation": 2,
+      "name": "Gilded Atoll IV",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g01-14"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-14 (Kaleidoscopic Citadel, fit=0.822)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8222,
+      "noveltyScore": 0.328,
+      "selectionScore": 0.6531,
+      "fps": 78.8,
+      "thumbPath": "evolution/gen-02/thumbs/g02-00.png"
+    },
+    {
+      "id": "g02-11",
+      "generation": 2,
+      "name": "Gilded Conduit IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g01-11",
+        "g01-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft torus from g01-03 into transform",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7184,
+      "noveltyScore": 0.4675,
+      "selectionScore": 0.6312,
+      "fps": 61.9,
+      "thumbPath": "evolution/gen-02/thumbs/g02-11.png"
+    },
+    {
+      "id": "g02-13",
+      "generation": 2,
+      "name": "Lumen Canopy VIII",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g01-07"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "micro parameter drift",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7608,
+      "noveltyScore": 0.4196,
+      "selectionScore": 0.6301,
+      "fps": 85.1,
+      "thumbPath": "evolution/gen-02/thumbs/g02-13.png"
+    },
+    {
+      "id": "g02-08",
+      "generation": 2,
+      "name": "Orphic Spire II",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g01-00"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->2, optimize steps->69",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7234,
+      "noveltyScore": 0.3818,
+      "selectionScore": 0.5879,
+      "fps": 120.3,
+      "thumbPath": "evolution/gen-02/thumbs/g02-08.png"
+    },
+    {
+      "id": "g02-15",
+      "generation": 2,
+      "name": "Nacre Terrace V",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-09",
+        "g01-07"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft coneRing from g01-07 into coneRing",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7189,
+      "noveltyScore": 0.3907,
+      "selectionScore": 0.5827,
+      "fps": 68.8,
+      "thumbPath": "evolution/gen-02/thumbs/g02-15.png"
+    },
+    {
+      "id": "g02-02",
+      "generation": 2,
+      "name": "Kaelic Orrery V",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g01-03"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-03 (Gyroid Bio-Lattice, fit=0.682)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6817,
+      "noveltyScore": 0.4819,
+      "selectionScore": 0.555,
+      "fps": 114.6,
+      "thumbPath": "evolution/gen-02/thumbs/g02-02.png"
+    },
+    {
+      "id": "g02-10",
+      "generation": 2,
+      "name": "Silica Ziggurat X",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-02",
+        "g01-07"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft gyroid from g01-07 into coneRing",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5342,
+      "noveltyScore": 0.8859,
+      "selectionScore": 0.5476,
+      "fps": 64.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-10.png"
+    },
+    {
+      "id": "g02-09",
+      "generation": 2,
+      "name": "Kaelic Dome VIII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g01-03"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune polarRepeat, swap prim gyroid->roundBox",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6206,
+      "noveltyScore": 0.5338,
+      "selectionScore": 0.5188,
+      "fps": 118.4,
+      "thumbPath": "evolution/gen-02/thumbs/g02-09.png"
+    },
+    {
+      "id": "g02-06",
+      "generation": 2,
+      "name": "Sable Reef IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim torus->apollonian, swap prim apollonian->gyroid, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.551,
+      "noveltyScore": 0.5282,
+      "selectionScore": 0.514,
+      "fps": 88.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-06.png"
+    },
+    {
+      "id": "g02-12",
+      "generation": 2,
+      "name": "Kaelic Labyrinth IX",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-09",
+        "g01-17"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft transform from g01-17 into polarRepeat",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6433,
+      "noveltyScore": 0.3916,
+      "selectionScore": 0.5115,
+      "fps": 126.6,
+      "thumbPath": "evolution/gen-02/thumbs/g02-12.png"
+    },
+    {
+      "id": "g02-04",
+      "generation": 2,
+      "name": "Silica Canopy VIII",
+      "biome": "Tessellated Expanse",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Tessellated Expanse)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.36,
+      "noveltyScore": 0.9075,
+      "selectionScore": 0.4805,
+      "fps": 174.6,
+      "thumbPath": "evolution/gen-02/thumbs/g02-04.png"
+    },
+    {
+      "id": "g02-05",
+      "generation": 2,
+      "name": "Orphic Crown VII",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod twist, optimize steps->83",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7018,
+      "noveltyScore": 0.2638,
+      "selectionScore": 0.4801,
+      "fps": 111.1,
+      "thumbPath": "evolution/gen-02/thumbs/g02-05.png"
+    },
+    {
+      "id": "g02-14",
+      "generation": 2,
+      "name": "Aether Cairn V",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject chamferUnion(+torus)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7917,
+      "noveltyScore": 0.2335,
+      "selectionScore": 0.42,
+      "fps": 82.4,
+      "thumbPath": "evolution/gen-02/thumbs/g02-14.png"
+    },
+    {
+      "id": "g02-01",
+      "generation": 2,
+      "name": "Cinder Terrace IV",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-09 (Organic Hyper-Cavern, fit=0.776)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7758,
+      "noveltyScore": 0.2,
+      "selectionScore": 0.4003,
+      "fps": 89.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-01.png"
+    },
+    {
+      "id": "g02-16",
+      "generation": 2,
+      "name": "Quartz Monolith V",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g01-03",
+        "g01-02"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft polarRepeat from g01-02 into torus",
+      "disqualified": true,
+      "disqualifyReason": "chaotic_flicker (delta=0.1896, flip=0.2309)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 51.5,
+      "thumbPath": "evolution/gen-02/thumbs/g02-16.png"
     }
   ],
   "edges": [
@@ -880,6 +1264,116 @@
       "from": "g00-03",
       "to": "g01-06",
       "op": "point_mutate"
+    },
+    {
+      "from": "g01-14",
+      "to": "g02-07",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-17",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g01-15",
+      "to": "g02-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-14",
+      "to": "g02-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-03",
+      "to": "g02-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-07",
+      "to": "g02-13",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g01-00",
+      "to": "g02-08",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-07",
+      "to": "g02-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-03",
+      "to": "g02-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-02",
+      "to": "g02-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-07",
+      "to": "g02-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-03",
+      "to": "g02-09",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-06",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-12",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-17",
+      "to": "g02-12",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-05",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-14",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-03",
+      "to": "g02-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-02",
+      "to": "g02-16",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
@@ -939,6 +1433,20 @@
       "parentFitness": 0.7799,
       "childFitness": 0.8046,
       "delta": 0.0247
+    },
+    {
+      "generation": 2,
+      "childId": "g02-14",
+      "childName": "Aether Cairn V",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject chamferUnion(+torus)",
+      "parentFitness": 0.7758,
+      "childFitness": 0.7917,
+      "delta": 0.0159
     }
   ]
 }
