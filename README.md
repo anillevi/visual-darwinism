@@ -6,6 +6,26 @@ Visual Darwinism treats 3D procedural worlds as **typed JSON genome ASTs** that 
 
 ---
 
+## What Is This? (In Plain English)
+
+**Visual Darwinism is a digital terrarium where 3D alien worlds evolve on their own**—like biological evolution, except instead of plants and animals competing to survive, computer-generated 3D landscapes mutate, crossbreed, and get judged by how visually interesting they look.
+
+Normally, a 3D artist sculpts a virtual world by hand. Here, each world starts as a tiny piece of **digital "DNA"**—a recipe describing its shapes, origami-like folds, lighting, and color palette:
+
+- **The "DNA" (Genomes):** Like a recipe card—*"take a crystal, fold it like origami, twist it, blend it with a ring, and paint it dusk-blue and gold."*
+- **Natural Selection (The Automated Art Critic):** The system starts with 18 random worlds, takes real snapshots of each one from multiple camera angles, and grades them: *Is it empty or glitchy? Does it have real depth, crisp structure, and harmonious colors? Does it run smoothly?* Broken, flickering, slow, or blank worlds are eliminated.
+- **Evolution & Preventing Clones:** The best and most unique worlds survive, mutate, and "breed" together to produce the next generation. If two worlds look too similar, the system nudges them apart so distinct visual "species" emerge (crystalline reefs, floating geometric citadels, glowing bio-caverns, brutalist megastructures) instead of everything converging to copies of one world.
+- **When Evolution Tried to Cheat:** During an early run, the system discovered a classic evolutionary shortcut—deleting all complex geometry to turn into a giant smooth glowing cube scored high points because it had zero visual noise and ran super fast. Inspecting the real renders caught this reward hacking; updating the critic to require multi-scale interior detail immediately sparked genuine alien cathedrals and coral fractals instead.
+
+### Try It in 15 Seconds
+Open [`docs/index.html`](docs/index.html) in any browser:
+1. **Drag the canvas** to orbit around a live 3D world (or switch to **Free Fly** and use `WASD` to fly inside).
+2. **Move the Real-Time Morph sliders** (like *Domain Fold* or *Cosine Palette Phase*) to bend and repaint the world live.
+3. **Click "Mutate Live" or "Breed Two Worlds"** to combine the DNA of two worlds into a brand-new world on the spot.
+4. **Open the "Lineage & Lab" tab** to explore the full 162-world family tree—red crossed-out dots are worlds that didn't survive, and clicking any surviving ancestor lets you visit it live.
+
+---
+
 ## Featured Evolved Worlds
 
 All 14 curated champions spanning **13 distinct structural biomes** are interactive in real time inside [`docs/index.html`](docs/index.html) (GitHub Pages-ready, zero build step).
