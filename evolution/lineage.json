@@ -367,6 +367,99 @@
           "delta": 0.0166
         }
       ]
+    },
+    {
+      "generation": 5,
+      "populationSize": 18,
+      "validCount": 15,
+      "disqualifiedCount": 3,
+      "elapsedSec": 19.2,
+      "stats": {
+        "bestVisualFitness": 0.7116,
+        "meanVisualFitness": 0.6509,
+        "medianVisualFitness": 0.6414,
+        "bestSelectionScore": 0.6325,
+        "meanNovelty": 0.3885,
+        "meanFps": 109.4,
+        "distinctBiomes": 6,
+        "biomeDistribution": {
+          "Warped Alien Terrain": 2,
+          "Symmetry Cathedral": 4,
+          "Ribbed Orbital Reliquary": 4,
+          "Kaleidoscopic Citadel": 1,
+          "Brutalist Megastructure": 2,
+          "Menger Monolith": 2
+        }
+      },
+      "champion": {
+        "id": "g05-13",
+        "name": "Orphic Citadel IV",
+        "biome": "Symmetry Cathedral",
+        "visualFitness": 0.7116,
+        "noveltyScore": 0.2028,
+        "selectionScore": 0.3107,
+        "fps": 119.7,
+        "mutationOp": "fold_inject",
+        "mutationSummary": "inject smoothSubtract(+octahedron)"
+      },
+      "disqualified": [
+        {
+          "id": "g05-04",
+          "reason": "blank_or_solid (lumaStd=0.0481, colors=50)"
+        },
+        {
+          "id": "g05-05",
+          "reason": "chaotic_flicker (delta=0.1858, flip=0.2255)"
+        },
+        {
+          "id": "g05-09",
+          "reason": "blank_or_solid (lumaStd=0.0447, colors=28)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 5,
+          "childId": "g05-06",
+          "childName": "Lumen Dome VIII",
+          "biome": "Kaleidoscopic Citadel",
+          "parents": [
+            "g04-12"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune twist, adjust camera",
+          "parentFitness": 0.569,
+          "childFitness": 0.6183,
+          "delta": 0.0493
+        },
+        {
+          "generation": 5,
+          "childId": "g05-12",
+          "childName": "Nacre Acropolis I",
+          "biome": "Menger Monolith",
+          "parents": [
+            "g04-13"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->66",
+          "parentFitness": 0.5749,
+          "childFitness": 0.6233,
+          "delta": 0.0484
+        },
+        {
+          "generation": 5,
+          "childId": "g05-16",
+          "childName": "Strata Cenotaph IV",
+          "biome": "Menger Monolith",
+          "parents": [
+            "g04-13"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->62",
+          "parentFitness": 0.5749,
+          "childFitness": 0.6233,
+          "delta": 0.0484
+        }
+      ]
     }
   ],
   "nodes": [
@@ -1962,6 +2055,331 @@
       "selectionScore": 0,
       "fps": 42.5,
       "thumbPath": null
+    },
+    {
+      "id": "g05-01",
+      "generation": 5,
+      "name": "Orphic Atoll IX",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g04-11"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-11 (Warped Alien Terrain, fit=0.681)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6813,
+      "noveltyScore": 0.4595,
+      "selectionScore": 0.6325,
+      "fps": 197.2,
+      "thumbPath": "evolution/gen-05/thumbs/g05-01.png"
+    },
+    {
+      "id": "g05-07",
+      "generation": 5,
+      "name": "Pelagic Obelisk X",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g04-00"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6958,
+      "noveltyScore": 0.4916,
+      "selectionScore": 0.6189,
+      "fps": 97.6,
+      "thumbPath": "evolution/gen-05/thumbs/g05-07.png"
+    },
+    {
+      "id": "g05-08",
+      "generation": 5,
+      "name": "Quartz Nautilus VI",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g04-09",
+        "g04-13"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft roundBox from g04-13 into smoothSubtract",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6414,
+      "noveltyScore": 0.6732,
+      "selectionScore": 0.6164,
+      "fps": 102.9,
+      "thumbPath": "evolution/gen-05/thumbs/g05-08.png"
+    },
+    {
+      "id": "g05-11",
+      "generation": 5,
+      "name": "Nacre Pylon IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g04-10",
+        "g04-08"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g04-08 into hexPrism",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6898,
+      "noveltyScore": 0.4829,
+      "selectionScore": 0.6123,
+      "fps": 81.3,
+      "thumbPath": "evolution/gen-05/thumbs/g05-11.png"
+    },
+    {
+      "id": "g05-10",
+      "generation": 5,
+      "name": "Gilded Nexus II",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g04-11",
+        "g04-02"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft chamferUnion from g04-02 into shell",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6221,
+      "noveltyScore": 0.4655,
+      "selectionScore": 0.5876,
+      "fps": 157.7,
+      "thumbPath": "evolution/gen-05/thumbs/g05-10.png"
+    },
+    {
+      "id": "g05-15",
+      "generation": 5,
+      "name": "Vesper Conduit II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g04-08"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim octahedron->capsule, tune polarRepeat, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.699,
+      "noveltyScore": 0.3308,
+      "selectionScore": 0.5802,
+      "fps": 160.2,
+      "thumbPath": "evolution/gen-05/thumbs/g05-15.png"
+    },
+    {
+      "id": "g05-06",
+      "generation": 5,
+      "name": "Lumen Dome VIII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-12"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune twist, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6183,
+      "noveltyScore": 0.3888,
+      "selectionScore": 0.5617,
+      "fps": 49.9,
+      "thumbPath": "evolution/gen-05/thumbs/g05-06.png"
+    },
+    {
+      "id": "g05-14",
+      "generation": 5,
+      "name": "Aether Pylon II",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5857,
+      "noveltyScore": 0.3872,
+      "selectionScore": 0.3867,
+      "fps": 58.4,
+      "thumbPath": "evolution/gen-05/thumbs/g05-14.png"
+    },
+    {
+      "id": "g05-03",
+      "generation": 5,
+      "name": "Cryo Pylon V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-13 (Brutalist Megastructure, fit=0.575)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5749,
+      "noveltyScore": 0.4074,
+      "selectionScore": 0.3828,
+      "fps": 63.9,
+      "thumbPath": "evolution/gen-05/thumbs/g05-03.png"
+    },
+    {
+      "id": "g05-17",
+      "generation": 5,
+      "name": "Echelon Canopy VII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g04-09"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject chamferUnion(+coneRing)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6443,
+      "noveltyScore": 0.2881,
+      "selectionScore": 0.3359,
+      "fps": 79.1,
+      "thumbPath": "evolution/gen-05/thumbs/g05-17.png"
+    },
+    {
+      "id": "g05-02",
+      "generation": 5,
+      "name": "Xeno Ziggurat VII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g04-09"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-09 (Ribbed Orbital Reliquary, fit=0.641)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6412,
+      "noveltyScore": 0.2714,
+      "selectionScore": 0.3298,
+      "fps": 86.8,
+      "thumbPath": "evolution/gen-05/thumbs/g05-02.png"
+    },
+    {
+      "id": "g05-12",
+      "generation": 5,
+      "name": "Nacre Acropolis I",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->66",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6233,
+      "noveltyScore": 0.3883,
+      "selectionScore": 0.3116,
+      "fps": 129.9,
+      "thumbPath": "evolution/gen-05/thumbs/g05-12.png"
+    },
+    {
+      "id": "g05-16",
+      "generation": 5,
+      "name": "Strata Cenotaph IV",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->62",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6233,
+      "noveltyScore": 0.3883,
+      "selectionScore": 0.3116,
+      "fps": 143.4,
+      "thumbPath": "evolution/gen-05/thumbs/g05-16.png"
+    },
+    {
+      "id": "g05-13",
+      "generation": 5,
+      "name": "Orphic Citadel IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g04-08"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothSubtract(+octahedron)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7116,
+      "noveltyScore": 0.2028,
+      "selectionScore": 0.3107,
+      "fps": 119.7,
+      "thumbPath": "evolution/gen-05/thumbs/g05-13.png"
+    },
+    {
+      "id": "g05-00",
+      "generation": 5,
+      "name": "Cryo Crown IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g04-08"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-08 (Symmetry Cathedral, fit=0.711)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7112,
+      "noveltyScore": 0.2023,
+      "selectionScore": 0.3103,
+      "fps": 113.5,
+      "thumbPath": "evolution/gen-05/thumbs/g05-00.png"
+    },
+    {
+      "id": "g05-04",
+      "generation": 5,
+      "name": "Orphic Pylon III",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Kaleidoscopic Citadel)",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.0481, colors=50)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 124.6,
+      "thumbPath": "evolution/gen-05/thumbs/g05-04.png"
+    },
+    {
+      "id": "g05-05",
+      "generation": 5,
+      "name": "Kaelic Nexus V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": true,
+      "disqualifyReason": "chaotic_flicker (delta=0.1858, flip=0.2255)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 61.5,
+      "thumbPath": "evolution/gen-05/thumbs/g05-05.png"
+    },
+    {
+      "id": "g05-09",
+      "generation": 5,
+      "name": "Vesper Crown VI",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g04-09"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothIntersect(+octahedron)",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.0447, colors=28)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 166.7,
+      "thumbPath": "evolution/gen-05/thumbs/g05-09.png"
     }
   ],
   "edges": [
@@ -2389,6 +2807,106 @@
       "from": "g03-13",
       "to": "g04-07",
       "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-11",
+      "to": "g05-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-00",
+      "to": "g05-07",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-08",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-08",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-10",
+      "to": "g05-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-08",
+      "to": "g05-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-11",
+      "to": "g05-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-02",
+      "to": "g05-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-08",
+      "to": "g05-15",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-12",
+      "to": "g05-06",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-14",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-17",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-12",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-16",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g04-08",
+      "to": "g05-13",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g04-08",
+      "to": "g05-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-05",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-09",
+      "op": "fold_inject"
     }
   ],
   "breakthroughs": [
@@ -2519,6 +3037,48 @@
       "parentFitness": 0.6735,
       "childFitness": 0.6901,
       "delta": 0.0166
+    },
+    {
+      "generation": 5,
+      "childId": "g05-06",
+      "childName": "Lumen Dome VIII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-12"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune twist, adjust camera",
+      "parentFitness": 0.569,
+      "childFitness": 0.6183,
+      "delta": 0.0493
+    },
+    {
+      "generation": 5,
+      "childId": "g05-12",
+      "childName": "Nacre Acropolis I",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->66",
+      "parentFitness": 0.5749,
+      "childFitness": 0.6233,
+      "delta": 0.0484
+    },
+    {
+      "generation": 5,
+      "childId": "g05-16",
+      "childName": "Strata Cenotaph IV",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->3, prune mod kifs, optimize steps->62",
+      "parentFitness": 0.5749,
+      "childFitness": 0.6233,
+      "delta": 0.0484
     }
   ]
 }

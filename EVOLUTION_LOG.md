@@ -18,6 +18,7 @@
 | Gen 02 | 17/18 | **0.6811** | 0.6093 | 0.6033 | 0.414 | 140.5 | 6 | `g02-00` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
 | Gen 03 | 15/18 | **0.7081** | 0.6038 | 0.5873 | 0.511 | 120.5 | 7 | `g03-16` Cinder Hive II (Symmetry Cathedral) |
 | Gen 04 | 17/18 | **0.7112** | 0.6359 | 0.6412 | 0.364 | 144.9 | 7 | `g04-08` Cryo Crown IV (Symmetry Cathedral) |
+| Gen 05 | 15/18 | **0.7116** | 0.6509 | 0.6414 | 0.389 | 109.4 | 6 | `g05-13` Orphic Citadel IV (Symmetry Cathedral) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -26,6 +27,9 @@
 | Gen 03 | `g03-15` Caldera Cairn VII | Symmetry Cathedral | `complexity_prune` | `g02-04` | **+0.1114** (0.580 → 0.691) | prune mod repeat, optimize steps->76 |
 | Gen 03 | `g03-16` Cinder Hive II | Symmetry Cathedral | `subtree_crossover` | `g02-07` × `g02-04` | **+0.0752** (0.633 → 0.708) | graft capsule from g02-04 into shell |
 | Gen 02 | `g02-16` Vesper Cairn VI | Sculpted Monolith | `fold_inject` | `g01-11` | **+0.0555** (0.618 → 0.674) | inject smoothUnion(+torus) |
+| Gen 05 | `g05-06` Lumen Dome VIII | Kaleidoscopic Citadel | `point_mutate` | `g04-12` | **+0.0493** (0.569 → 0.618) | tune twist, adjust camera |
+| Gen 05 | `g05-12` Nacre Acropolis I | Menger Monolith | `complexity_prune` | `g04-13` | **+0.0484** (0.575 → 0.623) | reduce kifs iters->3, prune mod kifs, optimize steps->66 |
+| Gen 05 | `g05-16` Strata Cenotaph IV | Menger Monolith | `complexity_prune` | `g04-13` | **+0.0484** (0.575 → 0.623) | reduce kifs iters->3, prune mod kifs, optimize steps->62 |
 | Gen 03 | `g03-10` Echelon Atoll VI | Warped Alien Terrain | `complexity_prune` | `g02-07` | **+0.0406** (0.633 → 0.673) | prune mod polarRepeat, optimize steps->66 |
 | Gen 04 | `g04-13` Cryo Pylon V | Brutalist Megastructure | `palette_mutate` | `g03-06` | **+0.0270** (0.548 → 0.575) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 04 | `g04-08` Cryo Crown IV | Symmetry Cathedral | `point_mutate` | `g03-15` | **+0.0201** (0.691 → 0.711) | tune capsule, tune octahedron, shift lighting |
@@ -72,3 +76,12 @@
   - `g04-13` (Brutalist Megastructure) via `palette_mutate`: **+0.0270** (0.548 → 0.575) — _phase-shift IQ palette, re-tint volumetric sky_
   - `g04-08` (Symmetry Cathedral) via `point_mutate`: **+0.0201** (0.691 → 0.711) — _tune capsule, tune octahedron, shift lighting_
   - `g04-15` (Warped Alien Terrain) via `point_mutate`: **+0.0166** (0.673 → 0.690) — _tune hexPrism, tune capsule_
+
+### Generation 05
+- **Top Specimen:** `g05-13` **Orphic Citadel IV** (*Symmetry Cathedral*) — Visual Fitness **0.7116**, Novelty **0.203**, **119.7 FPS** (`fold_inject`: inject smoothSubtract(+octahedron))
+- **Active Speciated Biomes (6):** Symmetry Cathedral (4), Ribbed Orbital Reliquary (4), Warped Alien Terrain (2), Brutalist Megastructure (2), Menger Monolith (2), Kaleidoscopic Citadel (1)
+- **Degenerates Pruned (3):** `g05-04`: blank_or_solid (lumaStd=0.0481, colors=50); `g05-05`: chaotic_flicker (delta=0.1858, flip=0.2255); `g05-09`: blank_or_solid (lumaStd=0.0447, colors=28)
+- **Notable Mutations:**
+  - `g05-06` (Kaleidoscopic Citadel) via `point_mutate`: **+0.0493** (0.569 → 0.618) — _tune twist, adjust camera_
+  - `g05-12` (Menger Monolith) via `complexity_prune`: **+0.0484** (0.575 → 0.623) — _reduce kifs iters->3, prune mod kifs, optimize steps->66_
+  - `g05-16` (Menger Monolith) via `complexity_prune`: **+0.0484** (0.575 → 0.623) — _reduce kifs iters->3, prune mod kifs, optimize steps->62_
