@@ -17,6 +17,7 @@
 | Gen 01 | 17/18 | **0.8222** | 0.7402 | 0.7758 | 0.352 | 83.1 | 6 | `g01-14` Gilded Atoll IV (Kaleidoscopic Citadel) |
 | Gen 02 | 17/18 | **0.8222** | 0.6876 | 0.7189 | 0.474 | 93.0 | 6 | `g02-00` Gilded Atoll IV (Kaleidoscopic Citadel) |
 | Gen 03 | 17/18 | **0.8361** | 0.7052 | 0.7428 | 0.424 | 79.6 | 6 | `g03-11` Kaelic Sanctum V (Kaleidoscopic Citadel) |
+| Gen 04 | 17/18 | **0.8361** | 0.7348 | 0.7442 | 0.387 | 79.2 | 5 | `g04-00` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -24,8 +25,10 @@
 |---:|---|---|---|---|---:|---|
 | Gen 03 | `g03-17` Pelagic Cenotaph II | Kaleidoscopic Reef | `subtree_crossover` | `g02-08` × `g02-03` | **+0.0489** (0.760 → 0.809) | graft chamferUnion from g02-03 into roundBox |
 | Gen 01 | `g01-11` Cryo Conduit X | Apollonian Coral | `palette_mutate` | `g00-03` | **+0.0418** (0.742 → 0.784) | phase-shift IQ palette, re-tint volumetric sky |
+| Gen 04 | `g04-13` Thalass Orrery VII | Organic Hyper-Cavern | `fold_inject` | `g03-07` | **+0.0308** (0.718 → 0.749) | inject twist at depth 1 |
 | Gen 01 | `g01-12` Vesper Crucible I | Apollonian Coral | `point_mutate` | `g00-11` | **+0.0247** (0.780 → 0.805) | tune apollonian, shift lighting |
 | Gen 01 | `g01-09` Cinder Terrace IV | Organic Hyper-Cavern | `palette_mutate` | `g00-09` | **+0.0199** (0.756 → 0.776) | re-harmonize cosine palette, re-tint volumetric sky |
+| Gen 04 | `g04-09` Aether Filament IX | Apollonian Coral | `palette_mutate` | `g03-15` | **+0.0162** (0.743 → 0.759) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 02 | `g02-14` Aether Cairn V | Organic Hyper-Cavern | `fold_inject` | `g01-09` | **+0.0159** (0.776 → 0.792) | inject chamferUnion(+torus) |
 | Gen 01 | `g01-14` Gilded Atoll IV | Kaleidoscopic Citadel | `subtree_crossover` | `g00-16` × `g00-01` | **+0.0157** (0.806 → 0.822) | graft torus from g00-01 into coneRing |
 
@@ -58,3 +61,11 @@
 - **Degenerates Pruned (1):** `g03-10`: low_fps (42.8 < 45)
 - **Notable Mutations:**
   - `g03-17` (Kaleidoscopic Reef) via `subtree_crossover`: **+0.0489** (0.760 → 0.809) — _graft chamferUnion from g02-03 into roundBox_
+
+### Generation 04
+- **Top Specimen:** `g04-00` **Kaelic Sanctum V** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8361**, Novelty **0.304**, **71.7 FPS** (`elite_carry`: Elite survivor from g03-11 (Kaleidoscopic Citadel, fit=0.836))
+- **Active Speciated Biomes (5):** Kaleidoscopic Citadel (5), Apollonian Coral (4), Organic Hyper-Cavern (4), Gyroid Bio-Lattice (3), Kaleidoscopic Reef (1)
+- **Degenerates Pruned (1):** `g04-04`: blank_or_solid (lumaStd=0.0733, colors=44)
+- **Notable Mutations:**
+  - `g04-13` (Organic Hyper-Cavern) via `fold_inject`: **+0.0308** (0.718 → 0.749) — _inject twist at depth 1_
+  - `g04-09` (Apollonian Coral) via `palette_mutate`: **+0.0162** (0.743 → 0.759) — _phase-shift IQ palette, re-tint volumetric sky_

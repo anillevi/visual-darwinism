@@ -1,2239 +1,1041 @@
 [
   {
-    "id": "g04-11",
+    "id": "g04-09",
     "generation": 4,
-    "name": "Orphic Atoll IX",
-    "biome": "Warped Alien Terrain",
-    "parents": [
-      "g03-10",
-      "g03-03"
-    ],
-    "mutationOp": "subtree_crossover",
-    "mutationSummary": "graft sphere from g03-03 into smoothSubtract",
-    "seed": 2134141103,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "shell",
-        "thick": 0.1197,
-        "layers": 1,
-        "child": {
-          "kind": "prim",
-          "type": "sphere",
-          "r": 1.2354,
-          "offset": [
-            0.6091,
-            0.1267,
-            -0.2785
-          ],
-          "matId": 0.7822
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4542,
-        0.4543,
-        0.4708
-      ],
-      "b": [
-        0.3945,
-        0.3394,
-        0.332
-      ],
-      "c": [
-        0.9204,
-        0.8744,
-        1.0376
-      ],
-      "d": [
-        0.3009,
-        0.27,
-        0.4235
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.574,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.0977,
-        0.1023,
-        0.1437
-      ],
-      "skyHorizon": [
-        0.1721,
-        0.1646,
-        0.1703
-      ],
-      "fogDensity": 0.0567,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 66,
-      "maxDist": 38.0034,
-      "stepScale": 0.8531
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-08",
-    "generation": 4,
-    "name": "Cryo Crown IV",
-    "biome": "Symmetry Cathedral",
+    "name": "Aether Filament IX",
+    "biome": "Apollonian Coral",
     "parents": [
       "g03-15"
     ],
-    "mutationOp": "point_mutate",
-    "mutationSummary": "tune capsule, tune octahedron, shift lighting",
-    "seed": 1644175731,
-    "tree": {
-      "kind": "mod",
-      "type": "polarRepeat",
-      "count": 5,
-      "radius": 1.1133,
-      "axis": 0,
-      "child": {
-        "kind": "op",
-        "type": "groovedUnion",
-        "k": 0.3225,
-        "left": {
-          "kind": "prim",
-          "type": "capsule",
-          "r": 0.3438,
-          "h": 1.2527,
-          "axis": 1,
-          "offset": [
-            -0.1834,
-            -0.1637,
-            0.3832
-          ],
-          "matId": 0.1833
-        },
-        "right": {
-          "kind": "prim",
-          "type": "octahedron",
-          "s": 1.3983,
-          "offset": [
-            -0.4031,
-            0.0016,
-            0.6338
-          ],
-          "matId": 0.6973
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4493,
-        0.5089,
-        0.4302
-      ],
-      "b": [
-        0.4893,
-        0.4268,
-        0.4179
-      ],
-      "c": [
-        0.7659,
-        0.9905,
-        1.0178
-      ],
-      "d": [
-        0,
-        0.2436,
-        0.3727
-      ],
-      "glowShift": 0.3549,
-      "glowStrength": 0.8056,
-      "glowFalloff": 1.9156,
-      "metallic": 0.5753,
-      "roughness": 0.2696,
-      "trapColorWeight": 0.5144
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1215,
-        0.14,
-        0.1532
-      ],
-      "skyHorizon": [
-        0.0971,
-        0.11,
-        0.1
-      ],
-      "fogDensity": 0.0568,
-      "fogColorMix": 0.7966,
-      "volumetricScatter": 0.4081,
-      "sunDir": [
-        0.7416,
-        0.3128,
-        0.8111
-      ],
-      "sunColor": [
-        0.8755,
-        0.983,
-        0.8263
-      ],
-      "aoStrength": 0.9012,
-      "shadowSoftness": 9.1704,
-      "rimStrength": 0.6913
-    },
-    "camera": {
-      "radius": 5.2652,
-      "height": 1.8538,
-      "heightAmp": 0.8658,
-      "speed": 0.2493,
-      "fov": 1.4335,
-      "lookHeight": 0.0104,
-      "rollAmp": 0.0899,
-      "orbitMode": "orbital"
-    },
-    "render": {
-      "maxSteps": 76,
-      "maxDist": 34.8136,
-      "stepScale": 0.8613
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-09",
-    "generation": 4,
-    "name": "Xeno Ziggurat VII",
-    "biome": "Ribbed Orbital Reliquary",
-    "parents": [
-      "g03-13"
-    ],
-    "mutationOp": "point_mutate",
-    "mutationSummary": "swap prim capsule->roundBox, adjust camera",
-    "seed": 1797297704,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 9,
-        "radius": 1.0214,
-        "axis": 2,
-        "child": {
-          "kind": "mod",
-          "type": "shell",
-          "thick": 0.1197,
-          "layers": 1,
-          "child": {
-            "kind": "op",
-            "type": "smoothSubtract",
-            "k": 0.2703,
-            "left": {
-              "kind": "prim",
-              "type": "hexPrism",
-              "h1": 0.8434,
-              "h2": 0.7906,
-              "offset": [
-                0.1502,
-                0.2044,
-                -0.581
-              ],
-              "matId": 0.909
-            },
-            "right": {
-              "kind": "prim",
-              "type": "roundBox",
-              "size": [
-                1.2148,
-                1.2265,
-                1.1475
-              ],
-              "round": 0.1568,
-              "offset": [
-                0.0941,
-                -0.1815,
-                -0.0734
-              ],
-              "matId": 0.2064
-            }
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4872,
-        0.3835,
-        0.3861
-      ],
-      "b": [
-        0.3299,
-        0.3148,
-        0.3443
-      ],
-      "c": [
-        1.1082,
-        0.9323,
-        0.8254
-      ],
-      "d": [
-        0.0256,
-        0.305,
-        0.6734
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.3716,
-      "height": 1.7931,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.3976,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 67,
-      "maxDist": 38.0034,
-      "stepScale": 0.8531
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-10",
-    "generation": 4,
-    "name": "Orphic Basilica IV",
-    "biome": "Ribbed Orbital Reliquary",
-    "parents": [
-      "g03-13"
-    ],
-    "mutationOp": "complexity_prune",
-    "mutationSummary": "optimize steps->62",
-    "seed": 912765496,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 9,
-        "radius": 1.0214,
-        "axis": 2,
-        "child": {
-          "kind": "mod",
-          "type": "shell",
-          "thick": 0.1197,
-          "layers": 1,
-          "child": {
-            "kind": "op",
-            "type": "smoothSubtract",
-            "k": 0.2703,
-            "left": {
-              "kind": "prim",
-              "type": "hexPrism",
-              "h1": 0.8434,
-              "h2": 0.7906,
-              "offset": [
-                0.1502,
-                0.2044,
-                -0.581
-              ],
-              "matId": 0.909
-            },
-            "right": {
-              "kind": "prim",
-              "type": "capsule",
-              "r": 0.3104,
-              "h": 1.372,
-              "axis": 2,
-              "offset": [
-                0.4144,
-                0.0506,
-                -0.6818
-              ],
-              "matId": 0.2064
-            }
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4872,
-        0.3835,
-        0.3861
-      ],
-      "b": [
-        0.3299,
-        0.3148,
-        0.3443
-      ],
-      "c": [
-        1.1082,
-        0.9323,
-        0.8254
-      ],
-      "d": [
-        0.0256,
-        0.305,
-        0.6734
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 62,
-      "maxDist": 38.0034,
-      "stepScale": 0.8931
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-13",
-    "generation": 4,
-    "name": "Cryo Pylon V",
-    "biome": "Brutalist Megastructure",
-    "parents": [
-      "g03-06"
-    ],
     "mutationOp": "palette_mutate",
     "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
-    "seed": 1040865511,
-    "tree": {
-      "kind": "mod",
-      "type": "transform",
-      "pos": [
-        0.4751,
-        0.0861,
-        0.3737
-      ],
-      "rot": [
-        -0.3433,
-        0.6936,
-        -0.8507
-      ],
-      "scale": 0.8799,
-      "spinSpeed": -0.0082,
-      "child": {
-        "kind": "mod",
-        "type": "kifs",
-        "iters": 4,
-        "scale": 2.0022,
-        "offset": [
-          1.3238,
-          0.6786,
-          0.7446
-        ],
-        "rot1": 0.7472,
-        "rot2": 0.1013,
-        "foldType": "box",
-        "child": {
-          "kind": "op",
-          "type": "chamferUnion",
-          "r": 0.0953,
-          "left": {
-            "kind": "prim",
-            "type": "roundBox",
-            "size": [
-              1.0216,
-              0.9124,
-              0.6421
-            ],
-            "round": 0.1309,
-            "offset": [
-              0.4259,
-              -0.1106,
-              -0.4545
-            ],
-            "matId": 0.4016
-          },
-          "right": {
-            "kind": "prim",
-            "type": "menger",
-            "iters": 2,
-            "scale": 1.6528,
-            "offset": [
-              0,
-              0,
-              0
-            ],
-            "matId": 0.6186
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.5196,
-        0.3795,
-        0.2721
-      ],
-      "b": [
-        0.54,
-        0.1915,
-        0.3386
-      ],
-      "c": [
-        0.677,
-        0.8022,
-        0.6566
-      ],
-      "d": [
-        0.7436,
-        0.9121,
-        0.1087
-      ],
-      "glowShift": 0.7244,
-      "glowStrength": 0.8391,
-      "glowFalloff": 2.1482,
-      "metallic": 0.3071,
-      "roughness": 0.6255,
-      "trapColorWeight": 0.8439
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1031,
-        0.0807,
-        0.0999
-      ],
-      "skyHorizon": [
-        0.1841,
-        0.1108,
-        0.1029
-      ],
-      "fogDensity": 0.0512,
-      "fogColorMix": 0.5223,
-      "volumetricScatter": 0.4299,
-      "sunDir": [
-        0.1588,
-        0.6458,
-        0.4194
-      ],
-      "sunColor": [
-        1.0089,
-        0.8572,
-        0.8026
-      ],
-      "aoStrength": 0.919,
-      "shadowSoftness": 8.8427,
-      "rimStrength": 0.7135
-    },
-    "camera": {
-      "radius": 4.9083,
-      "height": 1.0215,
-      "heightAmp": 1.0365,
-      "speed": 0.2162,
-      "fov": 1.4945,
-      "lookHeight": -0.0318,
-      "rollAmp": 0.0653,
-      "orbitMode": "pendulum"
-    },
-    "render": {
-      "maxSteps": 72,
-      "maxDist": 33.0887,
-      "stepScale": 0.7712
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-12",
-    "generation": 4,
-    "name": "Cinder Orrery VI",
-    "biome": "Kaleidoscopic Citadel",
-    "parents": [
-      "g03-17"
-    ],
-    "mutationOp": "fold_inject",
-    "mutationSummary": "inject twist at depth 1",
-    "seed": 1045688560,
-    "tree": {
-      "kind": "mod",
-      "type": "transform",
-      "pos": [
-        0.4751,
-        0.0861,
-        0.3737
-      ],
-      "rot": [
-        -0.3433,
-        0.6936,
-        -0.8507
-      ],
-      "scale": 0.8799,
-      "spinSpeed": -0.0082,
-      "child": {
-        "kind": "mod",
-        "type": "twist",
-        "amount": 0.418,
-        "axis": 1,
-        "animated": false,
-        "child": {
-          "kind": "mod",
-          "type": "kifs",
-          "iters": 4,
-          "scale": 2.0022,
-          "offset": [
-            1.3238,
-            0.6786,
-            0.7446
-          ],
-          "rot1": 0.7472,
-          "rot2": 0.1013,
-          "foldType": "box",
-          "child": {
-            "kind": "op",
-            "type": "chamferUnion",
-            "r": 0.1648,
-            "left": {
-              "kind": "prim",
-              "type": "roundBox",
-              "size": [
-                0.4592,
-                1.3213,
-                0.7172
-              ],
-              "round": 0.1354,
-              "offset": [
-                -0.0631,
-                -0.4899,
-                0.4867
-              ],
-              "matId": 0.0939
-            },
-            "right": {
-              "kind": "prim",
-              "type": "capsule",
-              "r": 0.2861,
-              "h": 0.7241,
-              "axis": 2,
-              "offset": [
-                0.1149,
-                0.3042,
-                0.3632
-              ],
-              "matId": 0.3204
-            }
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4932,
-        0.4352,
-        0.3523
-      ],
-      "b": [
-        0.4751,
-        0.3806,
-        0.3019
-      ],
-      "c": [
-        0.9395,
-        0.8658,
-        0.7739
-      ],
-      "d": [
-        0.1493,
-        0.2127,
-        0.4721
-      ],
-      "glowShift": 0.5013,
-      "glowStrength": 0.7024,
-      "glowFalloff": 2.1482,
-      "metallic": 0.2411,
-      "roughness": 0.5051,
-      "trapColorWeight": 0.8439
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.0918,
-        0.0958,
-        0.1146
-      ],
-      "skyHorizon": [
-        0.1645,
-        0.1455,
-        0.1382
-      ],
-      "fogDensity": 0.0512,
-      "fogColorMix": 0.5223,
-      "volumetricScatter": 0.4602,
-      "sunDir": [
-        0.1588,
-        0.6458,
-        0.4194
-      ],
-      "sunColor": [
-        1.0089,
-        0.8572,
-        0.8026
-      ],
-      "aoStrength": 0.919,
-      "shadowSoftness": 8.8427,
-      "rimStrength": 0.7135
-    },
-    "camera": {
-      "radius": 4.9083,
-      "height": 1.0215,
-      "heightAmp": 1.0365,
-      "speed": 0.2162,
-      "fov": 1.4945,
-      "lookHeight": -0.0318,
-      "rollAmp": 0.0653,
-      "orbitMode": "pendulum"
-    },
-    "render": {
-      "maxSteps": 67,
-      "maxDist": 33.0887,
-      "stepScale": 0.8112
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-04",
-    "generation": 4,
-    "name": "Pelagic Basilica II",
-    "biome": "Ribbed Orbital Reliquary",
-    "parents": [],
-    "mutationOp": "seed",
-    "mutationSummary": "Biodiversity immigrant (Ribbed Orbital Reliquary)",
-    "seed": 627741624,
-    "tree": {
-      "kind": "mod",
-      "type": "warp",
-      "freq": 1.8535,
-      "amp": 0.1146,
-      "speed": 0.6747,
-      "child": {
-        "kind": "mod",
-        "type": "twist",
-        "amount": 0.3312,
-        "axis": 1,
-        "animated": false,
-        "child": {
-          "kind": "op",
-          "type": "smoothUnion",
-          "k": 0.407,
-          "left": {
-            "kind": "mod",
-            "type": "polarRepeat",
-            "count": 10,
-            "radius": 1.5239,
-            "axis": 0,
-            "child": {
-              "kind": "prim",
-              "type": "capsule",
-              "r": 0.3777,
-              "h": 0.8252,
-              "axis": 0,
-              "offset": [
-                -0.5724,
-                -0.0127,
-                0.4733
-              ],
-              "matId": 0.2584
-            }
-          },
-          "right": {
-            "kind": "mod",
-            "type": "shell",
-            "thick": 0.0786,
-            "layers": 1,
-            "child": {
-              "kind": "prim",
-              "type": "coneRing",
-              "r": 0.8759,
-              "h": 0.9757,
-              "t": 0.2352,
-              "offset": [
-                0.4771,
-                0.0601,
-                -0.2688
-              ],
-              "matId": 0.1561
-            }
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.397,
-        0.4601,
-        0.5108
-      ],
-      "b": [
-        0.43,
-        0.3416,
-        0.3427
-      ],
-      "c": [
-        1.0206,
-        1.1466,
-        0.9335
-      ],
-      "d": [
-        0.2212,
-        0.2082,
-        0.3897
-      ],
-      "glowShift": 0.7808,
-      "glowStrength": 0.5825,
-      "glowFalloff": 1.3734,
-      "metallic": 0.4258,
-      "roughness": 0.4596,
-      "trapColorWeight": 0.8507
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1286,
-        0.1467,
-        0.1854
-      ],
-      "skyHorizon": [
-        0.1188,
-        0.1376,
-        0.1637
-      ],
-      "fogDensity": 0.0612,
-      "fogColorMix": 0.5932,
-      "volumetricScatter": 0.4784,
-      "sunDir": [
-        0.8383,
-        0.5549,
-        -0.827
-      ],
-      "sunColor": [
-        0.9884,
-        0.9939,
-        0.8846
-      ],
-      "aoStrength": 0.7504,
-      "shadowSoftness": 15.5621,
-      "rimStrength": 0.4157
-    },
-    "camera": {
-      "radius": 4.7636,
-      "height": 1.0626,
-      "heightAmp": 0.9783,
-      "speed": 0.2006,
-      "fov": 1.3421,
-      "lookHeight": 0.0513,
-      "rollAmp": 0.0774,
-      "orbitMode": "flythrough"
-    },
-    "render": {
-      "maxSteps": 88,
-      "maxDist": 38.4336,
-      "stepScale": 0.8073
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-02",
-    "generation": 4,
-    "name": "Strata Terrace VIII",
-    "biome": "Sculpted Monolith",
-    "parents": [
-      "g03-03"
-    ],
-    "mutationOp": "elite_carry",
-    "mutationSummary": "Elite survivor from g03-03 (Sculpted Monolith, fit=0.565)",
-    "seed": 1838287644,
+    "seed": 1856275182,
     "tree": {
       "kind": "op",
-      "type": "chamferUnion",
-      "r": 0.1917,
+      "type": "smoothUnion",
+      "k": 0.4466,
       "left": {
-        "kind": "prim",
-        "type": "coneRing",
-        "r": 0.8122,
-        "h": 0.6439,
-        "t": 0.1324,
-        "offset": [
-          -0.62,
-          -0.2835,
-          0.478
-        ],
-        "matId": 0.3909
-      },
-      "right": {
-        "kind": "prim",
-        "type": "sphere",
-        "r": 1.2354,
-        "offset": [
-          0.6091,
-          0.1267,
-          -0.2785
-        ],
-        "matId": 0.7822
-      }
-    },
-    "palette": {
-      "a": [
-        0.4243,
-        0.5185,
-        0.5477
-      ],
-      "b": [
-        0.4532,
-        0.3617,
-        0.3208
-      ],
-      "c": [
-        0.75,
-        0.8219,
-        1.2301
-      ],
-      "d": [
-        0.5507,
-        0.2383,
-        0.1966
-      ],
-      "glowShift": 0.5038,
-      "glowStrength": 0.5542,
-      "glowFalloff": 1.949,
-      "metallic": 0.4405,
-      "roughness": 0.193,
-      "trapColorWeight": 0.6874
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.0879,
-        0.103,
-        0.1605
-      ],
-      "skyHorizon": [
-        0.1933,
-        0.2077,
-        0.2103
-      ],
-      "fogDensity": 0.0577,
-      "fogColorMix": 0.7781,
-      "volumetricScatter": 0.5907,
-      "sunDir": [
-        0.4479,
-        0.8748,
-        -0.4147
-      ],
-      "sunColor": [
-        0.9901,
-        0.8304,
-        0.9249
-      ],
-      "aoStrength": 0.9349,
-      "shadowSoftness": 13.0257,
-      "rimStrength": 0.6075
-    },
-    "camera": {
-      "radius": 5.6619,
-      "height": 0.309,
-      "heightAmp": 1.0044,
-      "speed": 0.2364,
-      "fov": 1.2313,
-      "lookHeight": 0.2354,
-      "rollAmp": 0.0768,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 83,
-      "maxDist": 42.848,
-      "stepScale": 0.8822
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-00",
-    "generation": 4,
-    "name": "Cinder Hive II",
-    "biome": "Symmetry Cathedral",
-    "parents": [
-      "g03-16"
-    ],
-    "mutationOp": "elite_carry",
-    "mutationSummary": "Elite survivor from g03-16 (Symmetry Cathedral, fit=0.708)",
-    "seed": 1534076505,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 9,
-        "radius": 1.0214,
-        "axis": 2,
-        "child": {
-          "kind": "prim",
-          "type": "capsule",
-          "r": 0.272,
-          "h": 1.2527,
-          "axis": 2,
-          "offset": [
-            -0.1834,
-            -0.1637,
-            0.3832
-          ],
-          "matId": 0.1833
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4715,
-        0.4356,
-        0.4044
-      ],
-      "b": [
-        0.3961,
-        0.3613,
-        0.3749
-      ],
-      "c": [
-        0.9661,
-        0.9565,
-        0.9053
-      ],
-      "d": [
-        0.015,
-        0.2795,
-        0.5486
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.683,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 77,
-      "maxDist": 38.0034,
-      "stepScale": 0.8131
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-05",
-    "generation": 4,
-    "name": "Kaelic Sanctum VIII",
-    "biome": "Symmetry Cathedral",
-    "parents": [
-      "g03-16"
-    ],
-    "mutationOp": "fold_inject",
-    "mutationSummary": "inject twist at depth 1",
-    "seed": 1621573393,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "twist",
-        "amount": -0.6561,
-        "axis": 1,
-        "animated": false,
-        "child": {
-          "kind": "mod",
-          "type": "polarRepeat",
-          "count": 9,
-          "radius": 1.0214,
-          "axis": 2,
-          "child": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.272,
-            "h": 1.2527,
-            "axis": 2,
-            "offset": [
-              -0.1834,
-              -0.1637,
-              0.3832
-            ],
-            "matId": 0.1833
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4715,
-        0.4356,
-        0.4044
-      ],
-      "b": [
-        0.3961,
-        0.3613,
-        0.3749
-      ],
-      "c": [
-        0.9661,
-        0.9565,
-        0.9053
-      ],
-      "d": [
-        0.015,
-        0.2795,
-        0.5486
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.683,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 77,
-      "maxDist": 38.0034,
-      "stepScale": 0.8131
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-14",
-    "generation": 4,
-    "name": "Gilded Vessel X",
-    "biome": "Symmetry Cathedral",
-    "parents": [
-      "g03-16"
-    ],
-    "mutationOp": "palette_mutate",
-    "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
-    "seed": 438775838,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 9,
-        "radius": 1.0214,
-        "axis": 2,
-        "child": {
-          "kind": "prim",
-          "type": "capsule",
-          "r": 0.272,
-          "h": 1.2527,
-          "axis": 2,
-          "offset": [
-            -0.1834,
-            -0.1637,
-            0.3832
-          ],
-          "matId": 0.1833
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4715,
-        0.4356,
-        0.4044
-      ],
-      "b": [
-        0.4751,
-        0.3098,
-        0.3555
-      ],
-      "c": [
-        0.9972,
-        1.1401,
-        0.8341
-      ],
-      "d": [
-        0.9955,
-        0.1694,
-        0.5519
-      ],
-      "glowShift": 0.3825,
-      "glowStrength": 0.7507,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4942,
-      "roughness": 0.1998,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.0954,
-        0.0897,
-        0.129
-      ],
-      "skyHorizon": [
-        0.2158,
-        0.1797,
-        0.1772
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.3082,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 77,
-      "maxDist": 38.0034,
-      "stepScale": 0.8131
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-15",
-    "generation": 4,
-    "name": "Strata Cairn I",
-    "biome": "Warped Alien Terrain",
-    "parents": [
-      "g03-10"
-    ],
-    "mutationOp": "point_mutate",
-    "mutationSummary": "tune hexPrism, tune capsule",
-    "seed": 6067372,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "shell",
-        "thick": 0.1197,
-        "layers": 1,
-        "child": {
-          "kind": "op",
-          "type": "smoothSubtract",
-          "k": 0.2703,
-          "left": {
-            "kind": "prim",
-            "type": "hexPrism",
-            "h1": 1.0355,
-            "h2": 0.7906,
-            "offset": [
-              0.2304,
-              0.0421,
-              -0.384
-            ],
-            "matId": 0.909
-          },
-          "right": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.2899,
-            "h": 1.372,
-            "axis": 1,
-            "offset": [
-              0.4864,
-              -0.0919,
-              -0.4748
-            ],
-            "matId": 0.2373
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4872,
-        0.3835,
-        0.3861
-      ],
-      "b": [
-        0.3299,
-        0.3148,
-        0.3443
-      ],
-      "c": [
-        1.1082,
-        0.9323,
-        0.8254
-      ],
-      "d": [
-        0.0256,
-        0.305,
-        0.6734
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 66,
-      "maxDist": 38.0034,
-      "stepScale": 0.8531
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-06",
-    "generation": 4,
-    "name": "Strata Conduit IV",
-    "biome": "Sculpted Monolith",
-    "parents": [
-      "g03-10"
-    ],
-    "mutationOp": "complexity_prune",
-    "mutationSummary": "prune mod twist, optimize steps->58",
-    "seed": 1436634458,
-    "tree": {
-      "kind": "mod",
-      "type": "shell",
-      "thick": 0.1197,
-      "layers": 1,
-      "child": {
         "kind": "op",
-        "type": "smoothSubtract",
-        "k": 0.2703,
+        "type": "smoothUnion",
+        "k": 0.4466,
         "left": {
           "kind": "prim",
-          "type": "hexPrism",
-          "h1": 0.8434,
-          "h2": 0.7906,
+          "type": "apollonian",
+          "iters": 4,
+          "scale": 1.3938,
+          "c": 1.0464,
           "offset": [
-            0.1502,
-            0.2044,
-            -0.581
+            0,
+            0,
+            0
           ],
-          "matId": 0.909
+          "matId": 0.5547
         },
         "right": {
           "kind": "prim",
-          "type": "capsule",
-          "r": 0.3104,
-          "h": 1.372,
-          "axis": 2,
+          "type": "torus",
+          "R": 1.2315,
+          "r": 0.27,
+          "axis": 1,
           "offset": [
-            0.4144,
-            0.0506,
-            -0.6818
+            -0.6702,
+            0.4787,
+            0.1882
           ],
-          "matId": 0.2064
+          "matId": 0.8591
+        }
+      },
+      "right": {
+        "kind": "mod",
+        "type": "transform",
+        "pos": [
+          -0.1236,
+          -0.3289,
+          -0.459
+        ],
+        "rot": [
+          0.5623,
+          0.1095,
+          0.8588
+        ],
+        "scale": 0.9015,
+        "spinSpeed": 0.1879,
+        "child": {
+          "kind": "prim",
+          "type": "torus",
+          "R": 0.7771,
+          "r": 0.3372,
+          "axis": 0,
+          "offset": [
+            -0.5481,
+            -0.4054,
+            -0.6581
+          ],
+          "matId": 0.4787
         }
       }
     },
     "palette": {
       "a": [
-        0.4872,
-        0.3835,
-        0.3861
+        0.3624,
+        0.4154,
+        0.4657
       ],
       "b": [
-        0.3299,
-        0.3148,
-        0.3443
+        0.4286,
+        0.3657,
+        0.4913
       ],
       "c": [
-        1.1082,
-        0.9323,
-        0.8254
+        0.899,
+        0.6587,
+        0.7474
       ],
       "d": [
-        0.0256,
-        0.305,
-        0.6734
+        0.5194,
+        0.5894,
+        0.7474
       ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
+      "glowShift": 0.2949,
+      "glowStrength": 0.8456,
+      "glowFalloff": 1.6596,
+      "metallic": 0.08,
+      "roughness": 0.2551,
+      "trapColorWeight": 0.4573
     },
     "atmosphere": {
       "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
+        0.078,
+        0.0865,
+        0.1425
       ],
       "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
+        0.1095,
+        0.1136,
+        0.1351
       ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
+      "fogDensity": 0.0578,
+      "fogColorMix": 0.8201,
+      "volumetricScatter": 0.4131,
       "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
+        -0.3441,
+        0.6556,
+        0.5004
       ],
       "sunColor": [
-        1.0458,
+        1.0792,
         0.9769,
-        0.971
+        0.8651
       ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
+      "aoStrength": 0.9316,
+      "shadowSoftness": 7.7745,
+      "rimStrength": 0.4687
     },
     "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
+      "radius": 4.4213,
+      "height": 1.2641,
+      "heightAmp": 0.4625,
+      "speed": 0.2149,
+      "fov": 1.4436,
+      "lookHeight": -0.2121,
+      "rollAmp": 0.0924,
       "orbitMode": "helix"
     },
     "render": {
-      "maxSteps": 58,
-      "maxDist": 38.0034,
-      "stepScale": 0.8931
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-17",
-    "generation": 4,
-    "name": "Nacre Canyon III",
-    "biome": "Tessellated Expanse",
-    "parents": [
-      "g03-01"
-    ],
-    "mutationOp": "complexity_prune",
-    "mutationSummary": "optimize steps->77",
-    "seed": 1415297485,
-    "tree": {
-      "kind": "mod",
-      "type": "repeat",
-      "cell": [
-        4.6634,
-        4.0253,
-        3.843
-      ],
-      "limit": [
-        2,
-        0,
-        2
-      ],
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 5,
-        "radius": 1.1133,
-        "axis": 0,
-        "child": {
-          "kind": "op",
-          "type": "groovedUnion",
-          "k": 0.3225,
-          "left": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.272,
-            "h": 1.2527,
-            "axis": 2,
-            "offset": [
-              -0.1834,
-              -0.1637,
-              0.3832
-            ],
-            "matId": 0.1833
-          },
-          "right": {
-            "kind": "prim",
-            "type": "octahedron",
-            "s": 1.3866,
-            "offset": [
-              -0.4031,
-              0.0016,
-              0.6338
-            ],
-            "matId": 0.6973
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4493,
-        0.5089,
-        0.4302
-      ],
-      "b": [
-        0.4893,
-        0.4268,
-        0.4179
-      ],
-      "c": [
-        0.7659,
-        0.9905,
-        1.0178
-      ],
-      "d": [
-        0,
-        0.2436,
-        0.3727
-      ],
-      "glowShift": 0.3549,
-      "glowStrength": 0.8056,
-      "glowFalloff": 1.9156,
-      "metallic": 0.5753,
-      "roughness": 0.2696,
-      "trapColorWeight": 0.5144
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1215,
-        0.14,
-        0.1532
-      ],
-      "skyHorizon": [
-        0.0971,
-        0.11,
-        0.1
-      ],
-      "fogDensity": 0.043,
-      "fogColorMix": 0.7966,
-      "volumetricScatter": 0.3558,
-      "sunDir": [
-        0.5286,
-        0.494,
-        0.8536
-      ],
-      "sunColor": [
-        0.8755,
-        0.983,
-        0.8263
-      ],
-      "aoStrength": 0.9012,
-      "shadowSoftness": 9.1704,
-      "rimStrength": 0.6913
-    },
-    "camera": {
-      "radius": 5.2652,
-      "height": 1.8538,
-      "heightAmp": 0.8658,
-      "speed": 0.2493,
-      "fov": 1.4335,
-      "lookHeight": 0.0104,
-      "rollAmp": 0.0899,
-      "orbitMode": "orbital"
-    },
-    "render": {
-      "maxSteps": 77,
-      "maxDist": 34.8136,
-      "stepScale": 0.8613
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-01",
-    "generation": 4,
-    "name": "Echelon Atoll VI",
-    "biome": "Warped Alien Terrain",
-    "parents": [
-      "g03-10"
-    ],
-    "mutationOp": "elite_carry",
-    "mutationSummary": "Elite survivor from g03-10 (Warped Alien Terrain, fit=0.673)",
-    "seed": 145346962,
-    "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
-        "kind": "mod",
-        "type": "shell",
-        "thick": 0.1197,
-        "layers": 1,
-        "child": {
-          "kind": "op",
-          "type": "smoothSubtract",
-          "k": 0.2703,
-          "left": {
-            "kind": "prim",
-            "type": "hexPrism",
-            "h1": 0.8434,
-            "h2": 0.7906,
-            "offset": [
-              0.1502,
-              0.2044,
-              -0.581
-            ],
-            "matId": 0.909
-          },
-          "right": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.3104,
-            "h": 1.372,
-            "axis": 2,
-            "offset": [
-              0.4144,
-              0.0506,
-              -0.6818
-            ],
-            "matId": 0.2064
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4872,
-        0.3835,
-        0.3861
-      ],
-      "b": [
-        0.3299,
-        0.3148,
-        0.3443
-      ],
-      "c": [
-        1.1082,
-        0.9323,
-        0.8254
-      ],
-      "d": [
-        0.0256,
-        0.305,
-        0.6734
-      ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
-      ],
-      "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
-      ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
-      "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
-      ],
-      "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
-      ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
-    },
-    "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
-      "orbitMode": "helix"
-    },
-    "render": {
-      "maxSteps": 66,
-      "maxDist": 38.0034,
-      "stepScale": 0.8531
-    },
-    "version": 1
-  },
-  {
-    "id": "g04-03",
-    "generation": 4,
-    "name": "Strata Pylon I",
-    "biome": "Tessellated Expanse",
-    "parents": [
-      "g03-01"
-    ],
-    "mutationOp": "elite_carry",
-    "mutationSummary": "Elite survivor from g03-01 (Tessellated Expanse, fit=0.580)",
-    "seed": 638546563,
-    "tree": {
-      "kind": "mod",
-      "type": "repeat",
-      "cell": [
-        4.6634,
-        4.0253,
-        3.843
-      ],
-      "limit": [
-        2,
-        0,
-        2
-      ],
-      "child": {
-        "kind": "mod",
-        "type": "polarRepeat",
-        "count": 5,
-        "radius": 1.1133,
-        "axis": 0,
-        "child": {
-          "kind": "op",
-          "type": "groovedUnion",
-          "k": 0.3225,
-          "left": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.272,
-            "h": 1.2527,
-            "axis": 2,
-            "offset": [
-              -0.1834,
-              -0.1637,
-              0.3832
-            ],
-            "matId": 0.1833
-          },
-          "right": {
-            "kind": "prim",
-            "type": "octahedron",
-            "s": 1.3866,
-            "offset": [
-              -0.4031,
-              0.0016,
-              0.6338
-            ],
-            "matId": 0.6973
-          }
-        }
-      }
-    },
-    "palette": {
-      "a": [
-        0.4493,
-        0.5089,
-        0.4302
-      ],
-      "b": [
-        0.4893,
-        0.4268,
-        0.4179
-      ],
-      "c": [
-        0.7659,
-        0.9905,
-        1.0178
-      ],
-      "d": [
-        0,
-        0.2436,
-        0.3727
-      ],
-      "glowShift": 0.3549,
-      "glowStrength": 0.8056,
-      "glowFalloff": 1.9156,
-      "metallic": 0.5753,
-      "roughness": 0.2696,
-      "trapColorWeight": 0.5144
-    },
-    "atmosphere": {
-      "skyTop": [
-        0.1215,
-        0.14,
-        0.1532
-      ],
-      "skyHorizon": [
-        0.0971,
-        0.11,
-        0.1
-      ],
-      "fogDensity": 0.043,
-      "fogColorMix": 0.7966,
-      "volumetricScatter": 0.3558,
-      "sunDir": [
-        0.5286,
-        0.494,
-        0.8536
-      ],
-      "sunColor": [
-        0.8755,
-        0.983,
-        0.8263
-      ],
-      "aoStrength": 0.9012,
-      "shadowSoftness": 9.1704,
-      "rimStrength": 0.6913
-    },
-    "camera": {
-      "radius": 5.2652,
-      "height": 1.8538,
-      "heightAmp": 0.8658,
-      "speed": 0.2493,
-      "fov": 1.4335,
-      "lookHeight": 0.0104,
-      "rollAmp": 0.0899,
-      "orbitMode": "orbital"
-    },
-    "render": {
-      "maxSteps": 87,
-      "maxDist": 34.8136,
-      "stepScale": 0.8213
+      "maxSteps": 86,
+      "maxDist": 34.719,
+      "stepScale": 0.8391
     },
     "version": 1
   },
   {
     "id": "g04-16",
     "generation": 4,
-    "name": "Sable Sanctum III",
-    "biome": "Warped Alien Terrain",
+    "name": "Quartz Dome VII",
+    "biome": "Apollonian Coral",
     "parents": [
-      "g03-10"
+      "g03-06"
     ],
-    "mutationOp": "complexity_prune",
-    "mutationSummary": "optimize steps->58",
-    "seed": 1148283712,
+    "mutationOp": "palette_mutate",
+    "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+    "seed": 1385073063,
     "tree": {
-      "kind": "mod",
-      "type": "twist",
-      "amount": 0.3845,
-      "axis": 0,
-      "animated": true,
-      "child": {
+      "kind": "op",
+      "type": "smoothUnion",
+      "k": 0.4466,
+      "left": {
+        "kind": "prim",
+        "type": "apollonian",
+        "iters": 4,
+        "scale": 1.3938,
+        "c": 1.0464,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "matId": 0.5547
+      },
+      "right": {
         "kind": "mod",
-        "type": "shell",
-        "thick": 0.1197,
-        "layers": 1,
+        "type": "transform",
+        "pos": [
+          0.0107,
+          -0.4941,
+          -0.5979
+        ],
+        "rot": [
+          0.6424,
+          -0.0171,
+          0.7624
+        ],
+        "scale": 0.9015,
+        "spinSpeed": 0.2118,
         "child": {
-          "kind": "op",
-          "type": "smoothSubtract",
-          "k": 0.2703,
-          "left": {
-            "kind": "prim",
-            "type": "hexPrism",
-            "h1": 0.8434,
-            "h2": 0.7906,
-            "offset": [
-              0.1502,
-              0.2044,
-              -0.581
-            ],
-            "matId": 0.909
-          },
-          "right": {
-            "kind": "prim",
-            "type": "capsule",
-            "r": 0.3104,
-            "h": 1.372,
-            "axis": 2,
-            "offset": [
-              0.4144,
-              0.0506,
-              -0.6818
-            ],
-            "matId": 0.2064
-          }
+          "kind": "prim",
+          "type": "torus",
+          "R": 0.7771,
+          "r": 0.2596,
+          "axis": 1,
+          "offset": [
+            -0.6021,
+            -0.5759,
+            -0.6505
+          ],
+          "matId": 0.3948
         }
       }
     },
     "palette": {
       "a": [
-        0.4872,
-        0.3835,
-        0.3861
+        0.3419,
+        0.3577,
+        0.4879
       ],
       "b": [
-        0.3299,
-        0.3148,
-        0.3443
+        0.4942,
+        0.3679,
+        0.4985
       ],
       "c": [
-        1.1082,
-        0.9323,
-        0.8254
+        0.6768,
+        0.5639,
+        0.7463
       ],
       "d": [
-        0.0256,
-        0.305,
-        0.6734
+        0.8658,
+        0.9495,
+        0.1289
       ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.5959,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
+      "glowShift": 0.3053,
+      "glowStrength": 0.6408,
+      "glowFalloff": 1.6596,
+      "metallic": 0.1485,
+      "roughness": 0.5754,
+      "trapColorWeight": 0.4573
     },
     "atmosphere": {
       "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
+        0.0747,
+        0.0772,
+        0.1473
       ],
       "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
+        0.144,
+        0.1324,
+        0.1802
       ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
+      "fogDensity": 0.0578,
+      "fogColorMix": 0.8201,
+      "volumetricScatter": 0.3663,
       "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
+        -0.3441,
+        0.6556,
+        0.5004
       ],
       "sunColor": [
-        1.0458,
+        1.0792,
         0.9769,
-        0.971
+        0.8651
       ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
+      "aoStrength": 0.9316,
+      "shadowSoftness": 7.7745,
+      "rimStrength": 0.4687
     },
     "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
+      "radius": 4.2499,
+      "height": 1.1366,
+      "heightAmp": 0.4625,
+      "speed": 0.2149,
+      "fov": 1.3411,
+      "lookHeight": -0.2121,
+      "rollAmp": 0.0924,
       "orbitMode": "helix"
     },
     "render": {
-      "maxSteps": 58,
-      "maxDist": 38.0034,
-      "stepScale": 0.8931
+      "maxSteps": 86,
+      "maxDist": 34.719,
+      "stepScale": 0.8391
     },
     "version": 1
   },
   {
-    "id": "g04-07",
+    "id": "g04-03",
     "generation": 4,
-    "name": "Cryo Reef IV",
-    "biome": "Ribbed Orbital Reliquary",
+    "name": "Pelagic Cenotaph II",
+    "biome": "Kaleidoscopic Reef",
     "parents": [
-      "g03-16",
-      "g03-13"
+      "g03-17"
     ],
-    "mutationOp": "subtree_crossover",
-    "mutationSummary": "graft twist from g03-13 into capsule",
-    "seed": 1726827572,
+    "mutationOp": "elite_carry",
+    "mutationSummary": "Elite survivor from g03-17 (Kaleidoscopic Reef, fit=0.809)",
+    "seed": 727918262,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 2,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "op",
+          "type": "chamferUnion",
+          "r": 0.1501,
+          "left": {
+            "kind": "prim",
+            "type": "menger",
+            "iters": 2,
+            "scale": 1.3506,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "matId": 0.7058
+          },
+          "right": {
+            "kind": "prim",
+            "type": "apollonian",
+            "iters": 4,
+            "scale": 1.3164,
+            "c": 1.0676,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "matId": 0.4353
+          }
+        },
+        "right": {
+          "kind": "prim",
+          "type": "coneRing",
+          "r": 0.9441,
+          "h": 1.0664,
+          "t": 0.1005,
+          "offset": [
+            -0.3899,
+            -0.3524,
+            0.4867
+          ],
+          "matId": 0.8149
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4866,
+        0.451,
+        0.4154
+      ],
+      "b": [
+        0.379,
+        0.3217,
+        0.3734
+      ],
+      "c": [
+        0.9158,
+        0.8781,
+        0.7136
+      ],
+      "d": [
+        0.0895,
+        0.207,
+        0.626
+      ],
+      "glowShift": 0.4096,
+      "glowStrength": 0.6627,
+      "glowFalloff": 2.5878,
+      "metallic": 0.6833,
+      "roughness": 0.3526,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.1107,
+        0.1132,
+        0.1483
+      ],
+      "skyHorizon": [
+        0.1457,
+        0.1326,
+        0.1615
+      ],
+      "fogDensity": 0.0444,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.298,
+      "sunDir": [
+        0.6425,
+        0.8198,
+        0.2404
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 69,
+      "maxDist": 34.0081,
+      "stepScale": 0.8104
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-00",
+    "generation": 4,
+    "name": "Kaelic Sanctum V",
+    "biome": "Kaleidoscopic Citadel",
+    "parents": [
+      "g03-11"
+    ],
+    "mutationOp": "elite_carry",
+    "mutationSummary": "Elite survivor from g03-11 (Kaleidoscopic Citadel, fit=0.836)",
+    "seed": 1885706952,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "mod",
+          "type": "warp",
+          "freq": 2.0654,
+          "amp": 0.1395,
+          "speed": 0.678,
+          "child": {
+            "kind": "prim",
+            "type": "roundBox",
+            "size": [
+              0.9351,
+              0.8335,
+              0.9145
+            ],
+            "round": 0.1552,
+            "offset": [
+              -0.1086,
+              0.3887,
+              -0.1138
+            ],
+            "matId": 0.5671
+          }
+        },
+        "right": {
+          "kind": "prim",
+          "type": "torus",
+          "R": 1.2315,
+          "r": 0.27,
+          "axis": 1,
+          "offset": [
+            -0.6702,
+            0.4787,
+            0.1882
+          ],
+          "matId": 0.8591
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4549,
+        0.4086,
+        0.4075
+      ],
+      "b": [
+        0.3731,
+        0.3432,
+        0.4002
+      ],
+      "c": [
+        0.8632,
+        0.9323,
+        0.8462
+      ],
+      "d": [
+        0.1636,
+        0.224,
+        0.619
+      ],
+      "glowShift": 0.4096,
+      "glowStrength": 0.5854,
+      "glowFalloff": 2.5878,
+      "metallic": 0.6833,
+      "roughness": 0.3526,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0945,
+        0.0962,
+        0.1204
+      ],
+      "skyHorizon": [
+        0.128,
+        0.115,
+        0.1228
+      ],
+      "fogDensity": 0.0609,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.298,
+      "sunDir": [
+        0.6425,
+        0.8198,
+        0.2404
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-05",
+    "generation": 4,
+    "name": "Thalass Skein III",
+    "biome": "Apollonian Coral",
+    "parents": [
+      "g03-15"
+    ],
+    "mutationOp": "point_mutate",
+    "mutationSummary": "swap op smoothUnion->chamferUnion, swap op smoothUnion->smoothIntersect",
+    "seed": 712854923,
+    "tree": {
+      "kind": "op",
+      "type": "chamferUnion",
+      "r": 0.183,
+      "left": {
+        "kind": "op",
+        "type": "smoothUnion",
+        "k": 0.4466,
+        "left": {
+          "kind": "prim",
+          "type": "apollonian",
+          "iters": 4,
+          "scale": 1.3938,
+          "c": 1.0464,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.5547
+        },
+        "right": {
+          "kind": "prim",
+          "type": "torus",
+          "R": 1.2315,
+          "r": 0.27,
+          "axis": 1,
+          "offset": [
+            -0.6702,
+            0.4787,
+            0.1882
+          ],
+          "matId": 0.8591
+        }
+      },
+      "right": {
+        "kind": "mod",
+        "type": "transform",
+        "pos": [
+          -0.1236,
+          -0.3289,
+          -0.459
+        ],
+        "rot": [
+          0.5623,
+          0.1095,
+          0.8588
+        ],
+        "scale": 0.9015,
+        "spinSpeed": 0.1879,
+        "child": {
+          "kind": "prim",
+          "type": "torus",
+          "R": 0.7771,
+          "r": 0.3372,
+          "axis": 0,
+          "offset": [
+            -0.5481,
+            -0.4054,
+            -0.6581
+          ],
+          "matId": 0.4787
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.3624,
+        0.4154,
+        0.4657
+      ],
+      "b": [
+        0.3918,
+        0.3372,
+        0.4267
+      ],
+      "c": [
+        0.7588,
+        0.8427,
+        0.7809
+      ],
+      "d": [
+        0.2675,
+        0.2327,
+        0.4782
+      ],
+      "glowShift": 0.1432,
+      "glowStrength": 0.7238,
+      "glowFalloff": 1.6596,
+      "metallic": 0.1432,
+      "roughness": 0.434,
+      "trapColorWeight": 0.4573
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0747,
+        0.0772,
+        0.1473
+      ],
+      "skyHorizon": [
+        0.152,
+        0.1494,
+        0.2067
+      ],
+      "fogDensity": 0.0578,
+      "fogColorMix": 0.8201,
+      "volumetricScatter": 0.3529,
+      "sunDir": [
+        -0.3441,
+        0.6556,
+        0.5004
+      ],
+      "sunColor": [
+        1.0792,
+        0.9769,
+        0.8651
+      ],
+      "aoStrength": 0.9316,
+      "shadowSoftness": 7.7745,
+      "rimStrength": 0.4687
+    },
+    "camera": {
+      "radius": 4.4213,
+      "height": 1.2641,
+      "heightAmp": 0.4625,
+      "speed": 0.2149,
+      "fov": 1.4436,
+      "lookHeight": -0.2121,
+      "rollAmp": 0.0924,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 86,
+      "maxDist": 34.719,
+      "stepScale": 0.8391
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-06",
+    "generation": 4,
+    "name": "Kaelic Filament III",
+    "biome": "Organic Hyper-Cavern",
+    "parents": [
+      "g03-12"
+    ],
+    "mutationOp": "palette_mutate",
+    "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+    "seed": 1699776677,
     "tree": {
       "kind": "mod",
       "type": "twist",
-      "amount": 0.3845,
+      "amount": -0.7192,
       "axis": 0,
-      "animated": true,
+      "animated": false,
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.1794,
+        "left": {
+          "kind": "prim",
+          "type": "gyroid",
+          "scale": 2.0991,
+          "thick": 0.0944,
+          "bound": 1.8124,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.7459
+        },
+        "right": {
+          "kind": "prim",
+          "type": "torus",
+          "R": 1.2315,
+          "r": 0.27,
+          "axis": 1,
+          "offset": [
+            -0.6702,
+            0.4787,
+            0.1882
+          ],
+          "matId": 0.8591
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4104,
+        0.4477,
+        0.4345
+      ],
+      "b": [
+        0.5232,
+        0.4517,
+        0.3429
+      ],
+      "c": [
+        0.7729,
+        1.1045,
+        0.6251
+      ],
+      "d": [
+        0.1678,
+        0.2221,
+        0.5012
+      ],
+      "glowShift": 0.1802,
+      "glowStrength": 0.6455,
+      "glowFalloff": 2.0602,
+      "metallic": 0.4734,
+      "roughness": 0.2244,
+      "trapColorWeight": 0.7896
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0857,
+        0.0916,
+        0.1356
+      ],
+      "skyHorizon": [
+        0.2005,
+        0.201,
+        0.1808
+      ],
+      "fogDensity": 0.0678,
+      "fogColorMix": 0.4789,
+      "volumetricScatter": 0.3937,
+      "sunDir": [
+        0.6056,
+        0.891,
+        -0.3964
+      ],
+      "sunColor": [
+        1.0005,
+        0.9821,
+        0.8825
+      ],
+      "aoStrength": 0.8595,
+      "shadowSoftness": 15.604,
+      "rimStrength": 0.6352
+    },
+    "camera": {
+      "radius": 5.3301,
+      "height": 1.0004,
+      "heightAmp": 0.6417,
+      "speed": 0.2507,
+      "fov": 1.3681,
+      "lookHeight": -0.0408,
+      "rollAmp": 0.0488,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 88,
+      "maxDist": 36.1434,
+      "stepScale": 0.7743
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-15",
+    "generation": 4,
+    "name": "Pelagic Skein II",
+    "biome": "Kaleidoscopic Citadel",
+    "parents": [
+      "g03-07",
+      "g03-11"
+    ],
+    "mutationOp": "subtree_crossover",
+    "mutationSummary": "graft roundBox from g03-11 into gyroid",
+    "seed": 1734336345,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "prim",
+          "type": "roundBox",
+          "size": [
+            0.9351,
+            0.8335,
+            0.9145
+          ],
+          "round": 0.1552,
+          "offset": [
+            -0.1086,
+            0.3887,
+            -0.1138
+          ],
+          "matId": 0.5671
+        },
+        "right": {
+          "kind": "prim",
+          "type": "coneRing",
+          "r": 0.9571,
+          "h": 1.0664,
+          "t": 0.1505,
+          "offset": [
+            -0.3899,
+            -0.3524,
+            0.4867
+          ],
+          "matId": 0.8149
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4672,
+        0.4032,
+        0.3967
+      ],
+      "b": [
+        0.3857,
+        0.3501,
+        0.3813
+      ],
+      "c": [
+        0.8795,
+        0.9074,
+        0.8092
+      ],
+      "d": [
+        0.1328,
+        0.2232,
+        0.5815
+      ],
+      "glowShift": 0.3726,
+      "glowStrength": 0.5838,
+      "glowFalloff": 2.5878,
+      "metallic": 0.8003,
+      "roughness": 0.3641,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0958,
+        0.091,
+        0.1217
+      ],
+      "skyHorizon": [
+        0.1526,
+        0.1324,
+        0.1351
+      ],
+      "fogDensity": 0.0651,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.2802,
+      "sunDir": [
+        0.4005,
+        0.6247,
+        0.2667
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.2939,
+      "height": 1.7009,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4605,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-08",
+    "generation": 4,
+    "name": "Silica Monolith VIII",
+    "biome": "Kaleidoscopic Citadel",
+    "parents": [
+      "g03-14"
+    ],
+    "mutationOp": "fold_inject",
+    "mutationSummary": "inject warp at depth 2",
+    "seed": 1535467314,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
       "child": {
         "kind": "mod",
-        "type": "polarRepeat",
-        "count": 9,
-        "radius": 1.0214,
-        "axis": 2,
+        "type": "warp",
+        "freq": 1.7399,
+        "amp": 0.1086,
+        "speed": 0.4902,
         "child": {
           "kind": "mod",
-          "type": "twist",
-          "amount": 0.3845,
-          "axis": 0,
-          "animated": true,
+          "type": "warp",
+          "freq": 2.2248,
+          "amp": 0.2133,
+          "speed": 0.326,
           "child": {
-            "kind": "mod",
-            "type": "polarRepeat",
-            "count": 9,
-            "radius": 1.0214,
-            "axis": 2,
-            "child": {
-              "kind": "mod",
-              "type": "shell",
-              "thick": 0.1197,
-              "layers": 1,
-              "child": {
-                "kind": "op",
-                "type": "smoothSubtract",
-                "k": 0.2703,
-                "left": {
-                  "kind": "prim",
-                  "type": "hexPrism",
-                  "h1": 0.8434,
-                  "h2": 0.7906,
-                  "offset": [
-                    0.1502,
-                    0.2044,
-                    -0.581
-                  ],
-                  "matId": 0.909
-                },
-                "right": {
-                  "kind": "prim",
-                  "type": "capsule",
-                  "r": 0.3104,
-                  "h": 1.372,
-                  "axis": 2,
-                  "offset": [
-                    0.4144,
-                    0.0506,
-                    -0.6818
-                  ],
-                  "matId": 0.2064
-                }
-              }
+            "kind": "op",
+            "type": "groovedUnion",
+            "k": 0.3238,
+            "left": {
+              "kind": "prim",
+              "type": "roundBox",
+              "size": [
+                0.9351,
+                0.8335,
+                0.9145
+              ],
+              "round": 0.1552,
+              "offset": [
+                -0.1086,
+                0.3887,
+                -0.1138
+              ],
+              "matId": 0.5671
+            },
+            "right": {
+              "kind": "prim",
+              "type": "torus",
+              "R": 1.2315,
+              "r": 0.27,
+              "axis": 1,
+              "offset": [
+                -0.6702,
+                0.4787,
+                0.1882
+              ],
+              "matId": 0.8591
             }
           }
         }
@@ -2241,74 +1043,1401 @@
     },
     "palette": {
       "a": [
-        0.4761,
-        0.4205,
-        0.3991
+        0.4549,
+        0.4086,
+        0.4075
       ],
       "b": [
-        0.3769,
-        0.3478,
-        0.366
+        0.4098,
+        0.3079,
+        0.5135
       ],
       "c": [
-        1.0074,
-        0.9495,
-        0.8821
+        1.0284,
+        0.8638,
+        1.0436
       ],
       "d": [
-        0.0181,
-        0.2869,
-        0.5849
+        0.0222,
+        0.9503,
+        0.3358
       ],
-      "glowShift": 0.3108,
-      "glowStrength": 0.6577,
-      "glowFalloff": 1.5901,
-      "metallic": 0.4848,
-      "roughness": 0.2919,
-      "trapColorWeight": 0.7068
+      "glowShift": 0.5326,
+      "glowStrength": 0.5325,
+      "glowFalloff": 2.5878,
+      "metallic": 0.6002,
+      "roughness": 0.3265,
+      "trapColorWeight": 0.7219
     },
     "atmosphere": {
       "skyTop": [
-        0.1084,
-        0.1015,
-        0.1251
+        0.0928,
+        0.0854,
+        0.1296
       ],
       "skyHorizon": [
-        0.1488,
-        0.1171,
-        0.1263
+        0.1092,
+        0.0931,
+        0.1099
       ],
-      "fogDensity": 0.0556,
-      "fogColorMix": 0.5345,
-      "volumetricScatter": 0.4028,
+      "fogDensity": 0.0609,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.2578,
       "sunDir": [
-        -0.0231,
-        0.7981,
-        0.1353
+        0.6425,
+        0.8198,
+        0.2404
       ],
       "sunColor": [
-        1.0458,
-        0.9769,
-        0.971
+        0.9358,
+        0.8614,
+        0.9569
       ],
-      "aoStrength": 0.9176,
-      "shadowSoftness": 14.5383,
-      "rimStrength": 0.6712
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
     },
     "camera": {
-      "radius": 5.1574,
-      "height": 1.506,
-      "heightAmp": 0.4904,
-      "speed": 0.2282,
-      "fov": 1.4582,
-      "lookHeight": 0.1572,
-      "rollAmp": 0.0729,
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
       "orbitMode": "helix"
     },
     "render": {
-      "maxSteps": 77,
-      "maxDist": 38.0034,
-      "stepScale": 0.8131
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-02",
+    "generation": 4,
+    "name": "Nacre Terrace V",
+    "biome": "Organic Hyper-Cavern",
+    "parents": [
+      "g03-03"
+    ],
+    "mutationOp": "elite_carry",
+    "mutationSummary": "Elite survivor from g03-03 (Organic Hyper-Cavern, fit=0.719)",
+    "seed": 761063279,
+    "tree": {
+      "kind": "mod",
+      "type": "twist",
+      "amount": -0.7192,
+      "axis": 0,
+      "animated": false,
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.1794,
+        "left": {
+          "kind": "prim",
+          "type": "gyroid",
+          "scale": 2.0991,
+          "thick": 0.0944,
+          "bound": 1.8124,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.7459
+        },
+        "right": {
+          "kind": "mod",
+          "type": "polarRepeat",
+          "count": 8,
+          "radius": 1.4478,
+          "axis": 0,
+          "child": {
+            "kind": "prim",
+            "type": "coneRing",
+            "r": 0.9571,
+            "h": 1.0664,
+            "t": 0.1505,
+            "offset": [
+              -0.3899,
+              -0.3524,
+              0.4867
+            ],
+            "matId": 0.8149
+          }
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4823,
+        0.3858,
+        0.3833
+      ],
+      "b": [
+        0.4277,
+        0.377,
+        0.3438
+      ],
+      "c": [
+        0.9331,
+        0.8475,
+        0.7323
+      ],
+      "d": [
+        0.0772,
+        0.2492,
+        0.4858
+      ],
+      "glowShift": 0.1215,
+      "glowStrength": 0.7912,
+      "glowFalloff": 2.0602,
+      "metallic": 0.5434,
+      "roughness": 0.15,
+      "trapColorWeight": 0.7896
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0988,
+        0.0804,
+        0.1223
+      ],
+      "skyHorizon": [
+        0.2057,
+        0.1642,
+        0.1536
+      ],
+      "fogDensity": 0.063,
+      "fogColorMix": 0.4789,
+      "volumetricScatter": 0.2713,
+      "sunDir": [
+        0.6056,
+        0.891,
+        -0.3964
+      ],
+      "sunColor": [
+        1.0005,
+        0.9821,
+        0.8825
+      ],
+      "aoStrength": 0.8595,
+      "shadowSoftness": 15.604,
+      "rimStrength": 0.6352
+    },
+    "camera": {
+      "radius": 5.3301,
+      "height": 1.0004,
+      "heightAmp": 0.6417,
+      "speed": 0.2507,
+      "fov": 1.3681,
+      "lookHeight": -0.0408,
+      "rollAmp": 0.0488,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 88,
+      "maxDist": 36.1434,
+      "stepScale": 0.7743
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-11",
+    "generation": 4,
+    "name": "Aether Vault X",
+    "biome": "Organic Hyper-Cavern",
+    "parents": [
+      "g03-03"
+    ],
+    "mutationOp": "point_mutate",
+    "mutationSummary": "tune groovedUnion, adjust camera, shift lighting",
+    "seed": 1556118396,
+    "tree": {
+      "kind": "mod",
+      "type": "twist",
+      "amount": -0.7192,
+      "axis": 0,
+      "animated": false,
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.1938,
+        "left": {
+          "kind": "prim",
+          "type": "gyroid",
+          "scale": 2.0991,
+          "thick": 0.0944,
+          "bound": 1.8124,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.7459
+        },
+        "right": {
+          "kind": "mod",
+          "type": "polarRepeat",
+          "count": 8,
+          "radius": 1.4478,
+          "axis": 0,
+          "child": {
+            "kind": "prim",
+            "type": "coneRing",
+            "r": 0.9571,
+            "h": 1.0664,
+            "t": 0.1505,
+            "offset": [
+              -0.3899,
+              -0.3524,
+              0.4867
+            ],
+            "matId": 0.8149
+          }
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4823,
+        0.3858,
+        0.3833
+      ],
+      "b": [
+        0.4277,
+        0.377,
+        0.3438
+      ],
+      "c": [
+        0.9331,
+        0.8475,
+        0.7323
+      ],
+      "d": [
+        0.0772,
+        0.2492,
+        0.4858
+      ],
+      "glowShift": 0.1215,
+      "glowStrength": 0.7912,
+      "glowFalloff": 2.0602,
+      "metallic": 0.5434,
+      "roughness": 0.15,
+      "trapColorWeight": 0.7896
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0988,
+        0.0804,
+        0.1223
+      ],
+      "skyHorizon": [
+        0.2057,
+        0.1642,
+        0.1536
+      ],
+      "fogDensity": 0.0744,
+      "fogColorMix": 0.4789,
+      "volumetricScatter": 0.2743,
+      "sunDir": [
+        0.5214,
+        0.8189,
+        -0.379
+      ],
+      "sunColor": [
+        1.0005,
+        0.9821,
+        0.8825
+      ],
+      "aoStrength": 0.8595,
+      "shadowSoftness": 15.604,
+      "rimStrength": 0.6352
+    },
+    "camera": {
+      "radius": 5.2414,
+      "height": 1.3087,
+      "heightAmp": 0.6417,
+      "speed": 0.2507,
+      "fov": 1.2531,
+      "lookHeight": -0.0408,
+      "rollAmp": 0.0488,
+      "orbitMode": "flythrough"
+    },
+    "render": {
+      "maxSteps": 88,
+      "maxDist": 36.1434,
+      "stepScale": 0.7743
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-10",
+    "generation": 4,
+    "name": "Cinder Filament VI",
+    "biome": "Apollonian Coral",
+    "parents": [
+      "g03-09"
+    ],
+    "mutationOp": "palette_mutate",
+    "mutationSummary": "re-harmonize cosine palette, re-tint volumetric sky",
+    "seed": 109640728,
+    "tree": {
+      "kind": "op",
+      "type": "smoothUnion",
+      "k": 0.4466,
+      "left": {
+        "kind": "prim",
+        "type": "gyroid",
+        "scale": 3.021,
+        "thick": 0.0888,
+        "bound": 2.0847,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "matId": 0.525
+      },
+      "right": {
+        "kind": "mod",
+        "type": "transform",
+        "pos": [
+          -0.1236,
+          -0.3289,
+          -0.459
+        ],
+        "rot": [
+          0.5623,
+          0.1095,
+          0.8588
+        ],
+        "scale": 0.9015,
+        "spinSpeed": 0.1879,
+        "child": {
+          "kind": "prim",
+          "type": "apollonian",
+          "iters": 4,
+          "scale": 1.2178,
+          "c": 1.1995,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.4787
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4329,
+        0.326,
+        0.3128
+      ],
+      "b": [
+        0.4856,
+        0.3654,
+        0.2865
+      ],
+      "c": [
+        0.9625,
+        0.7481,
+        0.5396
+      ],
+      "d": [
+        0.0425,
+        0.171,
+        0.3415
+      ],
+      "glowShift": 0.1697,
+      "glowStrength": 0.5477,
+      "glowFalloff": 1.6596,
+      "metallic": 0.1587,
+      "roughness": 0.5511,
+      "trapColorWeight": 0.4573
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0893,
+        0.0722,
+        0.1088
+      ],
+      "skyHorizon": [
+        0.2043,
+        0.1538,
+        0.1379
+      ],
+      "fogDensity": 0.071,
+      "fogColorMix": 0.8201,
+      "volumetricScatter": 0.4407,
+      "sunDir": [
+        -0.276,
+        0.5319,
+        0.5146
+      ],
+      "sunColor": [
+        1.0792,
+        0.9769,
+        0.8651
+      ],
+      "aoStrength": 0.9316,
+      "shadowSoftness": 7.7745,
+      "rimStrength": 0.4687
+    },
+    "camera": {
+      "radius": 4.4213,
+      "height": 1.2641,
+      "heightAmp": 0.4625,
+      "speed": 0.2149,
+      "fov": 1.4436,
+      "lookHeight": -0.2121,
+      "rollAmp": 0.0924,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 86,
+      "maxDist": 34.719,
+      "stepScale": 0.8391
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-17",
+    "generation": 4,
+    "name": "Vesper Canyon VII",
+    "biome": "Gyroid Bio-Lattice",
+    "parents": [
+      "g03-00",
+      "g03-07"
+    ],
+    "mutationOp": "subtree_crossover",
+    "mutationSummary": "graft gyroid from g03-07 into groovedUnion",
+    "seed": 1886442977,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "prim",
+        "type": "gyroid",
+        "scale": 2.8845,
+        "thick": 0.1297,
+        "bound": 2.2968,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "matId": 0.5671
+      }
+    },
+    "palette": {
+      "a": [
+        0.4674,
+        0.4031,
+        0.3965
+      ],
+      "b": [
+        0.3859,
+        0.3503,
+        0.381
+      ],
+      "c": [
+        0.8798,
+        0.9069,
+        0.8086
+      ],
+      "d": [
+        0.1322,
+        0.2232,
+        0.5808
+      ],
+      "glowShift": 0.4096,
+      "glowStrength": 0.5838,
+      "glowFalloff": 2.5878,
+      "metallic": 0.6833,
+      "roughness": 0.3526,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0958,
+        0.0909,
+        0.1217
+      ],
+      "skyHorizon": [
+        0.1531,
+        0.1328,
+        0.1353
+      ],
+      "fogDensity": 0.0651,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.298,
+      "sunDir": [
+        0.6425,
+        0.8198,
+        0.2404
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-14",
+    "generation": 4,
+    "name": "Helio Monolith X",
+    "biome": "Kaleidoscopic Citadel",
+    "parents": [
+      "g03-16"
+    ],
+    "mutationOp": "fold_inject",
+    "mutationSummary": "inject smoothSubtract(+roundBox)",
+    "seed": 1641238065,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "prim",
+          "type": "roundBox",
+          "size": [
+            0.9351,
+            0.8335,
+            0.9145
+          ],
+          "round": 0.1552,
+          "offset": [
+            -0.1086,
+            0.3887,
+            -0.1138
+          ],
+          "matId": 0.5671
+        },
+        "right": {
+          "kind": "op",
+          "type": "smoothSubtract",
+          "k": 0.1744,
+          "left": {
+            "kind": "prim",
+            "type": "torus",
+            "R": 1.2315,
+            "r": 0.27,
+            "axis": 1,
+            "offset": [
+              -0.6702,
+              0.4787,
+              0.1882
+            ],
+            "matId": 0.8591
+          },
+          "right": {
+            "kind": "prim",
+            "type": "roundBox",
+            "size": [
+              0.4598,
+              0.5935,
+              0.7772
+            ],
+            "round": 0.1319,
+            "offset": [
+              -0.2669,
+              -0.3145,
+              -0.2582
+            ],
+            "matId": 0.8067
+          }
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4549,
+        0.4086,
+        0.4075
+      ],
+      "b": [
+        0.4206,
+        0.3639,
+        0.4724
+      ],
+      "c": [
+        0.7834,
+        1.1318,
+        0.7697
+      ],
+      "d": [
+        0.0108,
+        0.9895,
+        0.4992
+      ],
+      "glowShift": 0.602,
+      "glowStrength": 0.8287,
+      "glowFalloff": 2.5878,
+      "metallic": 0.7251,
+      "roughness": 0.3945,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0928,
+        0.0854,
+        0.1296
+      ],
+      "skyHorizon": [
+        0.1347,
+        0.1196,
+        0.1303
+      ],
+      "fogDensity": 0.0609,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.3645,
+      "sunDir": [
+        0.6425,
+        0.8198,
+        0.2404
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-12",
+    "generation": 4,
+    "name": "Quartz Reef IV",
+    "biome": "Kaleidoscopic Citadel",
+    "parents": [
+      "g03-16"
+    ],
+    "mutationOp": "point_mutate",
+    "mutationSummary": "swap prim torus->coneRing",
+    "seed": 434432051,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "prim",
+          "type": "roundBox",
+          "size": [
+            0.9351,
+            0.8335,
+            0.9145
+          ],
+          "round": 0.1552,
+          "offset": [
+            -0.1086,
+            0.3887,
+            -0.1138
+          ],
+          "matId": 0.5671
+        },
+        "right": {
+          "kind": "prim",
+          "type": "coneRing",
+          "r": 0.7509,
+          "h": 1.1349,
+          "t": 0.1675,
+          "offset": [
+            -0.4735,
+            0.2332,
+            0.4811
+          ],
+          "matId": 0.8591
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4549,
+        0.4086,
+        0.4075
+      ],
+      "b": [
+        0.4206,
+        0.3639,
+        0.4724
+      ],
+      "c": [
+        0.7834,
+        1.1318,
+        0.7697
+      ],
+      "d": [
+        0.0108,
+        0.9895,
+        0.4992
+      ],
+      "glowShift": 0.602,
+      "glowStrength": 0.8287,
+      "glowFalloff": 2.5878,
+      "metallic": 0.7251,
+      "roughness": 0.3945,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0928,
+        0.0854,
+        0.1296
+      ],
+      "skyHorizon": [
+        0.1347,
+        0.1196,
+        0.1303
+      ],
+      "fogDensity": 0.0609,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.3645,
+      "sunDir": [
+        0.6425,
+        0.8198,
+        0.2404
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.5512,
+      "height": 1.4489,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4902,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-13",
+    "generation": 4,
+    "name": "Thalass Orrery VII",
+    "biome": "Organic Hyper-Cavern",
+    "parents": [
+      "g03-07"
+    ],
+    "mutationOp": "fold_inject",
+    "mutationSummary": "inject twist at depth 1",
+    "seed": 942070181,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "mod",
+        "type": "twist",
+        "amount": -0.2079,
+        "axis": 1,
+        "animated": true,
+        "child": {
+          "kind": "op",
+          "type": "groovedUnion",
+          "k": 0.3238,
+          "left": {
+            "kind": "prim",
+            "type": "gyroid",
+            "scale": 2.8845,
+            "thick": 0.1297,
+            "bound": 2.2968,
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "matId": 0.5671
+          },
+          "right": {
+            "kind": "prim",
+            "type": "coneRing",
+            "r": 0.9571,
+            "h": 1.0664,
+            "t": 0.1505,
+            "offset": [
+              -0.3899,
+              -0.3524,
+              0.4867
+            ],
+            "matId": 0.8149
+          }
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4856,
+        0.3951,
+        0.3804
+      ],
+      "b": [
+        0.4047,
+        0.3606,
+        0.3529
+      ],
+      "c": [
+        0.9041,
+        0.8699,
+        0.7536
+      ],
+      "d": [
+        0.0864,
+        0.2221,
+        0.5251
+      ],
+      "glowShift": 0.3726,
+      "glowStrength": 0.5815,
+      "glowFalloff": 2.5878,
+      "metallic": 0.8003,
+      "roughness": 0.3641,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0977,
+        0.0832,
+        0.1237
+      ],
+      "skyHorizon": [
+        0.1897,
+        0.1587,
+        0.1536
+      ],
+      "fogDensity": 0.0713,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.2802,
+      "sunDir": [
+        0.4005,
+        0.6247,
+        0.2667
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.2939,
+      "height": 1.7009,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4605,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-07",
+    "generation": 4,
+    "name": "Lumen Nexus IV",
+    "biome": "Gyroid Bio-Lattice",
+    "parents": [
+      "g03-07",
+      "g03-16"
+    ],
+    "mutationOp": "subtree_crossover",
+    "mutationSummary": "graft roundBox from g03-16 into coneRing",
+    "seed": 1251599258,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "prim",
+          "type": "gyroid",
+          "scale": 2.8845,
+          "thick": 0.1297,
+          "bound": 2.2968,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.5671
+        },
+        "right": {
+          "kind": "prim",
+          "type": "roundBox",
+          "size": [
+            0.9351,
+            0.8335,
+            0.9145
+          ],
+          "round": 0.1552,
+          "offset": [
+            -0.1086,
+            0.3887,
+            -0.1138
+          ],
+          "matId": 0.5671
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4856,
+        0.3951,
+        0.3804
+      ],
+      "b": [
+        0.4047,
+        0.3606,
+        0.3529
+      ],
+      "c": [
+        0.9041,
+        0.8699,
+        0.7536
+      ],
+      "d": [
+        0.0864,
+        0.2221,
+        0.5251
+      ],
+      "glowShift": 0.3726,
+      "glowStrength": 0.5815,
+      "glowFalloff": 2.5878,
+      "metallic": 0.8003,
+      "roughness": 0.3641,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0977,
+        0.0832,
+        0.1237
+      ],
+      "skyHorizon": [
+        0.1897,
+        0.1587,
+        0.1536
+      ],
+      "fogDensity": 0.0713,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.2802,
+      "sunDir": [
+        0.4005,
+        0.6247,
+        0.2667
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.2939,
+      "height": 1.7009,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4605,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-01",
+    "generation": 4,
+    "name": "Quartz Colonnade VI",
+    "biome": "Gyroid Bio-Lattice",
+    "parents": [
+      "g03-07"
+    ],
+    "mutationOp": "elite_carry",
+    "mutationSummary": "Elite survivor from g03-07 (Gyroid Bio-Lattice, fit=0.718)",
+    "seed": 849858169,
+    "tree": {
+      "kind": "mod",
+      "type": "kifs",
+      "iters": 3,
+      "scale": 2.0166,
+      "offset": [
+        0.8686,
+        0.9085,
+        1.1133
+      ],
+      "rot1": -0.1629,
+      "rot2": 0.8084,
+      "foldType": "box",
+      "child": {
+        "kind": "op",
+        "type": "groovedUnion",
+        "k": 0.3238,
+        "left": {
+          "kind": "prim",
+          "type": "gyroid",
+          "scale": 2.8845,
+          "thick": 0.1297,
+          "bound": 2.2968,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "matId": 0.5671
+        },
+        "right": {
+          "kind": "prim",
+          "type": "coneRing",
+          "r": 0.9571,
+          "h": 1.0664,
+          "t": 0.1505,
+          "offset": [
+            -0.3899,
+            -0.3524,
+            0.4867
+          ],
+          "matId": 0.8149
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.4856,
+        0.3951,
+        0.3804
+      ],
+      "b": [
+        0.4047,
+        0.3606,
+        0.3529
+      ],
+      "c": [
+        0.9041,
+        0.8699,
+        0.7536
+      ],
+      "d": [
+        0.0864,
+        0.2221,
+        0.5251
+      ],
+      "glowShift": 0.3726,
+      "glowStrength": 0.5815,
+      "glowFalloff": 2.5878,
+      "metallic": 0.8003,
+      "roughness": 0.3641,
+      "trapColorWeight": 0.7219
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.0977,
+        0.0832,
+        0.1237
+      ],
+      "skyHorizon": [
+        0.1897,
+        0.1587,
+        0.1536
+      ],
+      "fogDensity": 0.0713,
+      "fogColorMix": 0.6849,
+      "volumetricScatter": 0.2802,
+      "sunDir": [
+        0.4005,
+        0.6247,
+        0.2667
+      ],
+      "sunColor": [
+        0.9358,
+        0.8614,
+        0.9569
+      ],
+      "aoStrength": 0.7,
+      "shadowSoftness": 13.802,
+      "rimStrength": 0.435
+    },
+    "camera": {
+      "radius": 6.2939,
+      "height": 1.7009,
+      "heightAmp": 0.8831,
+      "speed": 0.2063,
+      "fov": 1.4605,
+      "lookHeight": -0.2088,
+      "rollAmp": 0.0811,
+      "orbitMode": "helix"
+    },
+    "render": {
+      "maxSteps": 79,
+      "maxDist": 34.0081,
+      "stepScale": 0.7704
+    },
+    "version": 1
+  },
+  {
+    "id": "g04-04",
+    "generation": 4,
+    "name": "Sable Crown II",
+    "biome": "Ribbed Orbital Reliquary",
+    "parents": [],
+    "mutationOp": "seed",
+    "mutationSummary": "Biodiversity immigrant (Ribbed Orbital Reliquary)",
+    "seed": 1951544659,
+    "tree": {
+      "kind": "mod",
+      "type": "warp",
+      "freq": 1.6229,
+      "amp": 0.1499,
+      "speed": 0.5021,
+      "child": {
+        "kind": "mod",
+        "type": "twist",
+        "amount": 0.6421,
+        "axis": 0,
+        "animated": true,
+        "child": {
+          "kind": "op",
+          "type": "smoothUnion",
+          "k": 0.2461,
+          "left": {
+            "kind": "mod",
+            "type": "polarRepeat",
+            "count": 9,
+            "radius": 1.2255,
+            "axis": 0,
+            "child": {
+              "kind": "prim",
+              "type": "roundBox",
+              "size": [
+                0.9903,
+                1.2556,
+                1.1087
+              ],
+              "round": 0.0728,
+              "offset": [
+                0.3516,
+                0.4464,
+                -0.1236
+              ],
+              "matId": 0.5286
+            }
+          },
+          "right": {
+            "kind": "mod",
+            "type": "shell",
+            "thick": 0.0526,
+            "layers": 1,
+            "child": {
+              "kind": "prim",
+              "type": "coneRing",
+              "r": 0.8276,
+              "h": 0.6654,
+              "t": 0.1617,
+              "offset": [
+                -0.2053,
+                -0.0868,
+                -0.3742
+              ],
+              "matId": 0.5569
+            }
+          }
+        }
+      }
+    },
+    "palette": {
+      "a": [
+        0.381,
+        0.4202,
+        0.5683
+      ],
+      "b": [
+        0.4884,
+        0.3691,
+        0.3069
+      ],
+      "c": [
+        1.2375,
+        1.0485,
+        0.8312
+      ],
+      "d": [
+        0.289,
+        0.4073,
+        0.6339
+      ],
+      "glowShift": 0.2512,
+      "glowStrength": 0.5869,
+      "glowFalloff": 1.4201,
+      "metallic": 0.6605,
+      "roughness": 0.3749,
+      "trapColorWeight": 0.513
+    },
+    "atmosphere": {
+      "skyTop": [
+        0.1225,
+        0.1364,
+        0.1942
+      ],
+      "skyHorizon": [
+        0.1094,
+        0.1207,
+        0.1749
+      ],
+      "fogDensity": 0.0538,
+      "fogColorMix": 0.5448,
+      "volumetricScatter": 0.3261,
+      "sunDir": [
+        -0.6085,
+        0.6278,
+        0.4109
+      ],
+      "sunColor": [
+        0.8942,
+        0.9315,
+        0.8752
+      ],
+      "aoStrength": 0.819,
+      "shadowSoftness": 15.075,
+      "rimStrength": 0.373
+    },
+    "camera": {
+      "radius": 5.245,
+      "height": 0.8893,
+      "heightAmp": 0.7522,
+      "speed": 0.2379,
+      "fov": 1.4653,
+      "lookHeight": -0.0063,
+      "rollAmp": 0.0501,
+      "orbitMode": "orbital"
+    },
+    "render": {
+      "maxSteps": 72,
+      "maxDist": 32.468,
+      "stepScale": 0.819
     },
     "version": 1
   }
