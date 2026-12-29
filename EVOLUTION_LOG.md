@@ -21,12 +21,14 @@
 | Gen 05 | 15/18 | **0.7116** | 0.6509 | 0.6414 | 0.389 | 109.4 | 6 | `g05-13` Orphic Citadel IV (Symmetry Cathedral) |
 | Gen 06 | 18/18 | **0.7169** | 0.6340 | 0.6443 | 0.453 | 141.4 | 4 | `g06-08` Vesper Dome IX (Ribbed Orbital Reliquary) |
 | Gen 07 | 18/18 | **0.7169** | 0.6192 | 0.6231 | 0.426 | 116.1 | 5 | `g07-00` Vesper Dome IX (Ribbed Orbital Reliquary) |
+| Gen 08 | 17/18 | **0.7231** | 0.5739 | 0.6056 | 0.527 | 123.9 | 5 | `g08-04` Orphic Chasm IV (Symmetry Cathedral) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
 | Gen | Offspring | Biome | Operator | Parent(s) | Fitness Jump | Mutation Details |
 |---:|---|---|---|---|---:|---|
 | Gen 03 | `g03-15` Caldera Cairn VII | Symmetry Cathedral | `complexity_prune` | `g02-04` | **+0.1114** (0.580 → 0.691) | prune mod repeat, optimize steps->76 |
+| Gen 08 | `g08-16` Orphic Vault II | Ribbed Orbital Reliquary | `palette_mutate` | `g07-08` | **+0.0878** (0.518 → 0.606) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 03 | `g03-16` Cinder Hive II | Symmetry Cathedral | `subtree_crossover` | `g02-07` × `g02-04` | **+0.0752** (0.633 → 0.708) | graft capsule from g02-04 into shell |
 | Gen 06 | `g06-16` Nacre Nautilus VI | Ribbed Orbital Reliquary | `point_mutate` | `g05-08` | **+0.0598** (0.641 → 0.701) | tune polarRepeat, adjust camera |
 | Gen 02 | `g02-16` Vesper Cairn VI | Sculpted Monolith | `fold_inject` | `g01-11` | **+0.0555** (0.618 → 0.674) | inject smoothUnion(+torus) |
@@ -35,9 +37,8 @@
 | Gen 05 | `g05-16` Strata Cenotaph IV | Menger Monolith | `complexity_prune` | `g04-13` | **+0.0484** (0.575 → 0.623) | reduce kifs iters->3, prune mod kifs, optimize steps->62 |
 | Gen 03 | `g03-10` Echelon Atoll VI | Warped Alien Terrain | `complexity_prune` | `g02-07` | **+0.0406** (0.633 → 0.673) | prune mod polarRepeat, optimize steps->66 |
 | Gen 07 | `g07-07` Gilded Lattice III | Warped Alien Terrain | `complexity_prune` | `g06-14` | **+0.0403** (0.581 → 0.621) | prune mod polarRepeat, optimize steps->58 |
-| Gen 06 | `g06-08` Vesper Dome IX | Ribbed Orbital Reliquary | `subtree_crossover` | `g05-11` × `g05-06` | **+0.0271** (0.690 → 0.717) | graft roundBox from g05-06 into smoothSubtract |
-| Gen 04 | `g04-13` Cryo Pylon V | Brutalist Megastructure | `palette_mutate` | `g03-06` | **+0.0270** (0.548 → 0.575) | phase-shift IQ palette, re-tint volumetric sky |
-| Gen 04 | `g04-08` Cryo Crown IV | Symmetry Cathedral | `point_mutate` | `g03-15` | **+0.0201** (0.691 → 0.711) | tune capsule, tune octahedron, shift lighting |
+| Gen 08 | `g08-04` Orphic Chasm IV | Symmetry Cathedral | `point_mutate` | `g07-13` | **+0.0315** (0.692 → 0.723) | tune roundBox, adjust camera |
+| Gen 08 | `g08-06` Vesper Cairn VII | Symmetry Cathedral | `palette_mutate` | `g07-15` | **+0.0303** (0.661 → 0.691) | phase-shift IQ palette, re-tint volumetric sky |
 
 ## Per-Generation Lab Notes
 
@@ -104,3 +105,12 @@
 - **Notable Mutations:**
   - `g07-07` (Warped Alien Terrain) via `complexity_prune`: **+0.0403** (0.581 → 0.621) — _prune mod polarRepeat, optimize steps->58_
   - `g07-11` (Ribbed Orbital Reliquary) via `subtree_crossover`: **+0.0178** (0.646 → 0.664) — _graft roundBox from g06-03 into capsule_
+
+### Generation 08
+- **Top Specimen:** `g08-04` **Orphic Chasm IV** (*Symmetry Cathedral*) — Visual Fitness **0.7231**, Novelty **0.369**, **104.3 FPS** (`point_mutate`: tune roundBox, adjust camera)
+- **Active Speciated Biomes (5):** Ribbed Orbital Reliquary (6), Symmetry Cathedral (5), Warped Alien Terrain (3), Sculpted Monolith (2), Organic Hyper-Cavern (1)
+- **Degenerates Pruned (1):** `g08-14`: blank_or_solid (lumaStd=0.1998, colors=227)
+- **Notable Mutations:**
+  - `g08-16` (Ribbed Orbital Reliquary) via `palette_mutate`: **+0.0878** (0.518 → 0.606) — _phase-shift IQ palette, re-tint volumetric sky_
+  - `g08-04` (Symmetry Cathedral) via `point_mutate`: **+0.0315** (0.692 → 0.723) — _tune roundBox, adjust camera_
+  - `g08-06` (Symmetry Cathedral) via `palette_mutate`: **+0.0303** (0.661 → 0.691) — _phase-shift IQ palette, re-tint volumetric sky_

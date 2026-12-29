@@ -606,6 +606,104 @@
           "delta": 0.0178
         }
       ]
+    },
+    {
+      "generation": 8,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 18.7,
+      "stats": {
+        "bestVisualFitness": 0.7231,
+        "meanVisualFitness": 0.5739,
+        "medianVisualFitness": 0.6056,
+        "bestSelectionScore": 0.6005,
+        "meanNovelty": 0.5275,
+        "meanFps": 123.9,
+        "distinctBiomes": 5,
+        "biomeDistribution": {
+          "Symmetry Cathedral": 5,
+          "Warped Alien Terrain": 3,
+          "Organic Hyper-Cavern": 1,
+          "Ribbed Orbital Reliquary": 6,
+          "Sculpted Monolith": 2
+        }
+      },
+      "champion": {
+        "id": "g08-04",
+        "name": "Orphic Chasm IV",
+        "biome": "Symmetry Cathedral",
+        "visualFitness": 0.7231,
+        "noveltyScore": 0.3687,
+        "selectionScore": 0.4517,
+        "fps": 104.3,
+        "mutationOp": "point_mutate",
+        "mutationSummary": "tune roundBox, adjust camera"
+      },
+      "disqualified": [
+        {
+          "id": "g08-14",
+          "reason": "blank_or_solid (lumaStd=0.1998, colors=227)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 8,
+          "childId": "g08-16",
+          "childName": "Orphic Vault II",
+          "biome": "Ribbed Orbital Reliquary",
+          "parents": [
+            "g07-08"
+          ],
+          "mutationOp": "palette_mutate",
+          "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+          "parentFitness": 0.5178,
+          "childFitness": 0.6056,
+          "delta": 0.0878
+        },
+        {
+          "generation": 8,
+          "childId": "g08-04",
+          "childName": "Orphic Chasm IV",
+          "biome": "Symmetry Cathedral",
+          "parents": [
+            "g07-13"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune roundBox, adjust camera",
+          "parentFitness": 0.6916,
+          "childFitness": 0.7231,
+          "delta": 0.0315
+        },
+        {
+          "generation": 8,
+          "childId": "g08-06",
+          "childName": "Vesper Cairn VII",
+          "biome": "Symmetry Cathedral",
+          "parents": [
+            "g07-15"
+          ],
+          "mutationOp": "palette_mutate",
+          "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+          "parentFitness": 0.6606,
+          "childFitness": 0.6909,
+          "delta": 0.0303
+        },
+        {
+          "generation": 8,
+          "childId": "g08-09",
+          "childName": "Aether Crown III",
+          "biome": "Sculpted Monolith",
+          "parents": [
+            "g07-10"
+          ],
+          "mutationOp": "fold_inject",
+          "mutationSummary": "inject smoothSubtract(+octahedron)",
+          "parentFitness": 0.3905,
+          "childFitness": 0.4135,
+          "delta": 0.023
+        }
+      ]
     }
   ],
   "nodes": [
@@ -3182,6 +3280,335 @@
       "selectionScore": 0.2849,
       "fps": 95.6,
       "thumbPath": "evolution/gen-07/thumbs/g07-04.png"
+    },
+    {
+      "id": "g08-17",
+      "generation": 8,
+      "name": "Sable Conduit VIII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6256,
+      "noveltyScore": 0.8022,
+      "selectionScore": 0.6005,
+      "fps": 74.3,
+      "thumbPath": "evolution/gen-08/thumbs/g08-17.png"
+    },
+    {
+      "id": "g08-11",
+      "generation": 8,
+      "name": "Sable Filament X",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g07-07",
+        "g07-09"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft capsule from g07-09 into coneRing",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5741,
+      "noveltyScore": 0.6704,
+      "selectionScore": 0.5953,
+      "fps": 231.8,
+      "thumbPath": "evolution/gen-08/thumbs/g08-11.png"
+    },
+    {
+      "id": "g08-06",
+      "generation": 8,
+      "name": "Vesper Cairn VII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-15"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6909,
+      "noveltyScore": 0.5322,
+      "selectionScore": 0.592,
+      "fps": 101.7,
+      "thumbPath": "evolution/gen-08/thumbs/g08-06.png"
+    },
+    {
+      "id": "g08-07",
+      "generation": 8,
+      "name": "Xeno Sanctum IX",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g07-14"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim capsule->gyroid, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5603,
+      "noveltyScore": 0.6325,
+      "selectionScore": 0.5762,
+      "fps": 93.7,
+      "thumbPath": "evolution/gen-08/thumbs/g08-07.png"
+    },
+    {
+      "id": "g08-01",
+      "generation": 8,
+      "name": "Gilded Lattice III",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g07-07"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-07 (Warped Alien Terrain, fit=0.621)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6209,
+      "noveltyScore": 0.3562,
+      "selectionScore": 0.5627,
+      "fps": 186.7,
+      "thumbPath": "evolution/gen-08/thumbs/g08-01.png"
+    },
+    {
+      "id": "g08-02",
+      "generation": 8,
+      "name": "Silica Cenotaph II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-15"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-15 (Symmetry Cathedral, fit=0.661)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6606,
+      "noveltyScore": 0.4541,
+      "selectionScore": 0.5512,
+      "fps": 106.2,
+      "thumbPath": "evolution/gen-08/thumbs/g08-02.png"
+    },
+    {
+      "id": "g08-16",
+      "generation": 8,
+      "name": "Orphic Vault II",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-08"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6056,
+      "noveltyScore": 0.7544,
+      "selectionScore": 0.5423,
+      "fps": 69.8,
+      "thumbPath": "evolution/gen-08/thumbs/g08-16.png"
+    },
+    {
+      "id": "g08-05",
+      "generation": 8,
+      "name": "Silica Spire II",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject repeat at depth 4",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6638,
+      "noveltyScore": 0.4151,
+      "selectionScore": 0.5131,
+      "fps": 67.8,
+      "thumbPath": "evolution/gen-08/thumbs/g08-05.png"
+    },
+    {
+      "id": "g08-15",
+      "generation": 8,
+      "name": "Helio Canopy VIII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-16",
+        "g07-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g07-03 into groovedUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6197,
+      "noveltyScore": 0.3616,
+      "selectionScore": 0.4989,
+      "fps": 86.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-15.png"
+    },
+    {
+      "id": "g08-04",
+      "generation": 8,
+      "name": "Orphic Chasm IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-13"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune roundBox, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7231,
+      "noveltyScore": 0.3687,
+      "selectionScore": 0.4517,
+      "fps": 104.3,
+      "thumbPath": "evolution/gen-08/thumbs/g08-04.png"
+    },
+    {
+      "id": "g08-12",
+      "generation": 8,
+      "name": "Silica Labyrinth V",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-06",
+        "g07-14"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft twist from g07-14 into roundBox",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5584,
+      "noveltyScore": 0.5076,
+      "selectionScore": 0.4512,
+      "fps": 54.6,
+      "thumbPath": "evolution/gen-08/thumbs/g08-12.png"
+    },
+    {
+      "id": "g08-08",
+      "generation": 8,
+      "name": "Echelon Nautilus VIII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-06"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject bend at depth 3",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.53,
+      "noveltyScore": 0.5497,
+      "selectionScore": 0.4383,
+      "fps": 84.4,
+      "thumbPath": "evolution/gen-08/thumbs/g08-08.png"
+    },
+    {
+      "id": "g08-10",
+      "generation": 8,
+      "name": "Caldera Crown V",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject repeat at depth 0",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4692,
+      "noveltyScore": 0.6922,
+      "selectionScore": 0.4223,
+      "fps": 55.3,
+      "thumbPath": "evolution/gen-08/thumbs/g08-10.png"
+    },
+    {
+      "id": "g08-00",
+      "generation": 8,
+      "name": "Vesper Dome IX",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-00 (Ribbed Orbital Reliquary, fit=0.717)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7169,
+      "noveltyScore": 0.3883,
+      "selectionScore": 0.4192,
+      "fps": 106.9,
+      "thumbPath": "evolution/gen-08/thumbs/g08-00.png"
+    },
+    {
+      "id": "g08-13",
+      "generation": 8,
+      "name": "Orphic Dome X",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g07-03",
+        "g07-10"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft capsule from g07-10 into shell",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.3159,
+      "noveltyScore": 0.5408,
+      "selectionScore": 0.3268,
+      "fps": 218.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-13.png"
+    },
+    {
+      "id": "g08-09",
+      "generation": 8,
+      "name": "Aether Crown III",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g07-10"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothSubtract(+octahedron)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4135,
+      "noveltyScore": 0.472,
+      "selectionScore": 0.1704,
+      "fps": 149.6,
+      "thumbPath": "evolution/gen-08/thumbs/g08-09.png"
+    },
+    {
+      "id": "g08-03",
+      "generation": 8,
+      "name": "Sable Labyrinth VI",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g07-10"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-10 (Sculpted Monolith, fit=0.391)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.408,
+      "noveltyScore": 0.4697,
+      "selectionScore": 0.1655,
+      "fps": 315.3,
+      "thumbPath": "evolution/gen-08/thumbs/g08-03.png"
+    },
+    {
+      "id": "g08-14",
+      "generation": 8,
+      "name": "Cryo Terrace VII",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g07-06",
+        "g07-07"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft twist from g07-07 into polarRepeat",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.1998, colors=227)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 142,
+      "thumbPath": "evolution/gen-08/thumbs/g08-14.png"
     }
   ],
   "edges": [
@@ -3929,6 +4356,121 @@
       "from": "g06-17",
       "to": "g07-04",
       "op": "point_mutate"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-17",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-07",
+      "to": "g08-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-15",
+      "to": "g08-06",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-14",
+      "to": "g08-07",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g07-07",
+      "to": "g08-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-15",
+      "to": "g08-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-08",
+      "to": "g08-16",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-11",
+      "to": "g08-05",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g07-16",
+      "to": "g08-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-03",
+      "to": "g08-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-13",
+      "to": "g08-04",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g07-06",
+      "to": "g08-12",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-14",
+      "to": "g08-12",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-06",
+      "to": "g08-08",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g07-11",
+      "to": "g08-10",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g07-00",
+      "to": "g08-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-03",
+      "to": "g08-13",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-10",
+      "to": "g08-13",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-10",
+      "to": "g08-09",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g07-10",
+      "to": "g08-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-06",
+      "to": "g08-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-07",
+      "to": "g08-14",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
@@ -4174,6 +4716,62 @@
       "parentFitness": 0.5806,
       "childFitness": 0.6209,
       "delta": 0.0403
+    },
+    {
+      "generation": 8,
+      "childId": "g08-06",
+      "childName": "Vesper Cairn VII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-15"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "parentFitness": 0.6606,
+      "childFitness": 0.6909,
+      "delta": 0.0303
+    },
+    {
+      "generation": 8,
+      "childId": "g08-16",
+      "childName": "Orphic Vault II",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g07-08"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "parentFitness": 0.5178,
+      "childFitness": 0.6056,
+      "delta": 0.0878
+    },
+    {
+      "generation": 8,
+      "childId": "g08-04",
+      "childName": "Orphic Chasm IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g07-13"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune roundBox, adjust camera",
+      "parentFitness": 0.6916,
+      "childFitness": 0.7231,
+      "delta": 0.0315
+    },
+    {
+      "generation": 8,
+      "childId": "g08-09",
+      "childName": "Aether Crown III",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g07-10"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothSubtract(+octahedron)",
+      "parentFitness": 0.3905,
+      "childFitness": 0.4135,
+      "delta": 0.023
     }
   ]
 }
