@@ -540,6 +540,72 @@
           "delta": 0.0161
         }
       ]
+    },
+    {
+      "generation": 7,
+      "populationSize": 18,
+      "validCount": 18,
+      "disqualifiedCount": 0,
+      "elapsedSec": 18.9,
+      "stats": {
+        "bestVisualFitness": 0.7169,
+        "meanVisualFitness": 0.6192,
+        "medianVisualFitness": 0.6231,
+        "bestSelectionScore": 0.6029,
+        "meanNovelty": 0.426,
+        "meanFps": 116.1,
+        "distinctBiomes": 5,
+        "biomeDistribution": {
+          "Ribbed Orbital Reliquary": 4,
+          "Warped Alien Terrain": 3,
+          "Symmetry Cathedral": 7,
+          "Sculpted Monolith": 1,
+          "Kaleidoscopic Citadel": 3
+        }
+      },
+      "champion": {
+        "id": "g07-00",
+        "name": "Vesper Dome IX",
+        "biome": "Ribbed Orbital Reliquary",
+        "visualFitness": 0.7169,
+        "noveltyScore": 0.3703,
+        "selectionScore": 0.4803,
+        "fps": 114.2,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g06-08 (Ribbed Orbital Reliquary, fit=0.717)"
+      },
+      "disqualified": [],
+      "notableJumps": [
+        {
+          "generation": 7,
+          "childId": "g07-07",
+          "childName": "Gilded Lattice III",
+          "biome": "Warped Alien Terrain",
+          "parents": [
+            "g06-14"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "prune mod polarRepeat, optimize steps->58",
+          "parentFitness": 0.5806,
+          "childFitness": 0.6209,
+          "delta": 0.0403
+        },
+        {
+          "generation": 7,
+          "childId": "g07-11",
+          "childName": "Kaelic Reef III",
+          "biome": "Ribbed Orbital Reliquary",
+          "parents": [
+            "g06-10",
+            "g06-03"
+          ],
+          "mutationOp": "subtree_crossover",
+          "mutationSummary": "graft roundBox from g06-03 into capsule",
+          "parentFitness": 0.6463,
+          "childFitness": 0.6641,
+          "delta": 0.0178
+        }
+      ]
     }
   ],
   "nodes": [
@@ -2789,6 +2855,333 @@
       "selectionScore": 0.215,
       "fps": 235.7,
       "thumbPath": "evolution/gen-06/thumbs/g06-01.png"
+    },
+    {
+      "id": "g07-11",
+      "generation": 7,
+      "name": "Kaelic Reef III",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g06-10",
+        "g06-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft roundBox from g06-03 into capsule",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6641,
+      "noveltyScore": 0.5316,
+      "selectionScore": 0.6029,
+      "fps": 74.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-11.png"
+    },
+    {
+      "id": "g07-07",
+      "generation": 7,
+      "name": "Gilded Lattice III",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g06-14"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod polarRepeat, optimize steps->58",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6209,
+      "noveltyScore": 0.4651,
+      "selectionScore": 0.5866,
+      "fps": 166.7,
+      "thumbPath": "evolution/gen-07/thumbs/g07-07.png"
+    },
+    {
+      "id": "g07-08",
+      "generation": 7,
+      "name": "Quartz Pylon X",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g06-07"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->58",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5178,
+      "noveltyScore": 0.7394,
+      "selectionScore": 0.5346,
+      "fps": 68.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-08.png"
+    },
+    {
+      "id": "g07-15",
+      "generation": 7,
+      "name": "Silica Cenotaph II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-17"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothUnion(+coneRing)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6606,
+      "noveltyScore": 0.6114,
+      "selectionScore": 0.5298,
+      "fps": 87.6,
+      "thumbPath": "evolution/gen-07/thumbs/g07-15.png"
+    },
+    {
+      "id": "g07-03",
+      "generation": 7,
+      "name": "Gilded Colonnade III",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g06-04"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g06-04 (Warped Alien Terrain, fit=0.620)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6201,
+      "noveltyScore": 0.5026,
+      "selectionScore": 0.5177,
+      "fps": 146.4,
+      "thumbPath": "evolution/gen-07/thumbs/g07-03.png"
+    },
+    {
+      "id": "g07-06",
+      "generation": 7,
+      "name": "Nacre Vessel VIII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g06-08"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.55,
+      "noveltyScore": 0.5016,
+      "selectionScore": 0.5074,
+      "fps": 107.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-06.png"
+    },
+    {
+      "id": "g07-00",
+      "generation": 7,
+      "name": "Vesper Dome IX",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g06-08"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g06-08 (Ribbed Orbital Reliquary, fit=0.717)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7169,
+      "noveltyScore": 0.3703,
+      "selectionScore": 0.4803,
+      "fps": 114.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-00.png"
+    },
+    {
+      "id": "g07-14",
+      "generation": 7,
+      "name": "Sable Citadel VI",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g06-04"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod shell, optimize steps->59",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5627,
+      "noveltyScore": 0.507,
+      "selectionScore": 0.4738,
+      "fps": 160.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-14.png"
+    },
+    {
+      "id": "g07-17",
+      "generation": 7,
+      "name": "Vesper Crucible V",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-14"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune twist, tune chamferUnion, adjust camera, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5821,
+      "noveltyScore": 0.625,
+      "selectionScore": 0.4715,
+      "fps": 105.4,
+      "thumbPath": "evolution/gen-07/thumbs/g07-17.png"
+    },
+    {
+      "id": "g07-10",
+      "generation": 7,
+      "name": "Sable Labyrinth VI",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g06-13",
+        "g06-17"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft capsule from g06-17 into chamferUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.3905,
+      "noveltyScore": 0.6993,
+      "selectionScore": 0.4584,
+      "fps": 374.3,
+      "thumbPath": "evolution/gen-07/thumbs/g07-10.png"
+    },
+    {
+      "id": "g07-16",
+      "generation": 7,
+      "name": "Silica Hive IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-00",
+        "g06-10"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft smoothSubtract from g06-10 into octahedron",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6327,
+      "noveltyScore": 0.3575,
+      "selectionScore": 0.4522,
+      "fps": 84,
+      "thumbPath": "evolution/gen-07/thumbs/g07-16.png"
+    },
+    {
+      "id": "g07-05",
+      "generation": 7,
+      "name": "Caldera Citadel II",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g06-03"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod twist, optimize steps->63",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6146,
+      "noveltyScore": 0.254,
+      "selectionScore": 0.4513,
+      "fps": 73.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-05.png"
+    },
+    {
+      "id": "g07-13",
+      "generation": 7,
+      "name": "Lumen Acropolis III",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-08"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod shell",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6916,
+      "noveltyScore": 0.3502,
+      "selectionScore": 0.3682,
+      "fps": 121.1,
+      "thumbPath": "evolution/gen-07/thumbs/g07-13.png"
+    },
+    {
+      "id": "g07-09",
+      "generation": 7,
+      "name": "Aether Canyon IX",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-17"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject bend at depth 1",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6814,
+      "noveltyScore": 0.2829,
+      "selectionScore": 0.3136,
+      "fps": 89.4,
+      "thumbPath": "evolution/gen-07/thumbs/g07-09.png"
+    },
+    {
+      "id": "g07-01",
+      "generation": 7,
+      "name": "Silica Citadel V",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-17"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g06-17 (Symmetry Cathedral, fit=0.712)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7119,
+      "noveltyScore": 0.2277,
+      "selectionScore": 0.3053,
+      "fps": 115.5,
+      "thumbPath": "evolution/gen-07/thumbs/g07-01.png"
+    },
+    {
+      "id": "g07-12",
+      "generation": 7,
+      "name": "Sable Labyrinth IV",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g06-03"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune chamferUnion, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6252,
+      "noveltyScore": 0.2099,
+      "selectionScore": 0.304,
+      "fps": 55.7,
+      "thumbPath": "evolution/gen-07/thumbs/g07-12.png"
+    },
+    {
+      "id": "g07-02",
+      "generation": 7,
+      "name": "Lumen Dome VIII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g06-03"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g06-03 (Kaleidoscopic Citadel, fit=0.622)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6192,
+      "noveltyScore": 0.1959,
+      "selectionScore": 0.2962,
+      "fps": 51.2,
+      "thumbPath": "evolution/gen-07/thumbs/g07-02.png"
+    },
+    {
+      "id": "g07-04",
+      "generation": 7,
+      "name": "Kaelic Colonnade VIII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g06-17"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune capsule, tune twist, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.683,
+      "noveltyScore": 0.2371,
+      "selectionScore": 0.2849,
+      "fps": 95.6,
+      "thumbPath": "evolution/gen-07/thumbs/g07-04.png"
     }
   ],
   "edges": [
@@ -3431,6 +3824,111 @@
       "from": "g05-01",
       "to": "g06-01",
       "op": "elite_carry"
+    },
+    {
+      "from": "g06-10",
+      "to": "g07-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-03",
+      "to": "g07-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-14",
+      "to": "g07-07",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g06-07",
+      "to": "g07-08",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g06-17",
+      "to": "g07-15",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g06-04",
+      "to": "g07-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g06-08",
+      "to": "g07-06",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g06-08",
+      "to": "g07-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g06-04",
+      "to": "g07-14",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g06-14",
+      "to": "g07-17",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g06-13",
+      "to": "g07-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-17",
+      "to": "g07-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-00",
+      "to": "g07-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-10",
+      "to": "g07-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g06-03",
+      "to": "g07-05",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g06-08",
+      "to": "g07-13",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g06-17",
+      "to": "g07-09",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g06-17",
+      "to": "g07-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g06-03",
+      "to": "g07-12",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g06-03",
+      "to": "g07-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g06-17",
+      "to": "g07-04",
+      "op": "point_mutate"
     }
   ],
   "breakthroughs": [
@@ -3647,6 +4145,35 @@
       "parentFitness": 0.6414,
       "childFitness": 0.7012,
       "delta": 0.0598
+    },
+    {
+      "generation": 7,
+      "childId": "g07-11",
+      "childName": "Kaelic Reef III",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g06-10",
+        "g06-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft roundBox from g06-03 into capsule",
+      "parentFitness": 0.6463,
+      "childFitness": 0.6641,
+      "delta": 0.0178
+    },
+    {
+      "generation": 7,
+      "childId": "g07-07",
+      "childName": "Gilded Lattice III",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g06-14"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod polarRepeat, optimize steps->58",
+      "parentFitness": 0.5806,
+      "childFitness": 0.6209,
+      "delta": 0.0403
     }
   ]
 }
