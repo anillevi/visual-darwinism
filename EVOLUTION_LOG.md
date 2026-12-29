@@ -19,6 +19,7 @@
 | Gen 03 | 15/18 | **0.7081** | 0.6038 | 0.5873 | 0.511 | 120.5 | 7 | `g03-16` Cinder Hive II (Symmetry Cathedral) |
 | Gen 04 | 17/18 | **0.7112** | 0.6359 | 0.6412 | 0.364 | 144.9 | 7 | `g04-08` Cryo Crown IV (Symmetry Cathedral) |
 | Gen 05 | 15/18 | **0.7116** | 0.6509 | 0.6414 | 0.389 | 109.4 | 6 | `g05-13` Orphic Citadel IV (Symmetry Cathedral) |
+| Gen 06 | 18/18 | **0.7169** | 0.6340 | 0.6443 | 0.453 | 141.4 | 4 | `g06-08` Vesper Dome IX (Ribbed Orbital Reliquary) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -26,16 +27,16 @@
 |---:|---|---|---|---|---:|---|
 | Gen 03 | `g03-15` Caldera Cairn VII | Symmetry Cathedral | `complexity_prune` | `g02-04` | **+0.1114** (0.580 → 0.691) | prune mod repeat, optimize steps->76 |
 | Gen 03 | `g03-16` Cinder Hive II | Symmetry Cathedral | `subtree_crossover` | `g02-07` × `g02-04` | **+0.0752** (0.633 → 0.708) | graft capsule from g02-04 into shell |
+| Gen 06 | `g06-16` Nacre Nautilus VI | Ribbed Orbital Reliquary | `point_mutate` | `g05-08` | **+0.0598** (0.641 → 0.701) | tune polarRepeat, adjust camera |
 | Gen 02 | `g02-16` Vesper Cairn VI | Sculpted Monolith | `fold_inject` | `g01-11` | **+0.0555** (0.618 → 0.674) | inject smoothUnion(+torus) |
 | Gen 05 | `g05-06` Lumen Dome VIII | Kaleidoscopic Citadel | `point_mutate` | `g04-12` | **+0.0493** (0.569 → 0.618) | tune twist, adjust camera |
 | Gen 05 | `g05-12` Nacre Acropolis I | Menger Monolith | `complexity_prune` | `g04-13` | **+0.0484** (0.575 → 0.623) | reduce kifs iters->3, prune mod kifs, optimize steps->66 |
 | Gen 05 | `g05-16` Strata Cenotaph IV | Menger Monolith | `complexity_prune` | `g04-13` | **+0.0484** (0.575 → 0.623) | reduce kifs iters->3, prune mod kifs, optimize steps->62 |
 | Gen 03 | `g03-10` Echelon Atoll VI | Warped Alien Terrain | `complexity_prune` | `g02-07` | **+0.0406** (0.633 → 0.673) | prune mod polarRepeat, optimize steps->66 |
+| Gen 06 | `g06-08` Vesper Dome IX | Ribbed Orbital Reliquary | `subtree_crossover` | `g05-11` × `g05-06` | **+0.0271** (0.690 → 0.717) | graft roundBox from g05-06 into smoothSubtract |
 | Gen 04 | `g04-13` Cryo Pylon V | Brutalist Megastructure | `palette_mutate` | `g03-06` | **+0.0270** (0.548 → 0.575) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 04 | `g04-08` Cryo Crown IV | Symmetry Cathedral | `point_mutate` | `g03-15` | **+0.0201** (0.691 → 0.711) | tune capsule, tune octahedron, shift lighting |
 | Gen 01 | `g01-09` Echelon Sanctum VII | Menger Monolith | `subtree_crossover` | `g00-10` × `g00-08` | **+0.0192** (0.607 → 0.626) | graft groovedUnion from g00-08 into torus |
-| Gen 02 | `g02-07` Nacre Labyrinth III | Ribbed Orbital Reliquary | `point_mutate` | `g01-04` | **+0.0183** (0.615 → 0.633) | tune twist, tune capsule |
-| Gen 04 | `g04-15` Strata Cairn I | Warped Alien Terrain | `point_mutate` | `g03-10` | **+0.0166** (0.673 → 0.690) | tune hexPrism, tune capsule |
 
 ## Per-Generation Lab Notes
 
@@ -85,3 +86,12 @@
   - `g05-06` (Kaleidoscopic Citadel) via `point_mutate`: **+0.0493** (0.569 → 0.618) — _tune twist, adjust camera_
   - `g05-12` (Menger Monolith) via `complexity_prune`: **+0.0484** (0.575 → 0.623) — _reduce kifs iters->3, prune mod kifs, optimize steps->66_
   - `g05-16` (Menger Monolith) via `complexity_prune`: **+0.0484** (0.575 → 0.623) — _reduce kifs iters->3, prune mod kifs, optimize steps->62_
+
+### Generation 06
+- **Top Specimen:** `g06-08` **Vesper Dome IX** (*Ribbed Orbital Reliquary*) — Visual Fitness **0.7169**, Novelty **0.484**, **102.5 FPS** (`subtree_crossover`: graft roundBox from g05-06 into smoothSubtract)
+- **Active Speciated Biomes (4):** Warped Alien Terrain (7), Ribbed Orbital Reliquary (6), Symmetry Cathedral (4), Kaleidoscopic Citadel (1)
+- **Degenerates Pruned:** 0 (100% passed compilation, visual structure, coherence & >=45 FPS gates)
+- **Notable Mutations:**
+  - `g06-16` (Ribbed Orbital Reliquary) via `point_mutate`: **+0.0598** (0.641 → 0.701) — _tune polarRepeat, adjust camera_
+  - `g06-08` (Ribbed Orbital Reliquary) via `subtree_crossover`: **+0.0271** (0.690 → 0.717) — _graft roundBox from g05-06 into smoothSubtract_
+  - `g06-17` (Symmetry Cathedral) via `subtree_crossover`: **+0.0161** (0.696 → 0.712) — _graft capsule from g05-07 into shell_
