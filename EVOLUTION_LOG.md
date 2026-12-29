@@ -18,6 +18,7 @@
 | Gen 02 | 17/18 | **0.8222** | 0.6876 | 0.7189 | 0.474 | 93.0 | 6 | `g02-00` Gilded Atoll IV (Kaleidoscopic Citadel) |
 | Gen 03 | 17/18 | **0.8361** | 0.7052 | 0.7428 | 0.424 | 79.6 | 6 | `g03-11` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 | Gen 04 | 17/18 | **0.8361** | 0.7348 | 0.7442 | 0.387 | 79.2 | 5 | `g04-00` Kaelic Sanctum V (Kaleidoscopic Citadel) |
+| Gen 05 | 15/18 | **0.8361** | 0.7064 | 0.7460 | 0.472 | 83.1 | 5 | `g05-00` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -69,3 +70,8 @@
 - **Notable Mutations:**
   - `g04-13` (Organic Hyper-Cavern) via `fold_inject`: **+0.0308** (0.718 → 0.749) — _inject twist at depth 1_
   - `g04-09` (Apollonian Coral) via `palette_mutate`: **+0.0162** (0.743 → 0.759) — _phase-shift IQ palette, re-tint volumetric sky_
+
+### Generation 05
+- **Top Specimen:** `g05-00` **Kaelic Sanctum V** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8361**, Novelty **0.066**, **80.8 FPS** (`elite_carry`: Elite survivor from g04-00 (Kaleidoscopic Citadel, fit=0.836))
+- **Active Speciated Biomes (5):** Apollonian Coral (5), Kaleidoscopic Citadel (5), Organic Hyper-Cavern (3), Kaleidoscopic Reef (1), Warped Alien Terrain (1)
+- **Degenerates Pruned (3):** `g05-11`: blank_or_solid (lumaStd=0.0857, colors=108); `g05-14`: blank_or_solid (lumaStd=0.0647, colors=80); `g05-16`: low_fps (41 < 45)

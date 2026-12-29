@@ -348,6 +348,55 @@
           "delta": 0.0162
         }
       ]
+    },
+    {
+      "generation": 5,
+      "populationSize": 18,
+      "validCount": 15,
+      "disqualifiedCount": 3,
+      "elapsedSec": 19.9,
+      "stats": {
+        "bestVisualFitness": 0.8361,
+        "meanVisualFitness": 0.7064,
+        "medianVisualFitness": 0.746,
+        "bestSelectionScore": 0.708,
+        "meanNovelty": 0.4722,
+        "meanFps": 83.1,
+        "distinctBiomes": 5,
+        "biomeDistribution": {
+          "Apollonian Coral": 5,
+          "Kaleidoscopic Reef": 1,
+          "Organic Hyper-Cavern": 3,
+          "Kaleidoscopic Citadel": 5,
+          "Warped Alien Terrain": 1
+        }
+      },
+      "champion": {
+        "id": "g05-00",
+        "name": "Kaelic Sanctum V",
+        "biome": "Kaleidoscopic Citadel",
+        "visualFitness": 0.8361,
+        "noveltyScore": 0.0663,
+        "selectionScore": 0.3771,
+        "fps": 80.8,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g04-00 (Kaleidoscopic Citadel, fit=0.836)"
+      },
+      "disqualified": [
+        {
+          "id": "g05-11",
+          "reason": "blank_or_solid (lumaStd=0.0857, colors=108)"
+        },
+        {
+          "id": "g05-14",
+          "reason": "blank_or_solid (lumaStd=0.0647, colors=80)"
+        },
+        {
+          "id": "g05-16",
+          "reason": "low_fps (41 < 45)"
+        }
+      ],
+      "notableJumps": []
     }
   ],
   "nodes": [
@@ -1942,6 +1991,331 @@
       "selectionScore": 0,
       "fps": 79.5,
       "thumbPath": "evolution/gen-04/thumbs/g04-04.png"
+    },
+    {
+      "id": "g05-12",
+      "generation": 5,
+      "name": "Strata Vault I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g04-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7619,
+      "noveltyScore": 0.8077,
+      "selectionScore": 0.708,
+      "fps": 53.4,
+      "thumbPath": "evolution/gen-05/thumbs/g05-12.png"
+    },
+    {
+      "id": "g05-02",
+      "generation": 5,
+      "name": "Pelagic Cenotaph II",
+      "biome": "Kaleidoscopic Reef",
+      "parents": [
+        "g04-03"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-03 (Kaleidoscopic Reef, fit=0.810)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.805,
+      "noveltyScore": 0.2997,
+      "selectionScore": 0.6938,
+      "fps": 46.9,
+      "thumbPath": "evolution/gen-05/thumbs/g05-02.png"
+    },
+    {
+      "id": "g05-13",
+      "generation": 5,
+      "name": "Gilded Cairn IV",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g04-02"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune polarRepeat, adjust camera, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7316,
+      "noveltyScore": 0.4959,
+      "selectionScore": 0.6798,
+      "fps": 83,
+      "thumbPath": "evolution/gen-05/thumbs/g05-13.png"
+    },
+    {
+      "id": "g05-01",
+      "generation": 5,
+      "name": "Aether Filament IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g04-09"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-09 (Apollonian Coral, fit=0.759)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7649,
+      "noveltyScore": 0.6573,
+      "selectionScore": 0.6772,
+      "fps": 57.7,
+      "thumbPath": "evolution/gen-05/thumbs/g05-01.png"
+    },
+    {
+      "id": "g05-15",
+      "generation": 5,
+      "name": "Gilded Labyrinth V",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g04-13"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothUnion(+capsule)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7487,
+      "noveltyScore": 0.36,
+      "selectionScore": 0.6632,
+      "fps": 56.5,
+      "thumbPath": "evolution/gen-05/thumbs/g05-15.png"
+    },
+    {
+      "id": "g05-03",
+      "generation": 5,
+      "name": "Kaelic Filament III",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g04-06"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-06 (Organic Hyper-Cavern, fit=0.647)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6475,
+      "noveltyScore": 0.6679,
+      "selectionScore": 0.652,
+      "fps": 155.6,
+      "thumbPath": "evolution/gen-05/thumbs/g05-03.png"
+    },
+    {
+      "id": "g05-08",
+      "generation": 5,
+      "name": "Xeno Canyon IX",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-08"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune warp, swap op groovedUnion->smoothIntersect",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6979,
+      "noveltyScore": 0.474,
+      "selectionScore": 0.5846,
+      "fps": 48.3,
+      "thumbPath": "evolution/gen-05/thumbs/g05-08.png"
+    },
+    {
+      "id": "g05-10",
+      "generation": 5,
+      "name": "Orphic Acropolis II",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g04-06",
+        "g04-09"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft transform from g04-09 into gyroid",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.549,
+      "noveltyScore": 0.6501,
+      "selectionScore": 0.5712,
+      "fps": 176.8,
+      "thumbPath": "evolution/gen-05/thumbs/g05-10.png"
+    },
+    {
+      "id": "g05-07",
+      "generation": 5,
+      "name": "Aether Obelisk VIII",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g04-05"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->75",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.746,
+      "noveltyScore": 0.4045,
+      "selectionScore": 0.5707,
+      "fps": 49.6,
+      "thumbPath": "evolution/gen-05/thumbs/g05-07.png"
+    },
+    {
+      "id": "g05-04",
+      "generation": 5,
+      "name": "Vesper Cenotaph VII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Kaleidoscopic Citadel)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4856,
+      "noveltyScore": 0.9092,
+      "selectionScore": 0.5148,
+      "fps": 96.3,
+      "thumbPath": "evolution/gen-05/thumbs/g05-04.png"
+    },
+    {
+      "id": "g05-17",
+      "generation": 5,
+      "name": "Strata Ziggurat I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g04-05",
+        "g04-13"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g04-13 into transform",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6507,
+      "noveltyScore": 0.4756,
+      "selectionScore": 0.512,
+      "fps": 82.5,
+      "thumbPath": "evolution/gen-05/thumbs/g05-17.png"
+    },
+    {
+      "id": "g05-09",
+      "generation": 5,
+      "name": "Caldera Sanctum X",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g04-10"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject shell at depth 1",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5087,
+      "noveltyScore": 0.6555,
+      "selectionScore": 0.477,
+      "fps": 96.7,
+      "thumbPath": "evolution/gen-05/thumbs/g05-09.png"
+    },
+    {
+      "id": "g05-06",
+      "generation": 5,
+      "name": "Cryo Vessel X",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-00"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune warp, tune roundBox, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8309,
+      "noveltyScore": 0.0768,
+      "selectionScore": 0.3893,
+      "fps": 81.6,
+      "thumbPath": "evolution/gen-05/thumbs/g05-06.png"
+    },
+    {
+      "id": "g05-05",
+      "generation": 5,
+      "name": "Strata Skein II",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-00"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune roundBox, tune roundBox",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8322,
+      "noveltyScore": 0.0824,
+      "selectionScore": 0.3776,
+      "fps": 81.3,
+      "thumbPath": "evolution/gen-05/thumbs/g05-05.png"
+    },
+    {
+      "id": "g05-00",
+      "generation": 5,
+      "name": "Kaelic Sanctum V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g04-00 (Kaleidoscopic Citadel, fit=0.836)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8361,
+      "noveltyScore": 0.0663,
+      "selectionScore": 0.3771,
+      "fps": 80.8,
+      "thumbPath": "evolution/gen-05/thumbs/g05-00.png"
+    },
+    {
+      "id": "g05-11",
+      "generation": 5,
+      "name": "Gilded Citadel II",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g04-15"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune kifs",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.0857, colors=108)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 141.1,
+      "thumbPath": "evolution/gen-05/thumbs/g05-11.png"
+    },
+    {
+      "id": "g05-14",
+      "generation": 5,
+      "name": "Helio Sanctum IX",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g04-06"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune gyroid, swap op groovedUnion->smoothIntersect, adjust camera",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.0647, colors=80)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 188.2,
+      "thumbPath": "evolution/gen-05/thumbs/g05-14.png"
+    },
+    {
+      "id": "g05-16",
+      "generation": 5,
+      "name": "Cryo Hive II",
+      "biome": "Kaleidoscopic Reef",
+      "parents": [
+        "g04-00",
+        "g04-09"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft apollonian from g04-09 into roundBox",
+      "disqualified": true,
+      "disqualifyReason": "low_fps (41 < 45)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 41,
+      "thumbPath": null
     }
   ],
   "edges": [
@@ -2364,6 +2738,106 @@
       "from": "g03-07",
       "to": "g04-01",
       "op": "elite_carry"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-12",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g04-03",
+      "to": "g05-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-02",
+      "to": "g05-13",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-15",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g04-06",
+      "to": "g05-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-08",
+      "to": "g05-08",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-06",
+      "to": "g05-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-10",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-05",
+      "to": "g05-07",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g04-05",
+      "to": "g05-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-13",
+      "to": "g05-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-10",
+      "to": "g05-09",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g04-00",
+      "to": "g05-06",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-00",
+      "to": "g05-05",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-00",
+      "to": "g05-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g04-15",
+      "to": "g05-11",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-06",
+      "to": "g05-14",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g04-00",
+      "to": "g05-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g04-09",
+      "to": "g05-16",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
