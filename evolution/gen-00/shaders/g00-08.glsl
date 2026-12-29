@@ -2,7 +2,7 @@
 precision highp float;
 
 // Visual Darwinism — Compiled SDF World Shader
-// Specimen: g00-08 | Biome: Icosahedral Sanctuary
+// Specimen: g00-08 | Biome: Kaleidoscopic Citadel
 
 uniform vec2 uResolution;
 uniform float uTime;
@@ -176,36 +176,32 @@ vec3 opGroovedUnion(vec3 a, vec3 b, float k) {
 // Compiled Genome Scene Distance Field
 vec3 mapScene(vec3 p) {
   vec3 mp_0 = p;
-  float tw_0 = 0.3084 * uMorphWarp;
-  mp_0.xz *= rot2(tw_0 * mp_0.y);
-  vec3 mp_1 = mp_0;
-  float ks_1 = 1.0;
-  float kt_1 = 1e4;
-  float ka1_1 = 0.4619 * uMorphFold;
-  float ka2_1 = 0.2462 * uMorphFold + sin(uTime * uTimeScale * 0.25) * 0.08;
-  vec3 koff_1 = vec3(0.9154, 0.5593, 1.0346) * (0.75 + 0.25 * uMorphFold);
-  for (int i_1 = 0; i_1 < 3; i_1++) {
-      mp_1 = abs(mp_1);
-      vec3 n_1 = normalize(vec3(0.57735, 0.35682, 0.73642));
-      mp_1 -= 2.0 * min(0.0, dot(mp_1, n_1)) * n_1;
-      if (mp_1.x < mp_1.y) mp_1.xy = mp_1.yx;
-      mp_1.xz *= rot2(ka1_1);
-      mp_1.xy *= rot2(ka2_1);
-      mp_1 = mp_1 * 1.5793 - koff_1 * (1.5793 - 1.0);
-      ks_1 *= 1.5793;
-      kt_1 = min(kt_1, dot(mp_1, mp_1));
+  float ks_0 = 1.0;
+  float kt_0 = 1e4;
+  float ka1_0 = -0.6444 * uMorphFold;
+  float ka2_0 = 0.1049 * uMorphFold + sin(uTime * uTimeScale * 0.25) * 0.08;
+  vec3 koff_0 = vec3(1.3117, 1.1910, 0.6941) * (0.75 + 0.25 * uMorphFold);
+  for (int i_0 = 0; i_0 < 3; i_0++) {
+      mp_0 = abs(mp_0);
+      if (mp_0.x < mp_0.y) mp_0.xy = mp_0.yx;
+      if (mp_0.x < mp_0.z) mp_0.xz = mp_0.zx;
+      if (mp_0.y < mp_0.z) mp_0.yz = mp_0.zy;
+      mp_0.xz *= rot2(ka1_0);
+      mp_0.xy *= rot2(ka2_0);
+      mp_0 = mp_0 * 1.6679 - koff_0 * (1.6679 - 1.0);
+      ks_0 *= 1.6679;
+      kt_0 = min(kt_0, dot(mp_0, mp_0));
   }
-  vec3 p_3 = mp_1 - vec3(-0.4523, -0.3516, 0.0464);
-  float d_3 = sdHexPrism(p_3, vec2(0.6231 * uMorphScale, 0.6436));
-  float t_3 = clamp(length(p_3.xz) * 0.6, 0.0, 1.0);
-  vec3 lo_2 = vec3(d_3, 0.5157, t_3);
-  vec3 p_4 = mp_1 - vec3(0.6221, 0.2371, 0.1823);
-  float d_4 = sdCapsule(p_4.xzy, 0.7806 * uMorphScale, 0.2548);
-  float t_4 = clamp(abs(p_4.xzy.y) / 0.7806, 0.0, 1.0);
-  vec3 ro_2 = vec3(d_4, 0.5803, t_4);
-  vec3 co_1 = opGroovedUnion(lo_2, ro_2, 0.2878 * uMorphSmooth);
-  vec3 co_0 = vec3(co_1.x / ks_1, co_1.y, mix(co_1.z, clamp(exp(-kt_1 * 0.45), 0.0, 1.0), 0.55));
-  vec3 res = vec3(co_0.x / 1.48, co_0.y, co_0.z);
+  vec3 p_2 = mp_0 - vec3(0.5407, 0.3078, 0.5322);
+  float d_2 = sdOctahedron(p_2, 1.4878 * uMorphScale);
+  float t_2 = clamp((abs(p_2.x) + abs(p_2.y) + abs(p_2.z)) * 0.35, 0.0, 1.0);
+  vec3 lo_1 = vec3(d_2, 0.1189, t_2);
+  vec3 p_3 = mp_0 - vec3(0.4243, -0.1992, 0.3830);
+  float d_3 = sdConeRing(p_3, 0.8372 * uMorphScale, 0.6836, 0.1526);
+  float t_3 = clamp(abs(p_3.y) * 0.7 + 0.15, 0.0, 1.0);
+  vec3 ro_1 = vec3(d_3, 0.4325, t_3);
+  vec3 co_0 = opChamferUnion(lo_1, ro_1, 0.1306 * uMorphSmooth);
+  vec3 res = vec3(co_0.x / ks_0, co_0.y, mix(co_0.z, clamp(exp(-kt_0 * 0.45), 0.0, 1.0), 0.55));
   return res;
 }
 
@@ -241,7 +237,7 @@ float calcAO(vec3 pos, vec3 nor) {
     occ += (h - d) * sca;
     sca *= 0.72;
   }
-  return clamp(1.0 - 2.4 * occ * 0.7323, 0.08, 1.0);
+  return clamp(1.0 - 2.4 * occ * 0.6975, 0.08, 1.0);
 }
 
 vec3 acesToneMap(vec3 x) {
@@ -264,27 +260,28 @@ void main() {
     roll = uCamRoll;
   } else {
     
-  float ca = uTime * uTimeScale * 0.1891 + uCamAngleOffset;
-  float rOsc = 5.4593 * (0.86 + 0.18 * sin(ca * 0.7));
-  ro = vec3(cos(ca) * rOsc, 1.3353 + sin(ca * 1.3) * 0.5252, sin(ca) * rOsc);
-  ta = vec3(sin(ca * 0.4) * 0.4, 0.2284 + cos(ca * 0.6) * 0.25, cos(ca * 0.4) * 0.4);
-  roll = sin(ca * 0.8) * 0.0940;
+  float ca = uTime * uTimeScale * 0.3039 * 0.9 + uCamAngleOffset;
+  float rOsc = 5.5980 * (0.72 + 0.28 * cos(ca * 0.85));
+  ro = vec3(cos(ca) * rOsc, 0.7851 * 0.75 + sin(ca * 1.6) * 0.7640, sin(ca) * rOsc);
+  float caAhead = ca + 0.55;
+  ta = vec3(cos(caAhead) * 0.8, 0.1184 + sin(caAhead * 1.2) * 0.35, sin(caAhead) * 0.8);
+  roll = cos(ca * 0.9) * 0.0225;
   }
 
   vec3 cw = normalize(ta - ro);
   vec3 cp = vec3(sin(roll), cos(roll), 0.0);
   vec3 cu = normalize(cross(cw, cp));
   vec3 cv = cross(cu, cw);
-  vec3 rd = normalize(uv.x * cu + uv.y * cv + 1.5023 * cw);
+  vec3 rd = normalize(uv.x * cu + uv.y * cv + 1.4480 * cw);
 
-  const vec3 palA = vec3(0.4338, 0.3828, 0.4982);
-  const vec3 palB = vec3(0.4868, 0.4091, 0.3558);
-  const vec3 palC = vec3(0.8407, 0.9029, 0.8267);
-  const vec3 palD = vec3(0.0000, 0.0888, 0.5319);
-  const vec3 sunDir = vec3(0.4232, 0.8421, -0.3342);
-  const vec3 sunCol = vec3(0.9115, 0.8437, 0.7839);
-  const vec3 skyTop = vec3(0.1206, 0.1211, 0.1695);
-  const vec3 skyHor = vec3(0.0921, 0.0813, 0.1133);
+  const vec3 palA = vec3(0.4369, 0.3655, 0.4996);
+  const vec3 palB = vec3(0.5200, 0.3375, 0.3138);
+  const vec3 palC = vec3(1.1115, 1.0194, 0.9271);
+  const vec3 palD = vec3(0.1084, 0.2696, 0.6257);
+  const vec3 sunDir = vec3(-0.6919, 0.5328, 0.4873);
+  const vec3 sunCol = vec3(1.0694, 0.8542, 0.9732);
+  const vec3 skyTop = vec3(0.1084, 0.1058, 0.1572);
+  const vec3 skyHor = vec3(0.1851, 0.1548, 0.2268);
 
   // Deep dramatic atmospheric backdrop + horizon aurora band + solar halo
   float skyGrad = clamp(0.5 + 0.5 * rd.y, 0.0, 1.0);
@@ -300,19 +297,19 @@ void main() {
 
   // Raymarch with volumetric proximity glow accumulation
   float t = 0.06;
-  float tMax = 32.2116;
+  float tMax = 42.5512;
   bool hit = false;
   vec3 hitData = vec3(0.0);
   float glowAccum = 0.0;
 
-  for (int i = 0; i < 73; i++) {
+  for (int i = 0; i < 86; i++) {
     vec3 p = ro + rd * t;
     vec3 h = mapScene(p);
     // Gentle camera clearance so automated orbital cameras never clip inside solid walls
     float camClear = length(p - ro) - 0.55;
     float d = max(h.x, -camClear);
 
-    float nearGlow = exp(-abs(d) * 4.8734) * 0.038;
+    float nearGlow = exp(-abs(d) * 4.5538) * 0.038;
     glowAccum += nearGlow * (0.35 + 0.65 * h.z);
 
     if (d < 0.0014 * (1.0 + t * 0.1)) {
@@ -320,22 +317,22 @@ void main() {
       hitData = h;
       break;
     }
-    t += max(d * 0.7916, 0.008);
+    t += max(d * 0.7885, 0.008);
     if (t > tMax) break;
   }
 
-  vec3 glowTint = iqPalette(0.55 + 0.5742 + uPaletteShift, palA, palB, palC, palD);
+  vec3 glowTint = iqPalette(0.55 + 0.2859 + uPaletteShift, palA, palB, palC, palD);
   vec3 col = bgCol;
 
   if (hit) {
     vec3 pos = ro + rd * t;
     vec3 nor = calcNormal(pos);
     float ao = pow(calcAO(pos, nor), 1.35);
-    float sha = calcSoftShadow(pos + nor * 0.014, sunDir, 0.04, 14.0, 7.5899);
+    float sha = calcSoftShadow(pos + nor * 0.014, sunDir, 0.04, 14.0, 7.9800);
 
     // Subtle procedural contour micro-strata for alien mineral/metallic richness
     float strata = 0.5 + 0.5 * sin(pos.y * 9.0 + pos.x * 4.0 + hitData.z * 8.0);
-    float palT = mix(hitData.y, hitData.z, 0.8330) + 0.14 * nor.y + 0.05 * strata + uPaletteShift;
+    float palT = mix(hitData.y, hitData.z, 0.9186) + 0.14 * nor.y + 0.05 * strata + uPaletteShift;
     vec3 albedo = iqPalette(palT, palA, palB, palC, palD);
     // Boost chromatic richness (lift away from flat gray)
     float lumaAlb = dot(albedo, vec3(0.299, 0.587, 0.114));
@@ -348,8 +345,8 @@ void main() {
 
     // Crisp specular highlight + Fresnel rim
     vec3 halfV = normalize(sunDir - rd);
-    float specExp = mix(18.0, 128.0, 1.0 - 0.5359);
-    float spec = pow(clamp(dot(nor, halfV), 0.0, 1.0), specExp) * (0.45 + 0.85 * 0.5057);
+    float specExp = mix(18.0, 128.0, 1.0 - 0.5750);
+    float spec = pow(clamp(dot(nor, halfV), 0.0, 1.0), specExp) * (0.45 + 0.85 * 0.5052);
     float fresnel = pow(clamp(1.0 - max(dot(nor, -rd), 0.0), 0.0, 1.0), 3.4);
 
     vec3 lin = vec3(0.0);
@@ -359,21 +356,21 @@ void main() {
     lin += vec3(0.03, 0.035, 0.05) * ao;
 
     col = albedo * lin;
-    col += sunCol * spec * (0.2 + 0.8 * sha) * mix(vec3(1.0), albedo, 0.5057);
-    col += glowTint * fresnel * 0.9716 * (0.35 + 0.65 * ao);
+    col += sunCol * spec * (0.2 + 0.8 * sha) * mix(vec3(1.0), albedo, 0.5052);
+    col += glowTint * fresnel * 0.8300 * (0.35 + 0.65 * ao);
 
     // Bioluminescent / plasma emissive veins along structural fold ridges
     float vein = smoothstep(0.72, 0.98, hitData.z) * (0.5 + 0.5 * strata);
-    col += glowTint * vein * 0.6122 * uGlowBoost;
+    col += glowTint * vein * 0.3058 * uGlowBoost;
 
     // Volumetric exponential distance fog
-    float fogFac = 1.0 - exp(-t * t * 0.0037 * uFogDensity - t * 0.0481 * uFogDensity);
-    vec3 fogCol = mix(bgCol, mix(richHorizon * 1.6, glowTint * 0.45, 0.32), 0.7692);
+    float fogFac = 1.0 - exp(-t * t * 0.0040 * uFogDensity - t * 0.0517 * uFogDensity);
+    vec3 fogCol = mix(bgCol, mix(richHorizon * 1.6, glowTint * 0.45, 0.32), 0.6110);
     col = mix(col, fogCol, clamp(fogFac, 0.0, 0.94));
   }
 
   // Volumetric scatter glow accumulated along ray
-  col += glowTint * glowAccum * 0.2507 * uGlowBoost * (0.65 + 0.35 * uFogDensity);
+  col += glowTint * glowAccum * 0.1433 * uGlowBoost * (0.65 + 0.35 * uFogDensity);
 
   // Subtle edge vignette + ACES filmic tone mapping + sRGB gamma
   float vig = 1.0 - 0.24 * dot(uv, uv);
