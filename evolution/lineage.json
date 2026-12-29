@@ -281,6 +281,92 @@
           "delta": 0.0406
         }
       ]
+    },
+    {
+      "generation": 4,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 17.2,
+      "stats": {
+        "bestVisualFitness": 0.7112,
+        "meanVisualFitness": 0.6359,
+        "medianVisualFitness": 0.6412,
+        "bestSelectionScore": 0.6295,
+        "meanNovelty": 0.3636,
+        "meanFps": 144.9,
+        "distinctBiomes": 7,
+        "biomeDistribution": {
+          "Warped Alien Terrain": 4,
+          "Symmetry Cathedral": 4,
+          "Ribbed Orbital Reliquary": 3,
+          "Brutalist Megastructure": 1,
+          "Kaleidoscopic Citadel": 1,
+          "Sculpted Monolith": 2,
+          "Tessellated Expanse": 2
+        }
+      },
+      "champion": {
+        "id": "g04-08",
+        "name": "Cryo Crown IV",
+        "biome": "Symmetry Cathedral",
+        "visualFitness": 0.7112,
+        "noveltyScore": 0.4415,
+        "selectionScore": 0.6199,
+        "fps": 143.1,
+        "mutationOp": "point_mutate",
+        "mutationSummary": "tune capsule, tune octahedron, shift lighting"
+      },
+      "disqualified": [
+        {
+          "id": "g04-07",
+          "reason": "low_fps (42.5 < 45)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 4,
+          "childId": "g04-13",
+          "childName": "Cryo Pylon V",
+          "biome": "Brutalist Megastructure",
+          "parents": [
+            "g03-06"
+          ],
+          "mutationOp": "palette_mutate",
+          "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+          "parentFitness": 0.5479,
+          "childFitness": 0.5749,
+          "delta": 0.027
+        },
+        {
+          "generation": 4,
+          "childId": "g04-08",
+          "childName": "Cryo Crown IV",
+          "biome": "Symmetry Cathedral",
+          "parents": [
+            "g03-15"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune capsule, tune octahedron, shift lighting",
+          "parentFitness": 0.6911,
+          "childFitness": 0.7112,
+          "delta": 0.0201
+        },
+        {
+          "generation": 4,
+          "childId": "g04-15",
+          "childName": "Strata Cairn I",
+          "biome": "Warped Alien Terrain",
+          "parents": [
+            "g03-10"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune hexPrism, tune capsule",
+          "parentFitness": 0.6735,
+          "childFitness": 0.6901,
+          "delta": 0.0166
+        }
+      ]
     }
   ],
   "nodes": [
@@ -1552,6 +1638,330 @@
       "selectionScore": 0,
       "fps": 56.9,
       "thumbPath": "evolution/gen-03/thumbs/g03-12.png"
+    },
+    {
+      "id": "g04-11",
+      "generation": 4,
+      "name": "Orphic Atoll IX",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g03-10",
+        "g03-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft sphere from g03-03 into smoothSubtract",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6813,
+      "noveltyScore": 0.5914,
+      "selectionScore": 0.6295,
+      "fps": 238.1,
+      "thumbPath": "evolution/gen-04/thumbs/g04-11.png"
+    },
+    {
+      "id": "g04-08",
+      "generation": 4,
+      "name": "Cryo Crown IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g03-15"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune capsule, tune octahedron, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7112,
+      "noveltyScore": 0.4415,
+      "selectionScore": 0.6199,
+      "fps": 143.1,
+      "thumbPath": "evolution/gen-04/thumbs/g04-08.png"
+    },
+    {
+      "id": "g04-09",
+      "generation": 4,
+      "name": "Xeno Ziggurat VII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g03-13"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim capsule->roundBox, adjust camera",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6412,
+      "noveltyScore": 0.4511,
+      "selectionScore": 0.5994,
+      "fps": 77.4,
+      "thumbPath": "evolution/gen-04/thumbs/g04-09.png"
+    },
+    {
+      "id": "g04-10",
+      "generation": 4,
+      "name": "Orphic Basilica IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g03-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->62",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6348,
+      "noveltyScore": 0.3432,
+      "selectionScore": 0.5707,
+      "fps": 101.6,
+      "thumbPath": "evolution/gen-04/thumbs/g04-10.png"
+    },
+    {
+      "id": "g04-13",
+      "generation": 4,
+      "name": "Cryo Pylon V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g03-06"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5749,
+      "noveltyScore": 0.5204,
+      "selectionScore": 0.5616,
+      "fps": 66.1,
+      "thumbPath": "evolution/gen-04/thumbs/g04-13.png"
+    },
+    {
+      "id": "g04-12",
+      "generation": 4,
+      "name": "Cinder Orrery VI",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g03-17"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject twist at depth 1",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.569,
+      "noveltyScore": 0.4863,
+      "selectionScore": 0.5495,
+      "fps": 49.6,
+      "thumbPath": "evolution/gen-04/thumbs/g04-12.png"
+    },
+    {
+      "id": "g04-04",
+      "generation": 4,
+      "name": "Pelagic Basilica II",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Ribbed Orbital Reliquary)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5602,
+      "noveltyScore": 0.5085,
+      "selectionScore": 0.5488,
+      "fps": 82,
+      "thumbPath": "evolution/gen-04/thumbs/g04-04.png"
+    },
+    {
+      "id": "g04-02",
+      "generation": 4,
+      "name": "Strata Terrace VIII",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g03-03"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g03-03 (Sculpted Monolith, fit=0.565)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5646,
+      "noveltyScore": 0.3889,
+      "selectionScore": 0.5259,
+      "fps": 386.7,
+      "thumbPath": "evolution/gen-04/thumbs/g04-02.png"
+    },
+    {
+      "id": "g04-00",
+      "generation": 4,
+      "name": "Cinder Hive II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g03-16"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g03-16 (Symmetry Cathedral, fit=0.708)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7081,
+      "noveltyScore": 0.2845,
+      "selectionScore": 0.4901,
+      "fps": 98.2,
+      "thumbPath": "evolution/gen-04/thumbs/g04-00.png"
+    },
+    {
+      "id": "g04-05",
+      "generation": 4,
+      "name": "Kaelic Sanctum VIII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g03-16"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject twist at depth 1",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.645,
+      "noveltyScore": 0.3489,
+      "selectionScore": 0.4879,
+      "fps": 76.3,
+      "thumbPath": "evolution/gen-04/thumbs/g04-05.png"
+    },
+    {
+      "id": "g04-14",
+      "generation": 4,
+      "name": "Gilded Vessel X",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g03-16"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6903,
+      "noveltyScore": 0.3129,
+      "selectionScore": 0.4824,
+      "fps": 89.5,
+      "thumbPath": "evolution/gen-04/thumbs/g04-14.png"
+    },
+    {
+      "id": "g04-15",
+      "generation": 4,
+      "name": "Strata Cairn I",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g03-10"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune hexPrism, tune capsule",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6901,
+      "noveltyScore": 0.2779,
+      "selectionScore": 0.4718,
+      "fps": 164.7,
+      "thumbPath": "evolution/gen-04/thumbs/g04-15.png"
+    },
+    {
+      "id": "g04-06",
+      "generation": 4,
+      "name": "Strata Conduit IV",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g03-10"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod twist, optimize steps->58",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6327,
+      "noveltyScore": 0.2218,
+      "selectionScore": 0.3589,
+      "fps": 291.7,
+      "thumbPath": "evolution/gen-04/thumbs/g04-06.png"
+    },
+    {
+      "id": "g04-17",
+      "generation": 4,
+      "name": "Nacre Canyon III",
+      "biome": "Tessellated Expanse",
+      "parents": [
+        "g03-01"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->77",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5818,
+      "noveltyScore": 0.334,
+      "selectionScore": 0.2773,
+      "fps": 93.3,
+      "thumbPath": "evolution/gen-04/thumbs/g04-17.png"
+    },
+    {
+      "id": "g04-01",
+      "generation": 4,
+      "name": "Echelon Atoll VI",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g03-10"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g03-10 (Warped Alien Terrain, fit=0.673)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6735,
+      "noveltyScore": 0.1668,
+      "selectionScore": 0.2767,
+      "fps": 210.8,
+      "thumbPath": "evolution/gen-04/thumbs/g04-01.png"
+    },
+    {
+      "id": "g04-03",
+      "generation": 4,
+      "name": "Strata Pylon I",
+      "biome": "Tessellated Expanse",
+      "parents": [
+        "g03-01"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g03-01 (Tessellated Expanse, fit=0.580)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5797,
+      "noveltyScore": 0.3339,
+      "selectionScore": 0.2757,
+      "fps": 85.3,
+      "thumbPath": "evolution/gen-04/thumbs/g04-03.png"
+    },
+    {
+      "id": "g04-16",
+      "generation": 4,
+      "name": "Sable Sanctum III",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g03-10"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->58",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6711,
+      "noveltyScore": 0.1697,
+      "selectionScore": 0.2754,
+      "fps": 208.3,
+      "thumbPath": "evolution/gen-04/thumbs/g04-16.png"
+    },
+    {
+      "id": "g04-07",
+      "generation": 4,
+      "name": "Cryo Reef IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g03-16",
+        "g03-13"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft twist from g03-13 into capsule",
+      "disqualified": true,
+      "disqualifyReason": "low_fps (42.5 < 45)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 42.5,
+      "thumbPath": null
     }
   ],
   "edges": [
@@ -1884,6 +2294,101 @@
       "from": "g02-05",
       "to": "g03-12",
       "op": "subtree_crossover"
+    },
+    {
+      "from": "g03-10",
+      "to": "g04-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g03-03",
+      "to": "g04-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g03-15",
+      "to": "g04-08",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g03-13",
+      "to": "g04-09",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g03-13",
+      "to": "g04-10",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g03-06",
+      "to": "g04-13",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g03-17",
+      "to": "g04-12",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g03-03",
+      "to": "g04-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g03-16",
+      "to": "g04-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g03-16",
+      "to": "g04-05",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g03-16",
+      "to": "g04-14",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g03-10",
+      "to": "g04-15",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g03-10",
+      "to": "g04-06",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g03-01",
+      "to": "g04-17",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g03-10",
+      "to": "g04-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g03-01",
+      "to": "g04-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g03-10",
+      "to": "g04-16",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g03-16",
+      "to": "g04-07",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g03-13",
+      "to": "g04-07",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
@@ -1972,6 +2477,48 @@
       "parentFitness": 0.5797,
       "childFitness": 0.6911,
       "delta": 0.1114
+    },
+    {
+      "generation": 4,
+      "childId": "g04-08",
+      "childName": "Cryo Crown IV",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g03-15"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune capsule, tune octahedron, shift lighting",
+      "parentFitness": 0.6911,
+      "childFitness": 0.7112,
+      "delta": 0.0201
+    },
+    {
+      "generation": 4,
+      "childId": "g04-13",
+      "childName": "Cryo Pylon V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g03-06"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "parentFitness": 0.5479,
+      "childFitness": 0.5749,
+      "delta": 0.027
+    },
+    {
+      "generation": 4,
+      "childId": "g04-15",
+      "childName": "Strata Cairn I",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g03-10"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune hexPrism, tune capsule",
+      "parentFitness": 0.6735,
+      "childFitness": 0.6901,
+      "delta": 0.0166
     }
   ]
 }

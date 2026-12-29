@@ -17,6 +17,7 @@
 | Gen 01 | 17/18 | **0.6811** | 0.6070 | 0.6246 | 0.461 | 138.4 | 8 | `g01-00` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
 | Gen 02 | 17/18 | **0.6811** | 0.6093 | 0.6033 | 0.414 | 140.5 | 6 | `g02-00` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
 | Gen 03 | 15/18 | **0.7081** | 0.6038 | 0.5873 | 0.511 | 120.5 | 7 | `g03-16` Cinder Hive II (Symmetry Cathedral) |
+| Gen 04 | 17/18 | **0.7112** | 0.6359 | 0.6412 | 0.364 | 144.9 | 7 | `g04-08` Cryo Crown IV (Symmetry Cathedral) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -26,8 +27,11 @@
 | Gen 03 | `g03-16` Cinder Hive II | Symmetry Cathedral | `subtree_crossover` | `g02-07` × `g02-04` | **+0.0752** (0.633 → 0.708) | graft capsule from g02-04 into shell |
 | Gen 02 | `g02-16` Vesper Cairn VI | Sculpted Monolith | `fold_inject` | `g01-11` | **+0.0555** (0.618 → 0.674) | inject smoothUnion(+torus) |
 | Gen 03 | `g03-10` Echelon Atoll VI | Warped Alien Terrain | `complexity_prune` | `g02-07` | **+0.0406** (0.633 → 0.673) | prune mod polarRepeat, optimize steps->66 |
+| Gen 04 | `g04-13` Cryo Pylon V | Brutalist Megastructure | `palette_mutate` | `g03-06` | **+0.0270** (0.548 → 0.575) | phase-shift IQ palette, re-tint volumetric sky |
+| Gen 04 | `g04-08` Cryo Crown IV | Symmetry Cathedral | `point_mutate` | `g03-15` | **+0.0201** (0.691 → 0.711) | tune capsule, tune octahedron, shift lighting |
 | Gen 01 | `g01-09` Echelon Sanctum VII | Menger Monolith | `subtree_crossover` | `g00-10` × `g00-08` | **+0.0192** (0.607 → 0.626) | graft groovedUnion from g00-08 into torus |
 | Gen 02 | `g02-07` Nacre Labyrinth III | Ribbed Orbital Reliquary | `point_mutate` | `g01-04` | **+0.0183** (0.615 → 0.633) | tune twist, tune capsule |
+| Gen 04 | `g04-15` Strata Cairn I | Warped Alien Terrain | `point_mutate` | `g03-10` | **+0.0166** (0.673 → 0.690) | tune hexPrism, tune capsule |
 
 ## Per-Generation Lab Notes
 
@@ -59,3 +63,12 @@
   - `g03-15` (Symmetry Cathedral) via `complexity_prune`: **+0.1114** (0.580 → 0.691) — _prune mod repeat, optimize steps->76_
   - `g03-16` (Symmetry Cathedral) via `subtree_crossover`: **+0.0752** (0.633 → 0.708) — _graft capsule from g02-04 into shell_
   - `g03-10` (Warped Alien Terrain) via `complexity_prune`: **+0.0406** (0.633 → 0.673) — _prune mod polarRepeat, optimize steps->66_
+
+### Generation 04
+- **Top Specimen:** `g04-08` **Cryo Crown IV** (*Symmetry Cathedral*) — Visual Fitness **0.7112**, Novelty **0.442**, **143.1 FPS** (`point_mutate`: tune capsule, tune octahedron, shift lighting)
+- **Active Speciated Biomes (7):** Warped Alien Terrain (4), Symmetry Cathedral (4), Ribbed Orbital Reliquary (3), Sculpted Monolith (2), Tessellated Expanse (2), Brutalist Megastructure (1), Kaleidoscopic Citadel (1)
+- **Degenerates Pruned (1):** `g04-07`: low_fps (42.5 < 45)
+- **Notable Mutations:**
+  - `g04-13` (Brutalist Megastructure) via `palette_mutate`: **+0.0270** (0.548 → 0.575) — _phase-shift IQ palette, re-tint volumetric sky_
+  - `g04-08` (Symmetry Cathedral) via `point_mutate`: **+0.0201** (0.691 → 0.711) — _tune capsule, tune octahedron, shift lighting_
+  - `g04-15` (Warped Alien Terrain) via `point_mutate`: **+0.0166** (0.673 → 0.690) — _tune hexPrism, tune capsule_
