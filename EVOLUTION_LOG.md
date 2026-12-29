@@ -16,11 +16,13 @@
 | Gen 00 | 14/18 | **0.8065** | 0.6624 | 0.6614 | 0.681 | 92.0 | 8 | `g00-16` Xeno Conduit VIII (Kaleidoscopic Citadel) |
 | Gen 01 | 17/18 | **0.8222** | 0.7402 | 0.7758 | 0.352 | 83.1 | 6 | `g01-14` Gilded Atoll IV (Kaleidoscopic Citadel) |
 | Gen 02 | 17/18 | **0.8222** | 0.6876 | 0.7189 | 0.474 | 93.0 | 6 | `g02-00` Gilded Atoll IV (Kaleidoscopic Citadel) |
+| Gen 03 | 17/18 | **0.8361** | 0.7052 | 0.7428 | 0.424 | 79.6 | 6 | `g03-11` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
 | Gen | Offspring | Biome | Operator | Parent(s) | Fitness Jump | Mutation Details |
 |---:|---|---|---|---|---:|---|
+| Gen 03 | `g03-17` Pelagic Cenotaph II | Kaleidoscopic Reef | `subtree_crossover` | `g02-08` × `g02-03` | **+0.0489** (0.760 → 0.809) | graft chamferUnion from g02-03 into roundBox |
 | Gen 01 | `g01-11` Cryo Conduit X | Apollonian Coral | `palette_mutate` | `g00-03` | **+0.0418** (0.742 → 0.784) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 01 | `g01-12` Vesper Crucible I | Apollonian Coral | `point_mutate` | `g00-11` | **+0.0247** (0.780 → 0.805) | tune apollonian, shift lighting |
 | Gen 01 | `g01-09` Cinder Terrace IV | Organic Hyper-Cavern | `palette_mutate` | `g00-09` | **+0.0199** (0.756 → 0.776) | re-harmonize cosine palette, re-tint volumetric sky |
@@ -49,3 +51,10 @@
 - **Degenerates Pruned (1):** `g02-16`: chaotic_flicker (delta=0.1896, flip=0.2309)
 - **Notable Mutations:**
   - `g02-14` (Organic Hyper-Cavern) via `fold_inject`: **+0.0159** (0.776 → 0.792) — _inject chamferUnion(+torus)_
+
+### Generation 03
+- **Top Specimen:** `g03-11` **Kaelic Sanctum V** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8361**, Novelty **0.176**, **81 FPS** (`fold_inject`: inject warp at depth 2)
+- **Active Speciated Biomes (6):** Kaleidoscopic Citadel (5), Apollonian Coral (5), Gyroid Bio-Lattice (3), Organic Hyper-Cavern (2), Kaleidoscopic Reef (1), Icosahedral Sanctuary (1)
+- **Degenerates Pruned (1):** `g03-10`: low_fps (42.8 < 45)
+- **Notable Mutations:**
+  - `g03-17` (Kaleidoscopic Reef) via `subtree_crossover`: **+0.0489** (0.760 → 0.809) — _graft chamferUnion from g02-03 into roundBox_
