@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Visual Darwinism — Headless WebGL2 Evaluator</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="glcanvas" width="384" height="216"></canvas>
+  <script>
+    const canvas = document.getElementById('glcanvas');
+    const gl = canvas.getContext('webgl2', {
+      antialias: false,
+      depth: false,
+      stencil: false,
+      alpha: false,
+      preserveDrawingBuffer: true,
+      powerPreference: 'high-performance',
+    });
+
+    if (!gl) {
+      window.__vdError = 'WebGL2 context unavailable';
+    }
+
+    let activeProgram = null;
+    let activeLocs = null;
+    const vao = gl ? gl.createVertexArray() : null;
+
+    function compileShader(type, src) {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        const log = gl.getShaderInfoLog(sh) || 'Unknown shader compile error';
+        gl.deleteShader(sh);
+        return { ok: false, log };
+      }
+      return { ok: true, shader: sh };
+    }
+
+    function disposeProgram() {
+      if (activeProgram && gl) {
+        gl.deleteProgram(activeProgram);
+        activeProgram = null;
+        activeLocs = null;
+      }
+    }
+
+    const syncPixel = new Uint8Array(4);
+
+    function drawFrame(width, height, time, angleOffset) {
+      if (canvas.width !== width || canvas.height !== height) {
+        canvas.width = width;
+        canvas.height = height;
+      }
+      gl.viewport(0, 0, width, height);
+      gl.useProgram(activeProgram);
+      gl.bindVertexArray(vao);
+
+      gl.uniform2f(activeLocs.uResolution, width, height);
+      gl.uniform1f(activeLocs.uTime, time);
+      gl.uniform3f(activeLocs.uCamPos, 0, 0, 5);
+      gl.uniform3f(activeLocs.uCamTarget, 0, 0, 0);
+      gl.uniform1f(activeLocs.uCamRoll, 0);
+      gl.uniform1f(activeLocs.uCamOverride, 0);
+      gl.uniform1f(activeLocs.uCamAngleOffset, angleOffset);
+
+      gl.uniform1f(activeLocs.uMorphWarp, 1.0);
+      gl.uniform1f(activeLocs.uMorphFold, 1.0);
+      gl.uniform1f(activeLocs.uMorphSmooth, 1.0);
+      gl.uniform1f(activeLocs.uMorphScale, 1.0);
+      gl.uniform1f(activeLocs.uPaletteShift, 0.0);
+      gl.uniform1f(activeLocs.uFogDensity, 1.0);
+      gl.uniform1f(activeLocs.uGlowBoost, 1.0);
+      gl.uniform1f(activeLocs.uTimeScale, 1.0);
+
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      // Synchronous 1x1 readback forces Chromium's GPU/SwiftShader process to finish rendering
+      gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, syncPixel);
+    }
+
+    window.__vdRunner = {
+      isReady: () => Boolean(gl),
+      getRendererInfo: () => {
+        if (!gl) return 'none';
+        return `${gl.getParameter(gl.VERSION)} | ${gl.getParameter(gl.RENDERER)}`;
+      },
+      compileAndBenchmark(vertexSrc, fragmentSrc, benchWidth = 144, benchHeight = 81, benchFrames = 8) {
+        if (!gl) return { ok: false, reason: 'no_webgl2', log: window.__vdError || 'No WebGL2' };
+        disposeProgram();
+
+        const vs = compileShader(gl.VERTEX_SHADER, vertexSrc);
+        if (!vs.ok) return { ok: false, reason: 'vertex_compile_error', log: vs.log };
+
+        const fs = compileShader(gl.FRAGMENT_SHADER, fragmentSrc);
+        if (!fs.ok) {
+          gl.deleteShader(vs.shader);
+          return { ok: false, reason: 'fragment_compile_error', log: fs.log };
+        }
+
+        const prog = gl.createProgram();
+        gl.attachShader(prog, vs.shader);
+        gl.attachShader(prog, fs.shader);
+        gl.linkProgram(prog);
+        gl.deleteShader(vs.shader);
+        gl.deleteShader(fs.shader);
+
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+          const log = gl.getProgramInfoLog(prog) || 'Program link failed';
+          gl.deleteProgram(prog);
+          return { ok: false, reason: 'program_link_error', log };
+        }
+
+        activeProgram = prog;
+        const names = [
+          'uResolution', 'uTime', 'uCamPos', 'uCamTarget', 'uCamRoll',
+          'uCamOverride', 'uCamAngleOffset', 'uMorphWarp', 'uMorphFold',
+          'uMorphSmooth', 'uMorphScale', 'uPaletteShift', 'uFogDensity',
+          'uGlowBoost', 'uTimeScale',
+        ];
+        activeLocs = {};
+        for (const n of names) {
+          activeLocs[n] = gl.getUniformLocation(prog, n);
+        }
+
+        // Warmup frames (triggers shader pipeline JIT)
+        drawFrame(benchWidth, benchHeight, 0.0, 0.0);
+        drawFrame(benchWidth, benchHeight, 0.2, 0.5);
+
+        const glErr = gl.getError();
+        if (glErr !== gl.NO_ERROR) {
+          return { ok: false, reason: 'webgl_runtime_error', log: `WebGL error 0x${glErr.toString(16)}` };
+        }
+
+        // Timed FPS benchmark frames
+        const times = [];
+        for (let i = 0; i < benchFrames; i++) {
+          const t0 = performance.now();
+          drawFrame(benchWidth, benchHeight, 0.4 + i * 0.35, i * 0.4);
+          const dt = performance.now() - t0;
+          times.push(dt);
+        }
+
+        times.sort((a, b) => a - b);
+        // Trimmed mean (drop slowest outlier from GC/OS jitter)
+        const trimmed = times.length > 3 ? times.slice(0, times.length - 1) : times;
+        const avgMs = trimmed.reduce((s, x) => s + x, 0) / trimmed.length;
+        const fps = avgMs > 0.001 ? 1000 / avgMs : 999;
+
+        return {
+          ok: true,
+          fps: Math.round(fps * 10) / 10,
+          avgMs: Math.round(avgMs * 100) / 100,
+          benchResolution: `${benchWidth}x${benchHeight}`,
+        };
+      },
+
+      renderView(width, height, time, angleOffset) {
+        if (!gl || !activeProgram) return { ok: false, reason: 'no_program' };
+        drawFrame(width, height, time, angleOffset);
+        // Quick NaN / readback sanity sample
+        const px = new Uint8Array(4 * 16);
+        gl.readPixels(Math.floor(width / 2) - 2, Math.floor(height / 2) - 2, 4, 4, gl.RGBA, gl.UNSIGNED_BYTE, px);
+        const err = gl.getError();
+        if (err !== gl.NO_ERROR) return { ok: false, reason: `gl_error_${err}` };
+        return { ok: true };
+      },
+    };
+  </script>
+</body>
+</html>
