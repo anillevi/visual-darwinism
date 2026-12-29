@@ -21,6 +21,7 @@
 | Gen 05 | 15/18 | **0.8361** | 0.7064 | 0.7460 | 0.472 | 83.1 | 5 | `g05-00` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 | Gen 06 | 16/18 | **0.8361** | 0.7050 | 0.7341 | 0.460 | 69.0 | 4 | `g06-00` Kaelic Sanctum V (Kaleidoscopic Citadel) |
 | Gen 07 | 14/18 | **0.8385** | 0.6968 | 0.7373 | 0.440 | 71.6 | 4 | `g07-07` Cryo Orrery VIII (Kaleidoscopic Reef) |
+| Gen 08 | 18/18 | **0.8368** | 0.7409 | 0.7406 | 0.255 | 63.7 | 7 | `g08-00` Cryo Orrery VIII (Kaleidoscopic Reef) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
@@ -30,6 +31,7 @@
 | Gen 07 | `g07-08` Xeno Filament III | Organic Hyper-Cavern | `subtree_crossover` | `g06-03` × `g06-07` | **+0.0741** (0.732 → 0.806) | graft groovedUnion from g06-07 into coneRing |
 | Gen 03 | `g03-17` Pelagic Cenotaph II | Kaleidoscopic Reef | `subtree_crossover` | `g02-08` × `g02-03` | **+0.0489** (0.760 → 0.809) | graft chamferUnion from g02-03 into roundBox |
 | Gen 01 | `g01-11` Cryo Conduit X | Apollonian Coral | `palette_mutate` | `g00-03` | **+0.0418** (0.742 → 0.784) | phase-shift IQ palette, re-tint volumetric sky |
+| Gen 08 | `g08-14` Cinder Terrace IX | Gyroid Bio-Lattice | `complexity_prune` | `g07-05` | **+0.0341** (0.699 → 0.733) | prune mod twist, optimize steps->80 |
 | Gen 04 | `g04-13` Thalass Orrery VII | Organic Hyper-Cavern | `fold_inject` | `g03-07` | **+0.0308** (0.718 → 0.749) | inject twist at depth 1 |
 | Gen 06 | `g06-11` Orphic Grotto VI | Kaleidoscopic Reef | `point_mutate` | `g05-02` | **+0.0291** (0.805 → 0.834) | tune apollonian, tune coneRing, shift lighting |
 | Gen 01 | `g01-12` Vesper Crucible I | Apollonian Coral | `point_mutate` | `g00-11` | **+0.0247** (0.780 → 0.805) | tune apollonian, shift lighting |
@@ -37,7 +39,6 @@
 | Gen 01 | `g01-09` Cinder Terrace IV | Organic Hyper-Cavern | `palette_mutate` | `g00-09` | **+0.0199** (0.756 → 0.776) | re-harmonize cosine palette, re-tint volumetric sky |
 | Gen 04 | `g04-09` Aether Filament IX | Apollonian Coral | `palette_mutate` | `g03-15` | **+0.0162** (0.743 → 0.759) | phase-shift IQ palette, re-tint volumetric sky |
 | Gen 02 | `g02-14` Aether Cairn V | Organic Hyper-Cavern | `fold_inject` | `g01-09` | **+0.0159** (0.776 → 0.792) | inject chamferUnion(+torus) |
-| Gen 01 | `g01-14` Gilded Atoll IV | Kaleidoscopic Citadel | `subtree_crossover` | `g00-16` × `g00-01` | **+0.0157** (0.806 → 0.822) | graft torus from g00-01 into coneRing |
 
 ## Per-Generation Lab Notes
 
@@ -97,3 +98,10 @@
 - **Degenerates Pruned (4):** `g07-12`: blank_or_solid (lumaStd=0.1589, colors=115); `g07-13`: blank_or_solid (lumaStd=0.0512, colors=92); `g07-14`: blank_or_solid (lumaStd=0.1575, colors=124); `g07-16`: low_fps (42.8 < 45)
 - **Notable Mutations:**
   - `g07-08` (Organic Hyper-Cavern) via `subtree_crossover`: **+0.0741** (0.732 → 0.806) — _graft groovedUnion from g06-07 into coneRing_
+
+### Generation 08
+- **Top Specimen:** `g08-00` **Cryo Orrery VIII** (*Kaleidoscopic Reef*) — Visual Fitness **0.8368**, Novelty **0.277**, **51.2 FPS** (`elite_carry`: Elite survivor from g07-07 (Kaleidoscopic Reef, fit=0.839))
+- **Active Speciated Biomes (7):** Apollonian Coral (8), Organic Hyper-Cavern (3), Kaleidoscopic Citadel (2), Gyroid Bio-Lattice (2), Brutalist Megastructure (1), Kaleidoscopic Reef (1), Menger Monolith (1)
+- **Degenerates Pruned:** 0 (100% passed compilation, visual structure, coherence & >=45 FPS gates)
+- **Notable Mutations:**
+  - `g08-14` (Gyroid Bio-Lattice) via `complexity_prune`: **+0.0341** (0.699 → 0.733) — _prune mod twist, optimize steps->80_

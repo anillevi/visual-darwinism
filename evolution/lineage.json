@@ -552,6 +552,59 @@
           "delta": 0.0741
         }
       ]
+    },
+    {
+      "generation": 8,
+      "populationSize": 18,
+      "validCount": 18,
+      "disqualifiedCount": 0,
+      "elapsedSec": 23.4,
+      "stats": {
+        "bestVisualFitness": 0.8368,
+        "meanVisualFitness": 0.7409,
+        "medianVisualFitness": 0.7406,
+        "bestSelectionScore": 0.6983,
+        "meanNovelty": 0.2551,
+        "meanFps": 63.7,
+        "distinctBiomes": 7,
+        "biomeDistribution": {
+          "Brutalist Megastructure": 1,
+          "Kaleidoscopic Reef": 1,
+          "Organic Hyper-Cavern": 3,
+          "Kaleidoscopic Citadel": 2,
+          "Gyroid Bio-Lattice": 2,
+          "Menger Monolith": 1,
+          "Apollonian Coral": 8
+        }
+      },
+      "champion": {
+        "id": "g08-00",
+        "name": "Cryo Orrery VIII",
+        "biome": "Kaleidoscopic Reef",
+        "visualFitness": 0.8368,
+        "noveltyScore": 0.2767,
+        "selectionScore": 0.6961,
+        "fps": 51.2,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g07-07 (Kaleidoscopic Reef, fit=0.839)"
+      },
+      "disqualified": [],
+      "notableJumps": [
+        {
+          "generation": 8,
+          "childId": "g08-14",
+          "childName": "Cinder Terrace IX",
+          "biome": "Gyroid Bio-Lattice",
+          "parents": [
+            "g07-05"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "prune mod twist, optimize steps->80",
+          "parentFitness": 0.6985,
+          "childFitness": 0.7326,
+          "delta": 0.0341
+        }
+      ]
     }
   ],
   "nodes": [
@@ -3128,6 +3181,332 @@
       "selectionScore": 0,
       "fps": 42.8,
       "thumbPath": null
+    },
+    {
+      "id": "g08-07",
+      "generation": 8,
+      "name": "Strata Filament V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g07-07",
+        "g07-04"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft torus from g07-04 into apollonian",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8248,
+      "noveltyScore": 0.3293,
+      "selectionScore": 0.6983,
+      "fps": 92.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-07.png"
+    },
+    {
+      "id": "g08-00",
+      "generation": 8,
+      "name": "Cryo Orrery VIII",
+      "biome": "Kaleidoscopic Reef",
+      "parents": [
+        "g07-07"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-07 (Kaleidoscopic Reef, fit=0.839)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8368,
+      "noveltyScore": 0.2767,
+      "selectionScore": 0.6961,
+      "fps": 51.2,
+      "thumbPath": "evolution/gen-08/thumbs/g08-00.png"
+    },
+    {
+      "id": "g08-03",
+      "generation": 8,
+      "name": "Xeno Filament III",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g07-08"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-08 (Organic Hyper-Cavern, fit=0.806)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8062,
+      "noveltyScore": 0.3413,
+      "selectionScore": 0.6768,
+      "fps": 57.6,
+      "thumbPath": "evolution/gen-08/thumbs/g08-03.png"
+    },
+    {
+      "id": "g08-10",
+      "generation": 8,
+      "name": "Sable Sanctum V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g07-00"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7237,
+      "noveltyScore": 0.5078,
+      "selectionScore": 0.6762,
+      "fps": 61.5,
+      "thumbPath": "evolution/gen-08/thumbs/g08-10.png"
+    },
+    {
+      "id": "g08-14",
+      "generation": 8,
+      "name": "Cinder Terrace IX",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g07-05"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod twist, optimize steps->80",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7326,
+      "noveltyScore": 0.3774,
+      "selectionScore": 0.6545,
+      "fps": 101.9,
+      "thumbPath": "evolution/gen-08/thumbs/g08-14.png"
+    },
+    {
+      "id": "g08-09",
+      "generation": 8,
+      "name": "Thalass Citadel IX",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g07-08"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune gyroid, swap op groovedUnion->smoothSubtract, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7555,
+      "noveltyScore": 0.3686,
+      "selectionScore": 0.6433,
+      "fps": 64.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-09.png"
+    },
+    {
+      "id": "g08-17",
+      "generation": 8,
+      "name": "Quartz Nautilus VIII",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g07-08"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim torus->menger",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6337,
+      "noveltyScore": 0.5312,
+      "selectionScore": 0.6112,
+      "fps": 51.2,
+      "thumbPath": "evolution/gen-08/thumbs/g08-17.png"
+    },
+    {
+      "id": "g08-05",
+      "generation": 8,
+      "name": "Cryo Colonnade I",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g07-00",
+        "g07-10"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g07-10 into groovedUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8185,
+      "noveltyScore": 0.2254,
+      "selectionScore": 0.6043,
+      "fps": 61.6,
+      "thumbPath": "evolution/gen-08/thumbs/g08-05.png"
+    },
+    {
+      "id": "g08-02",
+      "generation": 8,
+      "name": "Kaelic Sanctum V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g07-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-00 (Kaleidoscopic Citadel, fit=0.836)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8361,
+      "noveltyScore": 0.0439,
+      "selectionScore": 0.5781,
+      "fps": 72.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-02.png"
+    },
+    {
+      "id": "g08-11",
+      "generation": 8,
+      "name": "Helio Pylon X",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g07-10"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5632,
+      "noveltyScore": 0.5166,
+      "selectionScore": 0.5529,
+      "fps": 69.6,
+      "thumbPath": "evolution/gen-08/thumbs/g08-11.png"
+    },
+    {
+      "id": "g08-08",
+      "generation": 8,
+      "name": "Thalass Nautilus X",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7089,
+      "noveltyScore": 0.2435,
+      "selectionScore": 0.3831,
+      "fps": 58.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-08.png"
+    },
+    {
+      "id": "g08-12",
+      "generation": 8,
+      "name": "Nacre Nautilus IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce apollonian iters->3, optimize steps->79",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.736,
+      "noveltyScore": 0.1297,
+      "selectionScore": 0.3032,
+      "fps": 56.2,
+      "thumbPath": "evolution/gen-08/thumbs/g08-12.png"
+    },
+    {
+      "id": "g08-16",
+      "generation": 8,
+      "name": "Lumen Hive I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune transform, tune smoothUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7416,
+      "noveltyScore": 0.1243,
+      "selectionScore": 0.2984,
+      "fps": 58,
+      "thumbPath": "evolution/gen-08/thumbs/g08-16.png"
+    },
+    {
+      "id": "g08-13",
+      "generation": 8,
+      "name": "Lumen Spire I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6455,
+      "noveltyScore": 0.163,
+      "selectionScore": 0.2662,
+      "fps": 54.9,
+      "thumbPath": "evolution/gen-08/thumbs/g08-13.png"
+    },
+    {
+      "id": "g08-06",
+      "generation": 8,
+      "name": "Pelagic Obelisk IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-01"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce apollonian iters->3, optimize steps->77",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7481,
+      "noveltyScore": 0.1088,
+      "selectionScore": 0.2361,
+      "fps": 62.2,
+      "thumbPath": "evolution/gen-08/thumbs/g08-06.png"
+    },
+    {
+      "id": "g08-04",
+      "generation": 8,
+      "name": "Helio Canopy IV",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-01"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce apollonian iters->3, optimize steps->82",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7467,
+      "noveltyScore": 0.1105,
+      "selectionScore": 0.2354,
+      "fps": 59,
+      "thumbPath": "evolution/gen-08/thumbs/g08-04.png"
+    },
+    {
+      "id": "g08-15",
+      "generation": 8,
+      "name": "Aether Canyon V",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->78",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7395,
+      "noveltyScore": 0.1003,
+      "selectionScore": 0.233,
+      "fps": 58.4,
+      "thumbPath": "evolution/gen-08/thumbs/g08-15.png"
+    },
+    {
+      "id": "g08-01",
+      "generation": 8,
+      "name": "Kaelic Colonnade I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g07-09"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g07-09 (Apollonian Coral, fit=0.738)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7385,
+      "noveltyScore": 0.0937,
+      "selectionScore": 0.2308,
+      "fps": 57.1,
+      "thumbPath": "evolution/gen-08/thumbs/g08-01.png"
     }
   ],
   "edges": [
@@ -3875,6 +4254,106 @@
       "from": "g06-08",
       "to": "g07-16",
       "op": "point_mutate"
+    },
+    {
+      "from": "g07-07",
+      "to": "g08-07",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-04",
+      "to": "g08-07",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-07",
+      "to": "g08-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-08",
+      "to": "g08-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-00",
+      "to": "g08-10",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-05",
+      "to": "g08-14",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g07-08",
+      "to": "g08-09",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g07-08",
+      "to": "g08-17",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g07-00",
+      "to": "g08-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-10",
+      "to": "g08-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g07-00",
+      "to": "g08-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g07-10",
+      "to": "g08-11",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-08",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-12",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-16",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-13",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g07-01",
+      "to": "g08-06",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g07-01",
+      "to": "g08-04",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-15",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g07-09",
+      "to": "g08-01",
+      "op": "elite_carry"
     }
   ],
   "breakthroughs": [
@@ -4048,6 +4527,20 @@
       "parentFitness": 0.7316,
       "childFitness": 0.8057,
       "delta": 0.0741
+    },
+    {
+      "generation": 8,
+      "childId": "g08-14",
+      "childName": "Cinder Terrace IX",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g07-05"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod twist, optimize steps->80",
+      "parentFitness": 0.6985,
+      "childFitness": 0.7326,
+      "delta": 0.0341
     }
   ]
 }
