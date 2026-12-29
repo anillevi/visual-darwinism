@@ -232,14 +232,26 @@ function analyzeSingleFrame(img) {
   // 2. Edge structure vs. high-frequency noise ratio
   const s1 = edgeAndNoiseStats(luma, width, height);
   const s2 = edgeAndNoiseStats(d2.data, d2.width, d2.height);
-  const isEmptyScene = s1.strongFrac < 0.015 || s1.framingCoverage < 0.16;
+  const isEmptyScene = s1.strongFrac < 0.025 || s1.framingCoverage < 0.16;
   const coherenceRatio = s2.meanMag / Math.max(1e-4, s1.meanMag);
-  const coherenceScore = bell(coherenceRatio, 0.88, 0.28);
-  const edgeDensityScore = bell(s1.strongFrac, 0.20, 0.10);
-  const cleanSignalScore = clamp(1.0 - s1.noiseSpikeFrac * 15.0, 0.08, 1.0);
-  const framingScore = bell(s1.framingCoverage, 0.64, 0.24);
+
+  // Structural articulation: simple smooth spheres/boxes have strongFrac ~0.02-0.05;
+  // genuinely structured alien worlds (gyroids, fractals, ribbed cathedrals) sit in 0.10-0.42.
+  const articulationRamp = clamp((s1.strongFrac - 0.045) / 0.095, 0.0, 1.0);
+  const edgeDensityScore = articulationRamp * band(s1.strongFrac, 0.11, 0.42, 0.14);
+
+  // Real multi-scale architecture preserves gradient energy on 2x downsample (coherenceRatio ~0.68..1.25);
+  // static/aliasing noise collapses on 2x blur.
+  const coherenceScore = band(coherenceRatio, 0.66, 1.25, 0.24);
+  const excessNoise = Math.max(0, s1.noiseSpikeFrac - 0.15);
+  const cleanSignalScore = clamp(1.0 - excessNoise * 4.5, 0.15, 1.0);
+  const framingScore = band(s1.framingCoverage, 0.42, 0.88, 0.2);
+
+  // Multiplicative gating ensures smooth blobs (low articulation) cannot reward-hack high scores
   const edgeStructureRatio = clamp(
-    (0.36 * coherenceScore + 0.34 * edgeDensityScore + 0.30 * framingScore) * (0.30 + 0.70 * cleanSignalScore)
+    (0.46 * edgeDensityScore + 0.30 * coherenceScore + 0.24 * framingScore) *
+      (0.18 + 0.82 * articulationRamp) *
+      (0.35 + 0.65 * cleanSignalScore)
   );
 
   // 3. Depth & luminance contrast

@@ -734,6 +734,7 @@ export function pruneComplexity(parent, rng, newId, generation) {
   const modSlots = slots.filter((s) => s.node.kind === 'mod');
   const opSlots = slots.filter((s) => s.node.kind === 'op');
   const heavyNodes = slots.filter((s) => ['kifs', 'menger', 'apollonian'].includes(s.node.type));
+  const hasFractalPrim = slots.some((s) => ['gyroid', 'menger', 'apollonian'].includes(s.node.type));
 
   if (heavyNodes.length > 0 && rng() < 0.55) {
     const hn = pick(rng, heavyNodes).node;
@@ -743,14 +744,15 @@ export function pruneComplexity(parent, rng, newId, generation) {
     }
   }
 
-  if (modSlots.length > 1 && rng() < 0.65) {
-    // Strip a non-essential modifier
-    const target = pick(rng, modSlots);
+  // Only prune a modifier if another structural fold or fractal primitive remains
+  if ((modSlots.length > 2 || (modSlots.length > 1 && hasFractalPrim)) && rng() < 0.6) {
+    const nonCoreMods = modSlots.filter((s) => ['transform', 'bend', 'warp', 'twist', 'repeat'].includes(s.node.type));
+    const target = pick(rng, nonCoreMods.length ? nonCoreMods : modSlots);
     const removedType = target.node.type;
     if (target.depth === 0) g.tree = target.node.child;
     else target.replace(target.node.child);
     changes.push(`prune mod ${removedType}`);
-  } else if (opSlots.length > 1) {
+  } else if (opSlots.length > 2) {
     const target = pick(rng, opSlots);
     const keepLeft = rng() > 0.5;
     const kept = keepLeft ? target.node.left : target.node.right;
