@@ -115,6 +115,77 @@
           "delta": 0.0192
         }
       ]
+    },
+    {
+      "generation": 2,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 19,
+      "stats": {
+        "bestVisualFitness": 0.6811,
+        "meanVisualFitness": 0.6093,
+        "medianVisualFitness": 0.6033,
+        "bestSelectionScore": 0.6632,
+        "meanNovelty": 0.4141,
+        "meanFps": 140.5,
+        "distinctBiomes": 6,
+        "biomeDistribution": {
+          "Ribbed Orbital Reliquary": 3,
+          "Tessellated Expanse": 1,
+          "Brutalist Megastructure": 4,
+          "Sculpted Monolith": 4,
+          "Menger Monolith": 2,
+          "Icosahedral Sanctuary": 3
+        }
+      },
+      "champion": {
+        "id": "g02-00",
+        "name": "Xeno Cenotaph IV",
+        "biome": "Ribbed Orbital Reliquary",
+        "visualFitness": 0.6811,
+        "noveltyScore": 0.3439,
+        "selectionScore": 0.5228,
+        "fps": 121.1,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g01-00 (Ribbed Orbital Reliquary, fit=0.681)"
+      },
+      "disqualified": [
+        {
+          "id": "g02-13",
+          "reason": "low_fps (22.9 < 45)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 2,
+          "childId": "g02-16",
+          "childName": "Vesper Cairn VI",
+          "biome": "Sculpted Monolith",
+          "parents": [
+            "g01-11"
+          ],
+          "mutationOp": "fold_inject",
+          "mutationSummary": "inject smoothUnion(+torus)",
+          "parentFitness": 0.6183,
+          "childFitness": 0.6738,
+          "delta": 0.0555
+        },
+        {
+          "generation": 2,
+          "childId": "g02-07",
+          "childName": "Nacre Labyrinth III",
+          "biome": "Ribbed Orbital Reliquary",
+          "parents": [
+            "g01-04"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune twist, tune capsule",
+          "parentFitness": 0.6146,
+          "childFitness": 0.6329,
+          "delta": 0.0183
+        }
+      ]
     }
   ],
   "nodes": [
@@ -733,6 +804,329 @@
       "selectionScore": 0,
       "fps": 110.9,
       "thumbPath": "evolution/gen-01/thumbs/g01-17.png"
+    },
+    {
+      "id": "g02-07",
+      "generation": 2,
+      "name": "Nacre Labyrinth III",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g01-04"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune twist, tune capsule",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6329,
+      "noveltyScore": 0.7706,
+      "selectionScore": 0.6632,
+      "fps": 85.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-07.png"
+    },
+    {
+      "id": "g02-04",
+      "generation": 2,
+      "name": "Strata Pylon I",
+      "biome": "Tessellated Expanse",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Tessellated Expanse)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5797,
+      "noveltyScore": 0.5985,
+      "selectionScore": 0.5838,
+      "fps": 84.3,
+      "thumbPath": "evolution/gen-02/thumbs/g02-04.png"
+    },
+    {
+      "id": "g02-05",
+      "generation": 2,
+      "name": "Nacre Vault IX",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g01-13"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5748,
+      "noveltyScore": 0.5807,
+      "selectionScore": 0.5441,
+      "fps": 57.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-05.png"
+    },
+    {
+      "id": "g02-09",
+      "generation": 2,
+      "name": "Pelagic Monolith II",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g01-00"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject warp at depth 0",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6699,
+      "noveltyScore": 0.4135,
+      "selectionScore": 0.5293,
+      "fps": 116.1,
+      "thumbPath": "evolution/gen-02/thumbs/g02-09.png"
+    },
+    {
+      "id": "g02-00",
+      "generation": 2,
+      "name": "Xeno Cenotaph IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g01-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-00 (Ribbed Orbital Reliquary, fit=0.681)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6811,
+      "noveltyScore": 0.3439,
+      "selectionScore": 0.5228,
+      "fps": 121.1,
+      "thumbPath": "evolution/gen-02/thumbs/g02-00.png"
+    },
+    {
+      "id": "g02-17",
+      "generation": 2,
+      "name": "Strata Terrace VIII",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5862,
+      "noveltyScore": 0.4157,
+      "selectionScore": 0.5167,
+      "fps": 309.7,
+      "thumbPath": "evolution/gen-02/thumbs/g02-17.png"
+    },
+    {
+      "id": "g02-14",
+      "generation": 2,
+      "name": "Kaelic Obelisk V",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g01-13"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5303,
+      "noveltyScore": 0.4868,
+      "selectionScore": 0.4887,
+      "fps": 65.7,
+      "thumbPath": "evolution/gen-02/thumbs/g02-14.png"
+    },
+    {
+      "id": "g02-16",
+      "generation": 2,
+      "name": "Vesper Cairn VI",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothUnion(+torus)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6738,
+      "noveltyScore": 0.3032,
+      "selectionScore": 0.423,
+      "fps": 216,
+      "thumbPath": "evolution/gen-02/thumbs/g02-16.png"
+    },
+    {
+      "id": "g02-06",
+      "generation": 2,
+      "name": "Vesper Atoll V",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune hexPrism, swap prim hexPrism->sphere",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6348,
+      "noveltyScore": 0.4963,
+      "selectionScore": 0.4042,
+      "fps": 109,
+      "thumbPath": "evolution/gen-02/thumbs/g02-06.png"
+    },
+    {
+      "id": "g02-08",
+      "generation": 2,
+      "name": "Kaelic Conduit VI",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g01-09"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "collapse groovedUnion, optimize steps->69",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6255,
+      "noveltyScore": 0.4931,
+      "selectionScore": 0.3963,
+      "fps": 122.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-08.png"
+    },
+    {
+      "id": "g02-10",
+      "generation": 2,
+      "name": "Helio Atoll II",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [
+        "g01-15"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "reduce kifs iters->2, prune mod twist, optimize steps->67",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.561,
+      "noveltyScore": 0.3829,
+      "selectionScore": 0.3625,
+      "fps": 95.9,
+      "thumbPath": "evolution/gen-02/thumbs/g02-10.png"
+    },
+    {
+      "id": "g02-12",
+      "generation": 2,
+      "name": "Caldera Cenotaph VII",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g01-13"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->67",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.634,
+      "noveltyScore": 0.2942,
+      "selectionScore": 0.2785,
+      "fps": 67.7,
+      "thumbPath": "evolution/gen-02/thumbs/g02-12.png"
+    },
+    {
+      "id": "g02-03",
+      "generation": 2,
+      "name": "Cinder Basilica X",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g01-13"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-13 (Brutalist Megastructure, fit=0.635)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6351,
+      "noveltyScore": 0.2883,
+      "selectionScore": 0.278,
+      "fps": 62.4,
+      "thumbPath": "evolution/gen-02/thumbs/g02-03.png"
+    },
+    {
+      "id": "g02-02",
+      "generation": 2,
+      "name": "Pelagic Canopy IX",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [
+        "g01-15"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-15 (Icosahedral Sanctuary, fit=0.570)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5705,
+      "noveltyScore": 0.3154,
+      "selectionScore": 0.2643,
+      "fps": 59.6,
+      "thumbPath": "evolution/gen-02/thumbs/g02-02.png"
+    },
+    {
+      "id": "g02-15",
+      "generation": 2,
+      "name": "Caldera Orrery II",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [
+        "g01-15"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->63",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5677,
+      "noveltyScore": 0.3185,
+      "selectionScore": 0.2627,
+      "fps": 63.4,
+      "thumbPath": "evolution/gen-02/thumbs/g02-15.png"
+    },
+    {
+      "id": "g02-01",
+      "generation": 2,
+      "name": "Cryo Reef VII",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g01-11 (Sculpted Monolith, fit=0.618)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6033,
+      "noveltyScore": 0.2661,
+      "selectionScore": 0.2473,
+      "fps": 414.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-01.png"
+    },
+    {
+      "id": "g02-11",
+      "generation": 2,
+      "name": "Quartz Terrace IX",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothIntersect(+octahedron)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5971,
+      "noveltyScore": 0.2712,
+      "selectionScore": 0.2436,
+      "fps": 338.2,
+      "thumbPath": "evolution/gen-02/thumbs/g02-11.png"
+    },
+    {
+      "id": "g02-13",
+      "generation": 2,
+      "name": "Cryo Ossuary III",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [
+        "g01-04",
+        "g01-15"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft kifs from g01-15 into hexPrism",
+      "disqualified": true,
+      "disqualifyReason": "low_fps (22.9 < 45)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 22.9,
+      "thumbPath": null
     }
   ],
   "edges": [
@@ -850,6 +1244,96 @@
       "from": "g00-03",
       "to": "g01-17",
       "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-04",
+      "to": "g02-07",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g01-13",
+      "to": "g02-05",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g01-00",
+      "to": "g02-09",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g01-00",
+      "to": "g02-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-17",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g01-13",
+      "to": "g02-14",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-16",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-06",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g01-09",
+      "to": "g02-08",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-15",
+      "to": "g02-10",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-13",
+      "to": "g02-12",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-13",
+      "to": "g02-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-15",
+      "to": "g02-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-15",
+      "to": "g02-15",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g01-11",
+      "to": "g02-11",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g01-04",
+      "to": "g02-13",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g01-15",
+      "to": "g02-13",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
@@ -867,6 +1351,34 @@
       "parentFitness": 0.6072,
       "childFitness": 0.6264,
       "delta": 0.0192
+    },
+    {
+      "generation": 2,
+      "childId": "g02-07",
+      "childName": "Nacre Labyrinth III",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g01-04"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune twist, tune capsule",
+      "parentFitness": 0.6146,
+      "childFitness": 0.6329,
+      "delta": 0.0183
+    },
+    {
+      "generation": 2,
+      "childId": "g02-16",
+      "childName": "Vesper Cairn VI",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g01-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject smoothUnion(+torus)",
+      "parentFitness": 0.6183,
+      "childFitness": 0.6738,
+      "delta": 0.0555
     }
   ]
 }
