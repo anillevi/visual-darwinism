@@ -1,0 +1,16 @@
+{
+  "name": "visual-darwinism",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Autonomous evolutionary WebGL2 SDF raymarching world compiler, headless Chrome fitness evaluator, and interactive observatory",
+  "scripts": {
+    "test:compiler": "node src/genome/test-compiler.js",
+    "test:eval": "node src/evaluator/test-eval.js",
+    "evolve": "node src/evolution/run.js",
+    "build:gallery": "node gallery/build.js"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}
