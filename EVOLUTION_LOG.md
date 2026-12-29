@@ -14,10 +14,16 @@
 | Gen | Valid / Pop | Best Fitness | Mean Fitness | Median | Mean Novelty | Mean FPS | Distinct Biomes | Champion |
 |---:|---:|---:|---:|---:|---:|---:|---:|---|
 | Gen 00 | 14/18 | **0.8065** | 0.6624 | 0.6614 | 0.681 | 92.0 | 8 | `g00-16` Xeno Conduit VIII (Kaleidoscopic Citadel) |
+| Gen 01 | 17/18 | **0.8222** | 0.7402 | 0.7758 | 0.352 | 83.1 | 6 | `g01-14` Gilded Atoll IV (Kaleidoscopic Citadel) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
-_Founder generation complete — evolutionary mutations begin in Gen 01._
+| Gen | Offspring | Biome | Operator | Parent(s) | Fitness Jump | Mutation Details |
+|---:|---|---|---|---|---:|---|
+| Gen 01 | `g01-11` Cryo Conduit X | Apollonian Coral | `palette_mutate` | `g00-03` | **+0.0418** (0.742 → 0.784) | phase-shift IQ palette, re-tint volumetric sky |
+| Gen 01 | `g01-12` Vesper Crucible I | Apollonian Coral | `point_mutate` | `g00-11` | **+0.0247** (0.780 → 0.805) | tune apollonian, shift lighting |
+| Gen 01 | `g01-09` Cinder Terrace IV | Organic Hyper-Cavern | `palette_mutate` | `g00-09` | **+0.0199** (0.756 → 0.776) | re-harmonize cosine palette, re-tint volumetric sky |
+| Gen 01 | `g01-14` Gilded Atoll IV | Kaleidoscopic Citadel | `subtree_crossover` | `g00-16` × `g00-01` | **+0.0157** (0.806 → 0.822) | graft torus from g00-01 into coneRing |
 
 ## Per-Generation Lab Notes
 
@@ -25,3 +31,12 @@ _Founder generation complete — evolutionary mutations begin in Gen 01._
 - **Top Specimen:** `g00-16` **Xeno Conduit VIII** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8065**, Novelty **0.547**, **101.3 FPS** (`seed`: Founder archetype #0)
 - **Active Speciated Biomes (8):** Kaleidoscopic Citadel (3), Ribbed Orbital Reliquary (3), Apollonian Coral (2), Organic Hyper-Cavern (2), Gyroid Bio-Lattice (1), Menger Monolith (1), Tessellated Expanse (1), Icosahedral Sanctuary (1)
 - **Degenerates Pruned (4):** `g00-02`: chaotic_flicker (delta=0.2027, flip=0.2409); `g00-06`: blank_or_solid (lumaStd=0.0468, colors=47); `g00-13`: blank_or_solid (lumaStd=0.1159, colors=280); `g00-15`: blank_or_solid (lumaStd=0.1032, colors=146)
+
+### Generation 01
+- **Top Specimen:** `g01-14` **Gilded Atoll IV** (*Kaleidoscopic Citadel*) — Visual Fitness **0.8222**, Novelty **0.205**, **83.8 FPS** (`subtree_crossover`: graft torus from g00-01 into coneRing)
+- **Active Speciated Biomes (6):** Apollonian Coral (8), Kaleidoscopic Citadel (3), Organic Hyper-Cavern (2), Gyroid Bio-Lattice (2), Sculpted Monolith (1), Ribbed Orbital Reliquary (1)
+- **Degenerates Pruned (1):** `g01-06`: low_fps (44 < 45)
+- **Notable Mutations:**
+  - `g01-11` (Apollonian Coral) via `palette_mutate`: **+0.0418** (0.742 → 0.784) — _phase-shift IQ palette, re-tint volumetric sky_
+  - `g01-12` (Apollonian Coral) via `point_mutate`: **+0.0247** (0.780 → 0.805) — _tune apollonian, shift lighting_
+  - `g01-09` (Organic Hyper-Cavern) via `palette_mutate`: **+0.0199** (0.756 → 0.776) — _re-harmonize cosine palette, re-tint volumetric sky_

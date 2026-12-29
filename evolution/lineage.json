@@ -63,6 +63,106 @@
         }
       ],
       "notableJumps": []
+    },
+    {
+      "generation": 1,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 20.7,
+      "stats": {
+        "bestVisualFitness": 0.8222,
+        "meanVisualFitness": 0.7402,
+        "medianVisualFitness": 0.7758,
+        "bestSelectionScore": 0.7386,
+        "meanNovelty": 0.352,
+        "meanFps": 83.1,
+        "distinctBiomes": 6,
+        "biomeDistribution": {
+          "Organic Hyper-Cavern": 2,
+          "Gyroid Bio-Lattice": 2,
+          "Apollonian Coral": 8,
+          "Sculpted Monolith": 1,
+          "Ribbed Orbital Reliquary": 1,
+          "Kaleidoscopic Citadel": 3
+        }
+      },
+      "champion": {
+        "id": "g01-14",
+        "name": "Gilded Atoll IV",
+        "biome": "Kaleidoscopic Citadel",
+        "visualFitness": 0.8222,
+        "noveltyScore": 0.2055,
+        "selectionScore": 0.5009,
+        "fps": 83.8,
+        "mutationOp": "subtree_crossover",
+        "mutationSummary": "graft torus from g00-01 into coneRing"
+      },
+      "disqualified": [
+        {
+          "id": "g01-06",
+          "reason": "low_fps (44 < 45)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 1,
+          "childId": "g01-11",
+          "childName": "Cryo Conduit X",
+          "biome": "Apollonian Coral",
+          "parents": [
+            "g00-03"
+          ],
+          "mutationOp": "palette_mutate",
+          "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+          "parentFitness": 0.7418,
+          "childFitness": 0.7836,
+          "delta": 0.0418
+        },
+        {
+          "generation": 1,
+          "childId": "g01-12",
+          "childName": "Vesper Crucible I",
+          "biome": "Apollonian Coral",
+          "parents": [
+            "g00-11"
+          ],
+          "mutationOp": "point_mutate",
+          "mutationSummary": "tune apollonian, shift lighting",
+          "parentFitness": 0.7799,
+          "childFitness": 0.8046,
+          "delta": 0.0247
+        },
+        {
+          "generation": 1,
+          "childId": "g01-09",
+          "childName": "Cinder Terrace IV",
+          "biome": "Organic Hyper-Cavern",
+          "parents": [
+            "g00-09"
+          ],
+          "mutationOp": "palette_mutate",
+          "mutationSummary": "re-harmonize cosine palette, re-tint volumetric sky",
+          "parentFitness": 0.7559,
+          "childFitness": 0.7758,
+          "delta": 0.0199
+        },
+        {
+          "generation": 1,
+          "childId": "g01-14",
+          "childName": "Gilded Atoll IV",
+          "biome": "Kaleidoscopic Citadel",
+          "parents": [
+            "g00-16",
+            "g00-01"
+          ],
+          "mutationOp": "subtree_crossover",
+          "mutationSummary": "graft torus from g00-01 into coneRing",
+          "parentFitness": 0.8065,
+          "childFitness": 0.8222,
+          "delta": 0.0157
+        }
+      ]
     }
   ],
   "nodes": [
@@ -353,8 +453,492 @@
       "selectionScore": 0,
       "fps": 82.6,
       "thumbPath": "evolution/gen-00/thumbs/g00-15.png"
+    },
+    {
+      "id": "g01-09",
+      "generation": 1,
+      "name": "Cinder Terrace IV",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g00-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "re-harmonize cosine palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7758,
+      "noveltyScore": 0.6066,
+      "selectionScore": 0.7386,
+      "fps": 85.3,
+      "thumbPath": "evolution/gen-01/thumbs/g01-09.png"
+    },
+    {
+      "id": "g01-03",
+      "generation": 1,
+      "name": "Kaelic Orrery V",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g00-01"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-01 (Gyroid Bio-Lattice, fit=0.682)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6817,
+      "noveltyScore": 0.6661,
+      "selectionScore": 0.6783,
+      "fps": 109.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-03.png"
+    },
+    {
+      "id": "g01-02",
+      "generation": 1,
+      "name": "Aether Monolith IV",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g00-09"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-09 (Organic Hyper-Cavern, fit=0.756)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7559,
+      "noveltyScore": 0.3947,
+      "selectionScore": 0.6764,
+      "fps": 81,
+      "thumbPath": "evolution/gen-01/thumbs/g01-02.png"
+    },
+    {
+      "id": "g01-15",
+      "generation": 1,
+      "name": "Aether Labyrinth IX",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-10",
+        "g00-11"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft apollonian from g00-11 into torus",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7597,
+      "noveltyScore": 0.6803,
+      "selectionScore": 0.6222,
+      "fps": 63.9,
+      "thumbPath": "evolution/gen-01/thumbs/g01-15.png"
+    },
+    {
+      "id": "g01-07",
+      "generation": 1,
+      "name": "Pelagic Basilica X",
+      "biome": "Gyroid Bio-Lattice",
+      "parents": [
+        "g00-16"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap prim roundBox->gyroid, tune coneRing, adjust camera, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7608,
+      "noveltyScore": 0.3571,
+      "selectionScore": 0.6164,
+      "fps": 76,
+      "thumbPath": "evolution/gen-01/thumbs/g01-07.png"
+    },
+    {
+      "id": "g01-11",
+      "generation": 1,
+      "name": "Cryo Conduit X",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-03"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7836,
+      "noveltyScore": 0.4973,
+      "selectionScore": 0.6006,
+      "fps": 47.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-11.png"
+    },
+    {
+      "id": "g01-01",
+      "generation": 1,
+      "name": "Cryo Nautilus II",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-03"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-03 (Apollonian Coral, fit=0.742)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7402,
+      "noveltyScore": 0.4627,
+      "selectionScore": 0.5592,
+      "fps": 53,
+      "thumbPath": "evolution/gen-01/thumbs/g01-01.png"
+    },
+    {
+      "id": "g01-17",
+      "generation": 1,
+      "name": "Caldera Pylon III",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g00-03",
+        "g00-11"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft transform from g00-11 into apollonian",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5232,
+      "noveltyScore": 0.5258,
+      "selectionScore": 0.5238,
+      "fps": 232.6,
+      "thumbPath": "evolution/gen-01/thumbs/g01-17.png"
+    },
+    {
+      "id": "g01-04",
+      "generation": 1,
+      "name": "Vesper Crown X",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Ribbed Orbital Reliquary)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4715,
+      "noveltyScore": 0.6373,
+      "selectionScore": 0.508,
+      "fps": 68.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-04.png"
+    },
+    {
+      "id": "g01-14",
+      "generation": 1,
+      "name": "Gilded Atoll IV",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-16",
+        "g00-01"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft torus from g00-01 into coneRing",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8222,
+      "noveltyScore": 0.2055,
+      "selectionScore": 0.5009,
+      "fps": 83.8,
+      "thumbPath": "evolution/gen-01/thumbs/g01-14.png"
+    },
+    {
+      "id": "g01-00",
+      "generation": 1,
+      "name": "Xeno Conduit VIII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-16"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-16 (Kaleidoscopic Citadel, fit=0.806)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8065,
+      "noveltyScore": 0.1833,
+      "selectionScore": 0.4184,
+      "fps": 105.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-00.png"
+    },
+    {
+      "id": "g01-08",
+      "generation": 1,
+      "name": "Sable Crucible IV",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-16"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->74",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8032,
+      "noveltyScore": 0.1881,
+      "selectionScore": 0.4169,
+      "fps": 87.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-08.png"
+    },
+    {
+      "id": "g01-05",
+      "generation": 1,
+      "name": "Vesper Obelisk VIII",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject mirrorFold at depth 3",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7921,
+      "noveltyScore": 0.1761,
+      "selectionScore": 0.399,
+      "fps": 57.1,
+      "thumbPath": "evolution/gen-01/thumbs/g01-05.png"
+    },
+    {
+      "id": "g01-12",
+      "generation": 1,
+      "name": "Vesper Crucible I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune apollonian, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.8046,
+      "noveltyScore": 0.1268,
+      "selectionScore": 0.3522,
+      "fps": 65.2,
+      "thumbPath": "evolution/gen-01/thumbs/g01-12.png"
+    },
+    {
+      "id": "g01-16",
+      "generation": 1,
+      "name": "Aether Colonnade VII",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune warp, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7395,
+      "noveltyScore": 0.1199,
+      "selectionScore": 0.2834,
+      "fps": 67.8,
+      "thumbPath": "evolution/gen-01/thumbs/g01-16.png"
+    },
+    {
+      "id": "g01-10",
+      "generation": 1,
+      "name": "Cinder Spire VIII",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune warp, tune transform",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7827,
+      "noveltyScore": 0.0817,
+      "selectionScore": 0.2705,
+      "fps": 68,
+      "thumbPath": "evolution/gen-01/thumbs/g01-10.png"
+    },
+    {
+      "id": "g01-13",
+      "generation": 1,
+      "name": "Cryo Colonnade IV",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject shell at depth 2",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7796,
+      "noveltyScore": 0.0749,
+      "selectionScore": 0.2666,
+      "fps": 60.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-13.png"
+    },
+    {
+      "id": "g01-06",
+      "generation": 1,
+      "name": "Cinder Acropolis I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-03"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune apollonian, tune torus",
+      "disqualified": true,
+      "disqualifyReason": "low_fps (44 < 45)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 44,
+      "thumbPath": null
     }
   ],
-  "edges": [],
-  "breakthroughs": []
+  "edges": [
+    {
+      "from": "g00-09",
+      "to": "g01-09",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g00-01",
+      "to": "g01-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-09",
+      "to": "g01-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-10",
+      "to": "g01-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-15",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-16",
+      "to": "g01-07",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-11",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-16",
+      "to": "g01-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-01",
+      "to": "g01-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-16",
+      "to": "g01-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-16",
+      "to": "g01-08",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-05",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-12",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-16",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-10",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-11",
+      "to": "g01-13",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-06",
+      "op": "point_mutate"
+    }
+  ],
+  "breakthroughs": [
+    {
+      "generation": 1,
+      "childId": "g01-09",
+      "childName": "Cinder Terrace IV",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g00-09"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "re-harmonize cosine palette, re-tint volumetric sky",
+      "parentFitness": 0.7559,
+      "childFitness": 0.7758,
+      "delta": 0.0199
+    },
+    {
+      "generation": 1,
+      "childId": "g01-11",
+      "childName": "Cryo Conduit X",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-03"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "parentFitness": 0.7418,
+      "childFitness": 0.7836,
+      "delta": 0.0418
+    },
+    {
+      "generation": 1,
+      "childId": "g01-14",
+      "childName": "Gilded Atoll IV",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-16",
+        "g00-01"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft torus from g00-01 into coneRing",
+      "parentFitness": 0.8065,
+      "childFitness": 0.8222,
+      "delta": 0.0157
+    },
+    {
+      "generation": 1,
+      "childId": "g01-12",
+      "childName": "Vesper Crucible I",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-11"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune apollonian, shift lighting",
+      "parentFitness": 0.7799,
+      "childFitness": 0.8046,
+      "delta": 0.0247
+    }
+  ]
 }
