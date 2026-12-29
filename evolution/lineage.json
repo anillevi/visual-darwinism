@@ -186,6 +186,101 @@
           "delta": 0.0183
         }
       ]
+    },
+    {
+      "generation": 3,
+      "populationSize": 18,
+      "validCount": 15,
+      "disqualifiedCount": 3,
+      "elapsedSec": 19.8,
+      "stats": {
+        "bestVisualFitness": 0.7081,
+        "meanVisualFitness": 0.6038,
+        "medianVisualFitness": 0.5873,
+        "bestSelectionScore": 0.6727,
+        "meanNovelty": 0.5114,
+        "meanFps": 120.5,
+        "distinctBiomes": 7,
+        "biomeDistribution": {
+          "Symmetry Cathedral": 2,
+          "Warped Alien Terrain": 1,
+          "Sculpted Monolith": 1,
+          "Tessellated Expanse": 1,
+          "Kaleidoscopic Citadel": 2,
+          "Ribbed Orbital Reliquary": 6,
+          "Brutalist Megastructure": 2
+        }
+      },
+      "champion": {
+        "id": "g03-16",
+        "name": "Cinder Hive II",
+        "biome": "Symmetry Cathedral",
+        "visualFitness": 0.7081,
+        "noveltyScore": 0.5473,
+        "selectionScore": 0.6727,
+        "fps": 86.4,
+        "mutationOp": "subtree_crossover",
+        "mutationSummary": "graft capsule from g02-04 into shell"
+      },
+      "disqualified": [
+        {
+          "id": "g03-04",
+          "reason": "blank_or_solid (lumaStd=0.028, colors=12)"
+        },
+        {
+          "id": "g03-07",
+          "reason": "chaotic_flicker (delta=0.1923, flip=0.2236)"
+        },
+        {
+          "id": "g03-12",
+          "reason": "chaotic_flicker (delta=0.2622, flip=0.3662)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 3,
+          "childId": "g03-15",
+          "childName": "Caldera Cairn VII",
+          "biome": "Symmetry Cathedral",
+          "parents": [
+            "g02-04"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "prune mod repeat, optimize steps->76",
+          "parentFitness": 0.5797,
+          "childFitness": 0.6911,
+          "delta": 0.1114
+        },
+        {
+          "generation": 3,
+          "childId": "g03-16",
+          "childName": "Cinder Hive II",
+          "biome": "Symmetry Cathedral",
+          "parents": [
+            "g02-07",
+            "g02-04"
+          ],
+          "mutationOp": "subtree_crossover",
+          "mutationSummary": "graft capsule from g02-04 into shell",
+          "parentFitness": 0.6329,
+          "childFitness": 0.7081,
+          "delta": 0.0752
+        },
+        {
+          "generation": 3,
+          "childId": "g03-10",
+          "childName": "Echelon Atoll VI",
+          "biome": "Warped Alien Terrain",
+          "parents": [
+            "g02-07"
+          ],
+          "mutationOp": "complexity_prune",
+          "mutationSummary": "prune mod polarRepeat, optimize steps->66",
+          "parentFitness": 0.6329,
+          "childFitness": 0.6735,
+          "delta": 0.0406
+        }
+      ]
     }
   ],
   "nodes": [
@@ -1127,6 +1222,336 @@
       "selectionScore": 0,
       "fps": 22.9,
       "thumbPath": null
+    },
+    {
+      "id": "g03-16",
+      "generation": 3,
+      "name": "Cinder Hive II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g02-07",
+        "g02-04"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft capsule from g02-04 into shell",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.7081,
+      "noveltyScore": 0.5473,
+      "selectionScore": 0.6727,
+      "fps": 86.4,
+      "thumbPath": "evolution/gen-03/thumbs/g03-16.png"
+    },
+    {
+      "id": "g03-10",
+      "generation": 3,
+      "name": "Echelon Atoll VI",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g02-07"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod polarRepeat, optimize steps->66",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6735,
+      "noveltyScore": 0.6294,
+      "selectionScore": 0.6638,
+      "fps": 207.7,
+      "thumbPath": "evolution/gen-03/thumbs/g03-10.png"
+    },
+    {
+      "id": "g03-15",
+      "generation": 3,
+      "name": "Caldera Cairn VII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g02-04"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod repeat, optimize steps->76",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6911,
+      "noveltyScore": 0.5466,
+      "selectionScore": 0.6593,
+      "fps": 122.8,
+      "thumbPath": "evolution/gen-03/thumbs/g03-15.png"
+    },
+    {
+      "id": "g03-03",
+      "generation": 3,
+      "name": "Strata Terrace VIII",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g02-17"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g02-17 (Sculpted Monolith, fit=0.586)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5646,
+      "noveltyScore": 0.5102,
+      "selectionScore": 0.5526,
+      "fps": 393.3,
+      "thumbPath": "evolution/gen-03/thumbs/g03-03.png"
+    },
+    {
+      "id": "g03-01",
+      "generation": 3,
+      "name": "Strata Pylon I",
+      "biome": "Tessellated Expanse",
+      "parents": [
+        "g02-04"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g02-04 (Tessellated Expanse, fit=0.580)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5797,
+      "noveltyScore": 0.4462,
+      "selectionScore": 0.5503,
+      "fps": 70.9,
+      "thumbPath": "evolution/gen-03/thumbs/g03-01.png"
+    },
+    {
+      "id": "g03-17",
+      "generation": 3,
+      "name": "Thalass Ziggurat V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g02-12",
+        "g02-00"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft chamferUnion from g02-00 into chamferUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5873,
+      "noveltyScore": 0.3827,
+      "selectionScore": 0.5423,
+      "fps": 68.2,
+      "thumbPath": "evolution/gen-03/thumbs/g03-17.png"
+    },
+    {
+      "id": "g03-11",
+      "generation": 3,
+      "name": "Kaelic Terrace I",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-07"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject chamferUnion(+coneRing)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6281,
+      "noveltyScore": 0.6595,
+      "selectionScore": 0.539,
+      "fps": 81.5,
+      "thumbPath": "evolution/gen-03/thumbs/g03-11.png"
+    },
+    {
+      "id": "g03-06",
+      "generation": 3,
+      "name": "Vesper Sanctum VIII",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g02-03"
+      ],
+      "mutationOp": "palette_mutate",
+      "mutationSummary": "phase-shift IQ palette, re-tint volumetric sky",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5479,
+      "noveltyScore": 0.5065,
+      "selectionScore": 0.5388,
+      "fps": 62.3,
+      "thumbPath": "evolution/gen-03/thumbs/g03-06.png"
+    },
+    {
+      "id": "g03-13",
+      "generation": 3,
+      "name": "Gilded Cenotaph X",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-07"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "optimize steps->67",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6344,
+      "noveltyScore": 0.4999,
+      "selectionScore": 0.5088,
+      "fps": 82.2,
+      "thumbPath": "evolution/gen-03/thumbs/g03-13.png"
+    },
+    {
+      "id": "g03-08",
+      "generation": 3,
+      "name": "Thalass Skein VIII",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-00",
+        "g02-16"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft chamferUnion from g02-16 into chamferUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4708,
+      "noveltyScore": 1,
+      "selectionScore": 0.4912,
+      "fps": 141.4,
+      "thumbPath": "evolution/gen-03/thumbs/g03-08.png"
+    },
+    {
+      "id": "g03-05",
+      "generation": 3,
+      "name": "Vesper Monolith I",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-00",
+        "g02-04"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft polarRepeat from g02-04 into capsule",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4906,
+      "noveltyScore": 0.7583,
+      "selectionScore": 0.4535,
+      "fps": 50.6,
+      "thumbPath": "evolution/gen-03/thumbs/g03-05.png"
+    },
+    {
+      "id": "g03-02",
+      "generation": 3,
+      "name": "Nacre Vault IX",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g02-05"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g02-05 (Brutalist Megastructure, fit=0.575)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5751,
+      "noveltyScore": 0.3799,
+      "selectionScore": 0.4083,
+      "fps": 66.2,
+      "thumbPath": "evolution/gen-03/thumbs/g03-02.png"
+    },
+    {
+      "id": "g03-09",
+      "generation": 3,
+      "name": "Pelagic Cenotaph X",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g02-05",
+        "g02-16"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft smoothUnion from g02-16 into chamferUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5434,
+      "noveltyScore": 0.3465,
+      "selectionScore": 0.3763,
+      "fps": 65.9,
+      "thumbPath": "evolution/gen-03/thumbs/g03-09.png"
+    },
+    {
+      "id": "g03-00",
+      "generation": 3,
+      "name": "Xeno Cenotaph IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g02-00 (Ribbed Orbital Reliquary, fit=0.681)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6811,
+      "noveltyScore": 0.229,
+      "selectionScore": 0.2256,
+      "fps": 145.8,
+      "thumbPath": "evolution/gen-03/thumbs/g03-00.png"
+    },
+    {
+      "id": "g03-14",
+      "generation": 3,
+      "name": "Cryo Skein IX",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g02-00",
+        "g02-09"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft shell from g02-09 into shell",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6811,
+      "noveltyScore": 0.229,
+      "selectionScore": 0.2256,
+      "fps": 162,
+      "thumbPath": "evolution/gen-03/thumbs/g03-14.png"
+    },
+    {
+      "id": "g03-04",
+      "generation": 3,
+      "name": "Gilded Skein II",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Icosahedral Sanctuary)",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.028, colors=12)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 204.7,
+      "thumbPath": "evolution/gen-03/thumbs/g03-04.png"
+    },
+    {
+      "id": "g03-07",
+      "generation": 3,
+      "name": "Echelon Spire VI",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g02-14",
+        "g02-16"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft smoothUnion from g02-16 into menger",
+      "disqualified": true,
+      "disqualifyReason": "chaotic_flicker (delta=0.1923, flip=0.2236)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 69.2,
+      "thumbPath": "evolution/gen-03/thumbs/g03-07.png"
+    },
+    {
+      "id": "g03-12",
+      "generation": 3,
+      "name": "Vesper Lattice VII",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g02-04",
+        "g02-05"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft chamferUnion from g02-05 into octahedron",
+      "disqualified": true,
+      "disqualifyReason": "chaotic_flicker (delta=0.2622, flip=0.3662)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 56.9,
+      "thumbPath": "evolution/gen-03/thumbs/g03-12.png"
     }
   ],
   "edges": [
@@ -1334,6 +1759,131 @@
       "from": "g01-15",
       "to": "g02-13",
       "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-07",
+      "to": "g03-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-04",
+      "to": "g03-16",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-07",
+      "to": "g03-10",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g02-04",
+      "to": "g03-15",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g02-17",
+      "to": "g03-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g02-04",
+      "to": "g03-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g02-12",
+      "to": "g03-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-00",
+      "to": "g03-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-07",
+      "to": "g03-11",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g02-03",
+      "to": "g03-06",
+      "op": "palette_mutate"
+    },
+    {
+      "from": "g02-07",
+      "to": "g03-13",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g02-00",
+      "to": "g03-08",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-16",
+      "to": "g03-08",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-00",
+      "to": "g03-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-04",
+      "to": "g03-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-05",
+      "to": "g03-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g02-05",
+      "to": "g03-09",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-16",
+      "to": "g03-09",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-00",
+      "to": "g03-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g02-00",
+      "to": "g03-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-09",
+      "to": "g03-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-14",
+      "to": "g03-07",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-16",
+      "to": "g03-07",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-04",
+      "to": "g03-12",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g02-05",
+      "to": "g03-12",
+      "op": "subtree_crossover"
     }
   ],
   "breakthroughs": [
@@ -1379,6 +1929,49 @@
       "parentFitness": 0.6183,
       "childFitness": 0.6738,
       "delta": 0.0555
+    },
+    {
+      "generation": 3,
+      "childId": "g03-16",
+      "childName": "Cinder Hive II",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g02-07",
+        "g02-04"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft capsule from g02-04 into shell",
+      "parentFitness": 0.6329,
+      "childFitness": 0.7081,
+      "delta": 0.0752
+    },
+    {
+      "generation": 3,
+      "childId": "g03-10",
+      "childName": "Echelon Atoll VI",
+      "biome": "Warped Alien Terrain",
+      "parents": [
+        "g02-07"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod polarRepeat, optimize steps->66",
+      "parentFitness": 0.6329,
+      "childFitness": 0.6735,
+      "delta": 0.0406
+    },
+    {
+      "generation": 3,
+      "childId": "g03-15",
+      "childName": "Caldera Cairn VII",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g02-04"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod repeat, optimize steps->76",
+      "parentFitness": 0.5797,
+      "childFitness": 0.6911,
+      "delta": 0.1114
     }
   ]
 }

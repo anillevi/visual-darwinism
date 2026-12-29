@@ -16,12 +16,16 @@
 | Gen 00 | 16/18 | **0.6811** | 0.5766 | 0.5700 | 0.643 | 101.2 | 8 | `g00-12` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
 | Gen 01 | 17/18 | **0.6811** | 0.6070 | 0.6246 | 0.461 | 138.4 | 8 | `g01-00` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
 | Gen 02 | 17/18 | **0.6811** | 0.6093 | 0.6033 | 0.414 | 140.5 | 6 | `g02-00` Xeno Cenotaph IV (Ribbed Orbital Reliquary) |
+| Gen 03 | 15/18 | **0.7081** | 0.6038 | 0.5873 | 0.511 | 120.5 | 7 | `g03-16` Cinder Hive II (Symmetry Cathedral) |
 
 ## Major Evolutionary Breakthroughs (Biggest Parent -> Child Jumps)
 
 | Gen | Offspring | Biome | Operator | Parent(s) | Fitness Jump | Mutation Details |
 |---:|---|---|---|---|---:|---|
+| Gen 03 | `g03-15` Caldera Cairn VII | Symmetry Cathedral | `complexity_prune` | `g02-04` | **+0.1114** (0.580 → 0.691) | prune mod repeat, optimize steps->76 |
+| Gen 03 | `g03-16` Cinder Hive II | Symmetry Cathedral | `subtree_crossover` | `g02-07` × `g02-04` | **+0.0752** (0.633 → 0.708) | graft capsule from g02-04 into shell |
 | Gen 02 | `g02-16` Vesper Cairn VI | Sculpted Monolith | `fold_inject` | `g01-11` | **+0.0555** (0.618 → 0.674) | inject smoothUnion(+torus) |
+| Gen 03 | `g03-10` Echelon Atoll VI | Warped Alien Terrain | `complexity_prune` | `g02-07` | **+0.0406** (0.633 → 0.673) | prune mod polarRepeat, optimize steps->66 |
 | Gen 01 | `g01-09` Echelon Sanctum VII | Menger Monolith | `subtree_crossover` | `g00-10` × `g00-08` | **+0.0192** (0.607 → 0.626) | graft groovedUnion from g00-08 into torus |
 | Gen 02 | `g02-07` Nacre Labyrinth III | Ribbed Orbital Reliquary | `point_mutate` | `g01-04` | **+0.0183** (0.615 → 0.633) | tune twist, tune capsule |
 
@@ -46,3 +50,12 @@
 - **Notable Mutations:**
   - `g02-16` (Sculpted Monolith) via `fold_inject`: **+0.0555** (0.618 → 0.674) — _inject smoothUnion(+torus)_
   - `g02-07` (Ribbed Orbital Reliquary) via `point_mutate`: **+0.0183** (0.615 → 0.633) — _tune twist, tune capsule_
+
+### Generation 03
+- **Top Specimen:** `g03-16` **Cinder Hive II** (*Symmetry Cathedral*) — Visual Fitness **0.7081**, Novelty **0.547**, **86.4 FPS** (`subtree_crossover`: graft capsule from g02-04 into shell)
+- **Active Speciated Biomes (7):** Ribbed Orbital Reliquary (6), Symmetry Cathedral (2), Kaleidoscopic Citadel (2), Brutalist Megastructure (2), Warped Alien Terrain (1), Sculpted Monolith (1), Tessellated Expanse (1)
+- **Degenerates Pruned (3):** `g03-04`: blank_or_solid (lumaStd=0.028, colors=12); `g03-07`: chaotic_flicker (delta=0.1923, flip=0.2236); `g03-12`: chaotic_flicker (delta=0.2622, flip=0.3662)
+- **Notable Mutations:**
+  - `g03-15` (Symmetry Cathedral) via `complexity_prune`: **+0.1114** (0.580 → 0.691) — _prune mod repeat, optimize steps->76_
+  - `g03-16` (Symmetry Cathedral) via `subtree_crossover`: **+0.0752** (0.633 → 0.708) — _graft capsule from g02-04 into shell_
+  - `g03-10` (Warped Alien Terrain) via `complexity_prune`: **+0.0406** (0.633 → 0.673) — _prune mod polarRepeat, optimize steps->66_
