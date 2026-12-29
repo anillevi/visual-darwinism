@@ -55,6 +55,66 @@
         }
       ],
       "notableJumps": []
+    },
+    {
+      "generation": 1,
+      "populationSize": 18,
+      "validCount": 17,
+      "disqualifiedCount": 1,
+      "elapsedSec": 18.2,
+      "stats": {
+        "bestVisualFitness": 0.6811,
+        "meanVisualFitness": 0.607,
+        "medianVisualFitness": 0.6246,
+        "bestSelectionScore": 0.6827,
+        "meanNovelty": 0.4611,
+        "meanFps": 138.4,
+        "distinctBiomes": 8,
+        "biomeDistribution": {
+          "Ribbed Orbital Reliquary": 2,
+          "Sculpted Monolith": 2,
+          "Icosahedral Sanctuary": 1,
+          "Brutalist Megastructure": 1,
+          "Kaleidoscopic Citadel": 3,
+          "Menger Monolith": 5,
+          "Symmetry Cathedral": 1,
+          "Organic Hyper-Cavern": 2
+        }
+      },
+      "champion": {
+        "id": "g01-00",
+        "name": "Xeno Cenotaph IV",
+        "biome": "Ribbed Orbital Reliquary",
+        "visualFitness": 0.6811,
+        "noveltyScore": 0.2681,
+        "selectionScore": 0.4535,
+        "fps": 144.6,
+        "mutationOp": "elite_carry",
+        "mutationSummary": "Elite survivor from g00-12 (Ribbed Orbital Reliquary, fit=0.681)"
+      },
+      "disqualified": [
+        {
+          "id": "g01-17",
+          "reason": "blank_or_solid (lumaStd=0.1291, colors=80)"
+        }
+      ],
+      "notableJumps": [
+        {
+          "generation": 1,
+          "childId": "g01-09",
+          "childName": "Echelon Sanctum VII",
+          "biome": "Menger Monolith",
+          "parents": [
+            "g00-10",
+            "g00-08"
+          ],
+          "mutationOp": "subtree_crossover",
+          "mutationSummary": "graft groovedUnion from g00-08 into torus",
+          "parentFitness": 0.6072,
+          "childFitness": 0.6264,
+          "delta": 0.0192
+        }
+      ]
     }
   ],
   "nodes": [
@@ -345,8 +405,468 @@
       "selectionScore": 0,
       "fps": 148.6,
       "thumbPath": "evolution/gen-00/thumbs/g00-14.png"
+    },
+    {
+      "id": "g01-04",
+      "generation": 1,
+      "name": "Gilded Crucible III",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [],
+      "mutationOp": "seed",
+      "mutationSummary": "Biodiversity immigrant (Ribbed Orbital Reliquary)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6146,
+      "noveltyScore": 0.9243,
+      "selectionScore": 0.6827,
+      "fps": 94.6,
+      "thumbPath": "evolution/gen-01/thumbs/g01-04.png"
+    },
+    {
+      "id": "g01-11",
+      "generation": 1,
+      "name": "Cryo Reef VII",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g00-02",
+        "g00-17"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft coneRing from g00-17 into menger",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6183,
+      "noveltyScore": 0.7006,
+      "selectionScore": 0.6364,
+      "fps": 318.2,
+      "thumbPath": "evolution/gen-01/thumbs/g01-11.png"
+    },
+    {
+      "id": "g01-15",
+      "generation": 1,
+      "name": "Pelagic Canopy IX",
+      "biome": "Icosahedral Sanctuary",
+      "parents": [
+        "g00-08"
+      ],
+      "mutationOp": "fold_inject",
+      "mutationSummary": "inject kifs:tetra at depth 0",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5701,
+      "noveltyScore": 0.7235,
+      "selectionScore": 0.6039,
+      "fps": 56.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-15.png"
+    },
+    {
+      "id": "g01-13",
+      "generation": 1,
+      "name": "Cinder Basilica X",
+      "biome": "Brutalist Megastructure",
+      "parents": [
+        "g00-00",
+        "g00-02"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft menger from g00-02 into coneRing",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6349,
+      "noveltyScore": 0.4967,
+      "selectionScore": 0.592,
+      "fps": 58.1,
+      "thumbPath": "evolution/gen-01/thumbs/g01-13.png"
+    },
+    {
+      "id": "g01-14",
+      "generation": 1,
+      "name": "Thalass Cairn IX",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-00",
+        "g00-12"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft roundBox from g00-12 into chamferUnion",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5664,
+      "noveltyScore": 0.5633,
+      "selectionScore": 0.5657,
+      "fps": 59.8,
+      "thumbPath": "evolution/gen-01/thumbs/g01-14.png"
+    },
+    {
+      "id": "g01-02",
+      "generation": 1,
+      "name": "Lumen Crown V",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-00"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-00 (Kaleidoscopic Citadel, fit=0.621)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6211,
+      "noveltyScore": 0.4097,
+      "selectionScore": 0.5621,
+      "fps": 60.8,
+      "thumbPath": "evolution/gen-01/thumbs/g01-02.png"
+    },
+    {
+      "id": "g01-09",
+      "generation": 1,
+      "name": "Echelon Sanctum VII",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-10",
+        "g00-08"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g00-08 into torus",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6264,
+      "noveltyScore": 0.586,
+      "selectionScore": 0.5535,
+      "fps": 125.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-09.png"
+    },
+    {
+      "id": "g01-10",
+      "generation": 1,
+      "name": "Cinder Spire VIII",
+      "biome": "Kaleidoscopic Citadel",
+      "parents": [
+        "g00-00"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune kifs, adjust camera, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.5072,
+      "noveltyScore": 0.682,
+      "selectionScore": 0.5457,
+      "fps": 92.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-10.png"
+    },
+    {
+      "id": "g01-05",
+      "generation": 1,
+      "name": "Nacre Labyrinth III",
+      "biome": "Sculpted Monolith",
+      "parents": [
+        "g00-03",
+        "g00-02"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft sphere from g00-02 into apollonian",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.4243,
+      "noveltyScore": 0.7039,
+      "selectionScore": 0.4858,
+      "fps": 213.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-05.png"
+    },
+    {
+      "id": "g01-07",
+      "generation": 1,
+      "name": "Helio Ossuary III",
+      "biome": "Symmetry Cathedral",
+      "parents": [
+        "g00-12"
+      ],
+      "mutationOp": "complexity_prune",
+      "mutationSummary": "prune mod shell, optimize steps->71",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6681,
+      "noveltyScore": 0.3585,
+      "selectionScore": 0.4632,
+      "fps": 157.7,
+      "thumbPath": "evolution/gen-01/thumbs/g01-07.png"
+    },
+    {
+      "id": "g01-00",
+      "generation": 1,
+      "name": "Xeno Cenotaph IV",
+      "biome": "Ribbed Orbital Reliquary",
+      "parents": [
+        "g00-12"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-12 (Ribbed Orbital Reliquary, fit=0.681)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6811,
+      "noveltyScore": 0.2681,
+      "selectionScore": 0.4535,
+      "fps": 144.6,
+      "thumbPath": "evolution/gen-01/thumbs/g01-00.png"
+    },
+    {
+      "id": "g01-12",
+      "generation": 1,
+      "name": "Pelagic Canopy I",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-02"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "swap op chamferUnion->smoothSubtract, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6232,
+      "noveltyScore": 0.2885,
+      "selectionScore": 0.3602,
+      "fps": 160.9,
+      "thumbPath": "evolution/gen-01/thumbs/g01-12.png"
+    },
+    {
+      "id": "g01-06",
+      "generation": 1,
+      "name": "Cinder Dome IV",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-02"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune sphere, shift lighting",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6367,
+      "noveltyScore": 0.2285,
+      "selectionScore": 0.3168,
+      "fps": 217.4,
+      "thumbPath": "evolution/gen-01/thumbs/g01-06.png"
+    },
+    {
+      "id": "g01-03",
+      "generation": 1,
+      "name": "Sable Skein VII",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g00-17"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-17 (Organic Hyper-Cavern, fit=0.642)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6418,
+      "noveltyScore": 0.2592,
+      "selectionScore": 0.3157,
+      "fps": 73.6,
+      "thumbPath": "evolution/gen-01/thumbs/g01-03.png"
+    },
+    {
+      "id": "g01-08",
+      "generation": 1,
+      "name": "Aether Reef II",
+      "biome": "Organic Hyper-Cavern",
+      "parents": [
+        "g00-17"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "tune warp, tune gyroid",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.636,
+      "noveltyScore": 0.2665,
+      "selectionScore": 0.3128,
+      "fps": 90,
+      "thumbPath": "evolution/gen-01/thumbs/g01-08.png"
+    },
+    {
+      "id": "g01-01",
+      "generation": 1,
+      "name": "Vesper Atoll X",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-02"
+      ],
+      "mutationOp": "elite_carry",
+      "mutationSummary": "Elite survivor from g00-02 (Menger Monolith, fit=0.625)",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6246,
+      "noveltyScore": 0.1898,
+      "selectionScore": 0.205,
+      "fps": 220.1,
+      "thumbPath": "evolution/gen-01/thumbs/g01-01.png"
+    },
+    {
+      "id": "g01-16",
+      "generation": 1,
+      "name": "Strata Skein VII",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-02"
+      ],
+      "mutationOp": "point_mutate",
+      "mutationSummary": "micro parameter drift",
+      "disqualified": false,
+      "disqualifyReason": null,
+      "visualFitness": 0.6246,
+      "noveltyScore": 0.1898,
+      "selectionScore": 0.205,
+      "fps": 209,
+      "thumbPath": "evolution/gen-01/thumbs/g01-16.png"
+    },
+    {
+      "id": "g01-17",
+      "generation": 1,
+      "name": "Caldera Basilica X",
+      "biome": "Apollonian Coral",
+      "parents": [
+        "g00-12",
+        "g00-03"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft apollonian from g00-03 into capsule",
+      "disqualified": true,
+      "disqualifyReason": "blank_or_solid (lumaStd=0.1291, colors=80)",
+      "visualFitness": 0,
+      "noveltyScore": 0,
+      "selectionScore": 0,
+      "fps": 110.9,
+      "thumbPath": "evolution/gen-01/thumbs/g01-17.png"
     }
   ],
-  "edges": [],
-  "breakthroughs": []
+  "edges": [
+    {
+      "from": "g00-02",
+      "to": "g01-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-17",
+      "to": "g01-11",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-08",
+      "to": "g01-15",
+      "op": "fold_inject"
+    },
+    {
+      "from": "g00-00",
+      "to": "g01-13",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-13",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-00",
+      "to": "g01-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-12",
+      "to": "g01-14",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-00",
+      "to": "g01-02",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-10",
+      "to": "g01-09",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-08",
+      "to": "g01-09",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-00",
+      "to": "g01-10",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-05",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-12",
+      "to": "g01-07",
+      "op": "complexity_prune"
+    },
+    {
+      "from": "g00-12",
+      "to": "g01-00",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-12",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-06",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-17",
+      "to": "g01-03",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-17",
+      "to": "g01-08",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-01",
+      "op": "elite_carry"
+    },
+    {
+      "from": "g00-02",
+      "to": "g01-16",
+      "op": "point_mutate"
+    },
+    {
+      "from": "g00-12",
+      "to": "g01-17",
+      "op": "subtree_crossover"
+    },
+    {
+      "from": "g00-03",
+      "to": "g01-17",
+      "op": "subtree_crossover"
+    }
+  ],
+  "breakthroughs": [
+    {
+      "generation": 1,
+      "childId": "g01-09",
+      "childName": "Echelon Sanctum VII",
+      "biome": "Menger Monolith",
+      "parents": [
+        "g00-10",
+        "g00-08"
+      ],
+      "mutationOp": "subtree_crossover",
+      "mutationSummary": "graft groovedUnion from g00-08 into torus",
+      "parentFitness": 0.6072,
+      "childFitness": 0.6264,
+      "delta": 0.0192
+    }
+  ]
 }
